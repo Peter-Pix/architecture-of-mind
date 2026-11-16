@@ -3,7 +3,7 @@ id: "k25"
 title: "Selhání a návrat"
 subtitle: "Co dělat po dvou týdnech vynechání"
 status: koncept
-note: Plná verze, část 6 — Život. 16. 11. 2026.
+note: Plná verze, část 6 – Život. 16. 11. 2026.
 order: 1025
 ---
 
@@ -17,7 +17,7 @@ A v tu chvíli přijde ta nejdůležitější věta téhle kapitoly: **vynechán
 
 Většina lidí, kteří s něčím skončí, nekončí proto, že by to nezvládli. Končí proto, že si to neodpustí.
 
-Když vynecháš den, máš dvě možnosti. Buď si řekneš „zítra znovu", nebo si řekneš „tak stejně to neumím". Druhá varianta vyhrává, protože je dramatičtější a protože v ní nemusíš nic dělat.
+Když vynecháš den, máš dvě možnosti. Buď si řekneš „zítra znovu“, nebo si řekneš „tak stejně to neumím“. Druhá varianta vyhrává, protože je dramatičtější a protože v ní nemusíš nic dělat.
 
 ## Postup: návrat
 
@@ -25,7 +25,7 @@ Když vynecháš den, máš dvě možnosti. Buď si řekneš „zítra znovu", n
 
 **2. Vrať se jen na dvě minuty.** Ne na dvacet. Na dvě. První den je cílem to udělat, ne to udělat dobře.
 
-**3. Začni věcí, která ti nejvíc chutnala.** Ne tou, která je „nejdůležitější". Návrat potřebuje příjemný začátek.
+**3. Začni věcí, která ti nejvíc chutnala.** Ne tou, která je „nejdůležitější“. Návrat potřebuje příjemný začátek.
 
 **4. Zapiš, co se stalo před vynecháním.** Byl to pracovní týden? Nemoc? Nuda? Když to víš, můžeš to příště čekat. Když ne, budeš překvapený znovu.
 
@@ -37,7 +37,7 @@ Když vynecháš den, máš dvě možnosti. Buď si řekneš „zítra znovu", n
 
 **Budeš si to vyčítat.** Vyčítání je zdroj, ze kterého se dá brát energie na tři dny. Potom vyhoří.
 
-**Budeš se tvářit, že se nic nestalo.** „Já to nedělám pravidelně, ale něco dělám." To je pravda a zároveň výmluva, protože nikdo nepozná rozdíl mezi tebou a tebou.
+**Budeš se tvářit, že se nic nestalo.** „Já to nedělám pravidelně, ale něco dělám.“ To je pravda a zároveň výmluva, protože nikdo nepozná rozdíl mezi tebou a tebou.
 
 ## Jak poznáš, že to funguje
 

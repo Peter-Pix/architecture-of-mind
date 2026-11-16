@@ -1,5 +1,5 @@
 {
-  "intro": "Protokoly, které jdou spustit bez laboratoře. Každý má hypotézu, metriku a pravidlo, kdy ho prohlásit za neúspěšný. Neúspěch se zapisuje stejně pečlivě jako úspěch — jinak si systém vždy najde důvod, proč měl pravdu.",
+  "intro": "Protokoly, které jdou spustit bez laboratoře. Každý má hypotézu, metriku a pravidlo, kdy ho prohlásit za neúspěšný. Neúspěch se zapisuje stejně pečlivě jako úspěch – jinak si systém vždy najde důvod, proč měl pravdu.",
   "experiments": [
     {
       "id": "e1",
@@ -58,7 +58,7 @@
         "Víra v dosažitelnost cíle (0–10) denně",
         "Objektivní výsledek (definovaný před startem)"
       ],
-      "confounds": "Nový projekt sám o sobě zvyšuje úsilí (Hawthorne efekt). Chybí kontrolní skupina — proto se měří i dny, kdy se protokol nedodržel.",
+      "confounds": "Nový projekt sám o sobě zvyšuje úsilí (Hawthorne efekt). Chybí kontrolní skupina – proto se měří i dny, kdy se protokol nedodržel.",
       "fail_if": "Výsledek není lepší než u stejného cíle bez protokolu v předchozím období.",
       "ethics": "Neslibovat výsledek. Cíl musí být v dosahu vlastního jednání, ne závislý na rozhodnutí jiných.",
       "sources": [
@@ -79,7 +79,7 @@
         "Subjektivní jistota před situací",
         "Video/audio záznam, pokud je k dispozici"
       ],
-      "confounds": "Souběžný reálný trénink — imagery nelze izolovat bez kontrolní podmínky.",
+      "confounds": "Souběžný reálný trénink – imagery nelze izolovat bez kontrolní podmínky.",
       "fail_if": "Žádný rozdíl proti dnům bez imagery ve stejné disciplíně.",
       "ethics": "Vizualizovat správná rozhodnutí, ne vítězství. U pokeru lze hrát správně a prohrát.",
       "sources": [
@@ -108,11 +108,11 @@
     },
     {
       "id": "e6",
-      "title": "Project Synchrony 001 — karetní test, verze 2",
+      "title": "Project Synchrony 001 – karetní test, verze 2",
       "duration": "2 fáze, 600 pokusů (A 200 + B 400)",
       "status": "navrzeno",
       "hypothesis": "h13",
-      "setup": "Počítač generuje cílový symbol ze čtyř možností (náhoda 25 %). Odesílatel ho vidí, příjemce ne. Příjemce zapíše tip dřív, než se cíl odhalí; odpověď se uzamkne s časem. Bez průběžné zpětné vazby. Test A: stejná místnost, vizuální kontakt, žádná řeč ani gesta, 200 pokusů. Test B: oddělené místnosti, žádný zrakový ani sluchový kontakt, 400 pokusů — primární test. Pořadí fází se losuje předem. Role odesílatele a příjemce jsou pevné v hlavním bloku, samostatný blok s obrácenými rolemi.",
+      "setup": "Počítač generuje cílový symbol ze čtyř možností (náhoda 25 %). Odesílatel ho vidí, příjemce ne. Příjemce zapíše tip dřív, než se cíl odhalí; odpověď se uzamkne s časem. Bez průběžné zpětné vazby. Test A: stejná místnost, vizuální kontakt, žádná řeč ani gesta, 200 pokusů. Test B: oddělené místnosti, žádný zrakový ani sluchový kontakt, 400 pokusů – primární test. Pořadí fází se losuje předem. Role odesílatele a příjemce jsou pevné v hlavním bloku, samostatný blok s obrácenými rolemi.",
       "measures": [
         "Úspěšnost v Testu B (% ze 400)",
         "Úspěšnost v Testu A (% ze 200)",
@@ -133,15 +133,15 @@
       ],
       "phases": [
         {
-          "name": "Fáze A — kontakt",
+          "name": "Fáze A – kontakt",
           "detail": "Stejná místnost, vizuální kontakt, 200 pokusů. Explorační: ukazuje, kolik úspěchu dokážou nevědomá vodítka."
         },
         {
-          "name": "Fáze B — izolace",
+          "name": "Fáze B – izolace",
           "detail": "Oddělené místnosti, 400 pokusů. Primární test; jediná fáze, ze které se vyvozuje závěr."
         },
         {
-          "name": "Fáze C — obrácené role",
+          "name": "Fáze C – obrácené role",
           "detail": "Samostatný blok po 100 pokusech, oddělené vyhodnocení. Zjišťuje, zda je efekt vázaný na osobu."
         }
       ],
@@ -149,7 +149,7 @@
         "Náhodné očekávání: 100 ze 400 (25 %).",
         "Primární hranice: 121 ze 400 (jednostranný binomický test, α = 1 %; přesně p = 0,00997).",
         "Síla testu při n = 400: 98 % pro skutečnou úspěšnost 35 %, 89 % pro 33 %, jen 48 % pro 30 %.",
-        "Test A (n = 200) má při α = 1 % hranici 66 ze 200 a sílu 75 % pro 35 % — proto je pouze explorační.",
+        "Test A (n = 200) má při α = 1 % hranici 66 ze 200 a sílu 75 % pro 35 % – proto je pouze explorační.",
         "95% interval spolehlivosti pro 25 %: ±8,5 p. b. při n = 100, ±6,0 při n = 200, ±4,2 při n = 400.",
         "Zakázáno: průběžné vyhodnocování a předčasné ukončení podle výsledků. Analýza až po dosažení 400 pokusů."
       ]

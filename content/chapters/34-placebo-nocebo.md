@@ -1,7 +1,7 @@
 ---
 id: "3.4"
 title: "Placebo a nocebo"
-subtitle: "Proč prášek, který nic neobsahuje, někdy zabere — a proč to není zázrak"
+subtitle: "Proč prášek, který nic neobsahuje, někdy zabere – a proč to není zázrak"
 status: koncept
 note: "Vysvětlovací část, psaná bez Petra. 16. 11. 2026."
 order: 3004
@@ -9,13 +9,13 @@ order: 3004
 
 ## Nejkratší verze
 
-Očekávání mění to, co cítíš — a to je reálné, měřitelné a silně omezené.
+Očekávání mění to, co cítíš – a to je reálné, měřitelné a silně omezené.
 
 ## Poslední runda
 
 Placebo je jako když se v hospodě dohodnete, že poslední rundu platí ten, kdo nejdřív vstane. Najednou nikdo nechce vstát.
 
-Na tom, kdo má peníze, se nezměnilo nic. Změnilo se jen to, co lidi čekají, že se stane — a podle toho se začnou chovat.
+Na tom, kdo má peníze, se nezměnilo nic. Změnilo se jen to, co lidi čekají, že se stane – a podle toho se začnou chovat.
 
 ## Co se v tom děje
 
@@ -27,7 +27,7 @@ Mechanismus není jeden. Jsou tam nejméně tři vrstvy.
 
 **Za druhé: pozornost.** Čekáš změnu, tak ji hledáš. A co hledáš, to najdeš, protože pocit bolesti není konstanta.
 
-**Za třetí: podmíněná reakce.** Když prášek bereš pořád stejně — stejná barva, stejná chvíle, stejná sklenice — tělo se naučí reagovat na ty znaky. Znak sám pak umí spustit část účinku.
+**Za třetí: podmíněná reakce.** Když prášek bereš pořád stejně – stejná barva, stejná chvíle, stejná sklenice – tělo se naučí reagovat na ty znaky. Znak sám pak umí spustit část účinku.
 
 A nocebo je totéž z druhé strany. Když ti někdo řekne, že po tom prášku je ti špatně, tak ti často špatně je. Ne proto, že bys byl slabý. Proto, že očekávání je součást toho, jak tělo reaguje.
 
@@ -45,7 +45,7 @@ Když ti někdo tvrdí, že prášek bez účinné látky vyléčil rakovinu, ta
 
 Placebo funguje i tehdy, když člověk **ví**, že je to placebo. Říká se tomu open-label placebo. Efekty jsou menší než u klasického placeba, ale objevují se.
 
-To znamená, že to není jen podvod na nevědomou část hlavy. Funguje i rituál sám — když ho děláš s očekáváním, že to něco udělá.
+To znamená, že to není jen podvod na nevědomou část hlavy. Funguje i rituál sám – když ho děláš s očekáváním, že to něco udělá.
 
 A tím se dostáváme na tenkou hranici: **rituál má reálný efekt. Ale jen na to, co se dá pocítit.**
 
@@ -57,7 +57,7 @@ Nedělej to ale u věcí, kde jde o objektivní výsledek. Tam očekávání nep
 
 ## Kde to lidi pletou
 
-**Pletou si „placebo zabralo" s „onemocnění zmizelo".** První je často pravda. Druhé málokdy.
+**Pletou si „placebo zabralo“ s „onemocnění zmizelo“.** První je často pravda. Druhé málokdy.
 
 **Pletou si nocebo se slabostí.** Není to slabost. Je to běžná vlastnost nervové soustavy. A nocebo je silnější u lidí, kteří víc sledují svoje tělo.
 

@@ -1,7 +1,7 @@
 ---
 id: s11
 order: 11
-title: "Vědomí jako přijímač i vysílač — NLP a přeprogramování"
+title: "Vědomí jako přijímač i vysílač – NLP a přeprogramování"
 author: petr
 role: odpoved
 date: 2026-11-16

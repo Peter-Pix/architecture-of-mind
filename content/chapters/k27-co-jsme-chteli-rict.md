@@ -3,7 +3,7 @@ id: "k27"
 title: "Co jsme tím chtěli říct"
 subtitle: "Závěr, který není shrnutím"
 status: koncept
-note: Plná verze, část 7 — Závěr. 16. 11. 2026.
+note: Plná verze, část 7 – Závěr. 16. 11. 2026.
 order: 1027
 ---
 
@@ -11,7 +11,7 @@ order: 1027
 
 Kdybych měl celou tuhle knihu zkrátit na jednu větu, je to tahle:
 
-**Mysl je nástroj, který se dá trénovat — a nikdo to za tebe neudělá.**
+**Mysl je nástroj, který se dá trénovat – a nikdo to za tebe neudělá.**
 
 Všechno ostatní je vysvětlení, proč to platí, a návod, jak na to. Ale ta věta je jádro a zbytek se z ní dá odvodit.
 
@@ -19,13 +19,13 @@ Všechno ostatní je vysvětlení, proč to platí, a návod, jak na to. Ale ta 
 
 Nebyl tam zákon přitažlivosti. Nebyly tam sliby, že do roka budeš mít jiný život. Nebyla tam žádná technika, která funguje bez toho, že bys něco udělal.
 
-A nebylo tam ani to, že by to mělo být snadné. Většina kapitol končí nějakým cvičením a většina těch cvičení je nepříjemná — protože mění to, jak se na sebe díváš, a to je vždycky nepříjemné.
+A nebylo tam ani to, že by to mělo být snadné. Většina kapitol končí nějakým cvičením a většina těch cvičení je nepříjemná – protože mění to, jak se na sebe díváš, a to je vždycky nepříjemné.
 
 ## Co tam bylo
 
 Tři věci, které se opakují ve všech částech.
 
-**Za prvé: rozklad.** Každý velký problém se v téhle knize rozložil na malé věci. „Nemám se rád" se rozpadlo na tři hlasy. „Nedaří se mi" se rozpadlo na jednu větu a jedno chování. „Nemůžu se přinutit" se rozpadlo na dvě minuty a jednu kotvu. Rozklad je celá metoda. Ne motivace, ne síla, ne odhodlání. Rozklad.
+**Za prvé: rozklad.** Každý velký problém se v téhle knize rozložil na malé věci. „Nemám se rád“ se rozpadlo na tři hlasy. „Nedaří se mi“ se rozpadlo na jednu větu a jedno chování. „Nemůžu se přinutit“ se rozpadlo na dvě minuty a jednu kotvu. Rozklad je celá metoda. Ne motivace, ne síla, ne odhodlání. Rozklad.
 
 **Za druhé: trénink.** Všechno, co v té knize je, se dá natrénovat a všechno se dá zkazit vynecháním. Nácvik komunikace, nácvik myšlenky, nácvik rozhodnutí. Není to o tom, že to jednou pochopíš. Je to o tom, že to budeš dělat, když se ti nebude chtít.
 
@@ -43,11 +43,11 @@ A je jich tam hodně. Když si je všechny vypíšeš, vypadá to jako plán na 
 
 **Vyber si jedno cvičení. To, které tě nejvíc štve.** Protože to, které tě štve, je to, které se týká věci, kvůli které jsi tu knihu otevřel.
 
-A dělej ho dvě minuty denně, čtyři týdny. Ne dokonale. Ne každý den. Ale když vynecháš, vrať se — protože návraty jsou to, co rozhoduje.
+A dělej ho dvě minuty denně, čtyři týdny. Ne dokonale. Ne každý den. Ale když vynecháš, vrať se – protože návraty jsou to, co rozhoduje.
 
 ## Co tahle kniha neumí
 
-Neumí nahradit terapii, když je potřeba. Neumí nahradit lékaře. Neumí vyřešit věci, které nejsou o tobě — dluhy, které nemáš z čeho zaplatit, lidi, kteří se k tobě chovají špatně, systém, který tě drtí.
+Neumí nahradit terapii, když je potřeba. Neumí nahradit lékaře. Neumí vyřešit věci, které nejsou o tobě – dluhy, které nemáš z čeho zaplatit, lidi, kteří se k tobě chovají špatně, systém, který tě drtí.
 
 A neumí to udělat za tebe. Což je jediná věc, kterou jsem v téhle knize opravdu nechtěl zamlčet.
 
@@ -63,6 +63,6 @@ A když se to povede, poznáš to podle jednoho: začneš mít méně příběh�
 
 1. Mysl je nástroj, který se dá trénovat. Nikdo to za tebe neudělá.
 2. Metoda není motivace. Metoda je rozklad, trénink a přiznaná hranice.
-3. Cvičení jsou jediná část, která se přenese do života. Vyber si jedno — to, které tě nejvíc štve.
+3. Cvičení jsou jediná část, která se přenese do života. Vyber si jedno – to, které tě nejvíc štve.
 4. Dvě minuty denně, čtyři týdny, s návraty. Ne dokonale.
 5. Kniha neumí nahradit pomoc, kterou potřebuješ od lidí. Neumí to udělat za tebe.

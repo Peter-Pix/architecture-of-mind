@@ -1,7 +1,7 @@
 ---
 id: s10
 order: 10
-title: "Víra, pole a karty — co jsem sám zažil"
+title: "Víra, pole a karty – co jsem sám zažil"
 author: petr
 role: odpoved
 date: 2026-11-16

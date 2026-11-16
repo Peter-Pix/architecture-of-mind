@@ -1,7 +1,7 @@
 ---
 id: s14
 order: 14
-title: "Experiment 001 — Partner Synchronization Test (návrh)"
+title: "Experiment 001 – Partner Synchronization Test (návrh)"
 author: ai
 role: analyza
 date: 2026-11-16

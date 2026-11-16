@@ -3,7 +3,7 @@ id: "k20"
 title: "Pozornost a telefon"
 subtitle: "Bez pozornosti nefunguje ani jedna technika v téhle knize"
 status: koncept
-note: Plná verze, část 6 — Život. 16. 11. 2026.
+note: Plná verze, část 6 – Život. 16. 11. 2026.
 order: 1020
 ---
 
@@ -11,13 +11,13 @@ order: 1020
 
 Ráno: telefon. Večer: telefon. Mezi tím ho zkontroluješ stokrát a ani o tom nevíš.
 
-To není návyk, to je rozbitá pozornost — a je to problém pro tuhle knihu, protože všechno, co v ní je, potřebuje jedno: chvíli soustředění na jednu věc.
+To není návyk, to je rozbitá pozornost – a je to problém pro tuhle knihu, protože všechno, co v ní je, potřebuje jedno: chvíli soustředění na jednu věc.
 
 Vizualizace, kterou přerušíš, není vizualizace. Věta, kterou si řekneš mezi dvěma notifikacemi, nemá váhu. Deník, který píšeš jednou rukou a druhou scrolluješ, nemá data.
 
 ## Co se s pozorností děje
 
-Pozornost není jedna věc. Jsou nejméně tři: vybíráš, na co se soustředíš, udržuješ to, a přepínáš. Telefon trénuje hlavně to třetí. Neustálé přepínání je dovednost — a cvičíš ji celý den, takže jsi v ní dobrý.
+Pozornost není jedna věc. Jsou nejméně tři: vybíráš, na co se soustředíš, udržuješ to, a přepínáš. Telefon trénuje hlavně to třetí. Neustálé přepínání je dovednost – a cvičíš ji celý den, takže jsi v ní dobrý.
 
 Problém je, že kniha potřebuje první dvě.
 
@@ -25,7 +25,7 @@ Každé přepnutí má navíc cenu. Když se vrátíš k věci, kterou jsi děla
 
 ## Postup: tři pravidla
 
-**1. Prvních dvacet minut dne bez telefonu.** Ne hodinu, ne „digitální detox". Dvacet minut. Než se rozjede hlava, potřebuješ mít šanci ji nastavit sám.
+**1. Prvních dvacet minut dne bez telefonu.** Ne hodinu, ne „digitální detox“. Dvacet minut. Než se rozjede hlava, potřebuješ mít šanci ji nastavit sám.
 
 **2. Telefon mimo dosah, když pracuješ.** Ne otočený displejem dolů. V jiné místnosti. Vzdálenost je jediná věc, která funguje, protože vůle je slabá a vzdálenost ne.
 
@@ -33,7 +33,7 @@ Každé přepnutí má navíc cenu. Když se vrátíš k věci, kterou jsi děla
 
 ## Kde se to pokazí
 
-**Uděláš z toho morálku.** „Nemám sebekázeň." Nemáš, a nikdo nemá — proto to řešíme vzdáleností, ne silou vůle.
+**Uděláš z toho morálku.** „Nemám sebekázeň.“ Nemáš, a nikdo nemá – proto to řešíme vzdáleností, ne silou vůle.
 
 **Budeš se trestat.** Aplikace, které ti blokují telefon, fungují jen když je chceš. Když je nechceš, obejdeš je za dvě vteřiny.
 

@@ -5,7 +5,7 @@ title: "Emoce jako instinktivní myšlenky a zesilovač"
 author: petr
 role: odpoved
 date: 2026-11-16
-summary: "Emoce jsou rychlé instinktivní myšlenky (přiblížit/utéct/zkoumat). Spojená myšlenka a silná emoce je nejsilnější hybná síla člověka — letadlo jako důkaz spolupráce myšlenky a touhy."
+summary: "Emoce jsou rychlé instinktivní myšlenky (přiblížit/utéct/zkoumat). Spojená myšlenka a silná emoce je nejsilnější hybná síla člověka – letadlo jako důkaz spolupráce myšlenky a touhy."
 tags: ["emoce", "instinkt", "hybna-sila", "spoluprace", "zesilovani"]
 ---
 

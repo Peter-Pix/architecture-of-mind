@@ -5,7 +5,7 @@ title: "Neverbálka, sociální rezonance a společná realita"
 author: petr
 role: vlastni-myslenka
 date: 2026-11-16
-summary: "Vnitřní stav se projeví v neverbální komunikaci a šíří se dál — pokladna, taxík, úřad. Analogie Stable Diffusion pro sdílenou realitu, úvaha o kočkách (Umwelt) a o myšlence jako předloze každé věci."
+summary: "Vnitřní stav se projeví v neverbální komunikaci a šíří se dál – pokladna, taxík, úřad. Analogie Stable Diffusion pro sdílenou realitu, úvaha o kočkách (Umwelt) a o myšlence jako předloze každé věci."
 tags: ["socialni", "neverbalka", "realita"]
 ---
 

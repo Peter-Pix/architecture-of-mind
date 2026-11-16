@@ -1,5 +1,5 @@
 {
-  "intro": "Vlastní hypotézy projektu. Nejsou to fakta ani citace — jsou to pracovní tvrzení, která mají být testována. Každá má status, míru jistoty a cestu, jak ji vyvrátit.",
+  "intro": "Vlastní hypotézy projektu. Nejsou to fakta ani citace – jsou to pracovní tvrzení, která mají být testována. Každá má status, míru jistoty a cestu, jak ji vyvrátit.",
   "hypotheses": [
     {
       "id": "h1",
@@ -16,7 +16,7 @@
         "c23"
       ],
       "falsifies": "Pokud se po 90 dnech nezmění měřitelné chování ani výsledky při dodržení protokolu, hypotéza v této podobě neobstojí.",
-      "note": "Nepotřebuje žádnou novou fyziku. To je její výhoda i limit — nevysvětlí „přitažení“ nezávislé na jednání.",
+      "note": "Nepotřebuje žádnou novou fyziku. To je její výhoda i limit – nevysvětlí „přitažení“ nezávislé na jednání.",
       "sources": [
         "s03",
         "s09"
@@ -27,7 +27,7 @@
       "name": "Time Reframing Effect",
       "status": "testovana",
       "confidence": 0.6,
-      "statement": "Vědomá reinterpretace minulé zkušenosti mění současné sebepojetí a pravděpodobnost budoucího jednání — aniž by se změnil obsah události.",
+      "statement": "Vědomá reinterpretace minulé zkušenosti mění současné sebepojetí a pravděpodobnost budoucího jednání – aniž by se změnil obsah události.",
       "mechanism": "Aktivace vzpomínky → nová perspektiva → nové emoční spojení → integrace → jiné automatické chování.",
       "supports": [
         "c07",
@@ -46,7 +46,7 @@
       "name": "Social Resonance",
       "status": "testovana",
       "confidence": 0.75,
-      "statement": "Vnitřní stav člověka se projeví v neverbální komunikaci a mění emoční stav a chování lidí v jeho okolí — a to i bez slov.",
+      "statement": "Vnitřní stav člověka se projeví v neverbální komunikaci a mění emoční stav a chování lidí v jeho okolí – a to i bez slov.",
       "mechanism": "Stav → projev (hlas, výraz, postoj, tempo) → mimikry a interpretace u druhého → jeho stav → jeho chování zpět.",
       "supports": [
         "c03",
@@ -108,7 +108,7 @@
         "c15"
       ],
       "falsifies": "Pokud počet opakování a emoční intenzita nepredikují změnu přesvědčení, hypotéza neplatí.",
-      "note": "Prakticky nejdůležitější hypotéza knihy — určuje dávkování metody.",
+      "note": "Prakticky nejdůležitější hypotéza knihy – určuje dávkování metody.",
       "sources": [
         "s08"
       ]
@@ -123,7 +123,7 @@
       "supports": [
         "c08"
       ],
-      "falsifies": "Přímé měření struktury vody v těle v závislosti na emočním stavu — neexistuje.",
+      "falsifies": "Přímé měření struktury vody v těle v závislosti na emočním stavu – neexistuje.",
       "note": "Zachovat jako básnický obraz, ne jako teorii. Nahrazeno dobře doloženou cestou přes ANS a hormony.",
       "sources": [
         "s01",
@@ -153,7 +153,7 @@
       "name": "Biologické pole jako nosič informace",
       "status": "otevrena",
       "confidence": 0.25,
-      "statement": "Elektromagnetická pole mozku a srdce mohou nést informaci, kterou druhý člověk v blízkosti rozliší i bez známých smyslů — a vysvětlují tak část jevů, které si lidé vyprávějí jako „přenos myšlenek“.",
+      "statement": "Elektromagnetická pole mozku a srdce mohou nést informaci, kterou druhý člověk v blízkosti rozliší i bez známých smyslů – a vysvětlují tak část jevů, které si lidé vyprávějí jako „přenos myšlenek“.",
       "mechanism": "Měřitelné pole → otázka, zda nese rozlišitelnou informaci → příjemce → efekt by musel zmizet se stíněním a vzdáleností.",
       "supports": [
         "c39"
@@ -178,7 +178,7 @@
         "c14",
         "c19"
       ],
-      "falsifies": "Pokud se veškerý efekt dá vysvětlit selektivní pozorností, očekáváním a chováním, je „ladění“ jen metafora pro pozornost — hypotéza se redukuje na h1 a h3.",
+      "falsifies": "Pokud se veškerý efekt dá vysvětlit selektivní pozorností, očekáváním a chováním, je „ladění“ jen metafora pro pozornost – hypotéza se redukuje na h1 a h3.",
       "note": "Riziko: z metafory se stane vysvětlení. „Naladil jsem se na jinou realitu“ nesmí znamenat víc než „jinak jsem se díval, rozhodoval a jednal“.",
       "sources": [
         "s11",
@@ -198,7 +198,7 @@
         "c10"
       ],
       "falsifies": "Pokud u lidí s vysokou sebekontrolou nezáleží na emočním náboji a rozhoduje jen jasnost myšlenky, je emoce v modelu nadbytečná.",
-      "note": "Letadlo jako příklad: myšlenka + touha + spolupráce. Chybí kterýkoli člen a neletí to — a to se dá testovat v malém (e3).",
+      "note": "Letadlo jako příklad: myšlenka + touha + spolupráce. Chybí kterýkoli člen a neletí to – a to se dá testovat v malém (e3).",
       "sources": [
         "s12"
       ]
@@ -208,7 +208,7 @@
       "name": "Jazyk jako programovací jazyk",
       "status": "testovana",
       "confidence": 0.55,
-      "statement": "Opakovaná formulace prožitku mění jeho emoční náboj a následné automatické chování — člověk si „programuje“ mozek každou větou, kterou si řekne, i když to nedělá vědomě.",
+      "statement": "Opakovaná formulace prožitku mění jeho emoční náboj a následné automatické chování – člověk si „programuje“ mozek každou větou, kterou si řekne, i když to nedělá vědomě.",
       "mechanism": "Slovo → aktivace asociací → emoční odezva → očekávání → chování → nová zkušenost.",
       "supports": [
         "c37"
@@ -230,7 +230,7 @@
         "c36"
       ],
       "falsifies": "Pokud v Testu B (izolace, 400 pokusů) nepřekročí hranici 121/400 ani jedna dvojice a rozdíl mezi blízkou a náhodnou dvojicí nebude větší než vnitřní variabilita, hypotéza padá.",
-      "note": "Hypotéza záměrně pokrývá dvě konkurenční vysvětlení — nevědomá vodítka (Test A) a anomální přenos (Test B). Proto se testují odděleně a primární je až Test B.",
+      "note": "Hypotéza záměrně pokrývá dvě konkurenční vysvětlení – nevědomá vodítka (Test A) a anomální přenos (Test B). Proto se testují odděleně a primární je až Test B.",
       "sources": [
         "s10",
         "s13",
@@ -250,7 +250,7 @@
         "c14"
       ],
       "falsifies": "Pokud v e3 vyjde vliv na vzdálenou budoucnost menší nebo stejný jako na blízkou (při stejné míře úsilí), nebo pokud model nepřinese žádnou predikci nad rámec pozornosti a plánování, je to jen poetický popis.",
-      "note": "Nejlepší část téhle hypotézy je testovatelná: vzdálenost horizontu vs. ochota jednat. Nejhorší část („realita se vyskytuje kvantově“) je metafora — kvantová mechanika s rozhodováním nemá nic společného.",
+      "note": "Nejlepší část téhle hypotézy je testovatelná: vzdálenost horizontu vs. ochota jednat. Nejhorší část („realita se vyskytuje kvantově“) je metafora – kvantová mechanika s rozhodováním nemá nic společného.",
       "sources": [
         "s17",
         "s18"
@@ -278,13 +278,13 @@
       "name": "Dominantní myšlenky jako pravděpodobnost",
       "status": "k testování",
       "confidence": 0.35,
-      "statement": "Dominantní myšlenkové a emoční vzorce předcházejí událostem častěji, než odpovídá náhodě — a to prostřednictvím pozornosti, chování a výkladu, ne přímým působením na vnější svět.",
+      "statement": "Dominantní myšlenkové a emoční vzorce předcházejí událostem častěji, než odpovídá náhodě – a to prostřednictvím pozornosti, chování a výkladu, ne přímým působením na vnější svět.",
       "mechanism": "Dominantní myšlenka + emoce → selektivní pozornost → volba chování → reakce okolí → potvrzení nebo vyvrácení původní myšlenky.",
       "supports": [
         "c44"
       ],
       "falsifies": "Když prospektivní deník se 30+ predikcemi zapsanými předem neukáže podíl shod vyšší než u náhodných predikcí stejné konkrétnosti, hypotéza v této podobě neobstojí.",
-      "note": "Vlastní myšlenka autora. Zpětný pohled ji nedokazuje — proto se vede jako hypotéza a testuje se deníkem dominantních myšlenek.",
+      "note": "Vlastní myšlenka autora. Zpětný pohled ji nedokazuje – proto se vede jako hypotéza a testuje se deníkem dominantních myšlenek.",
       "sources": []
     },
     {

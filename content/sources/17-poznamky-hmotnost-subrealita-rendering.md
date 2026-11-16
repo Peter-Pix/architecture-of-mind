@@ -1,7 +1,7 @@
 ---
 id: s17
 order: 17
-title: "Poznámky z telefonu — hmotnost myšlenky, sub-realita v kvantech, vyrenderovaná realita"
+title: "Poznámky z telefonu – hmotnost myšlenky, sub-realita v kvantech, vyrenderovaná realita"
 author: petr
 role: vlastni-myslenka
 date: 2026-11-16

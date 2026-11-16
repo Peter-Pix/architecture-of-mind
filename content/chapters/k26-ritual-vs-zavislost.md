@@ -3,13 +3,13 @@ id: "k26"
 title: "Rituál versus závislost na rituálu"
 subtitle: "Kdy se z pomůcky stane pověra"
 status: koncept
-note: Plná verze, část 6 — Život. 16. 11. 2026.
+note: Plná verze, část 6 – Život. 16. 11. 2026.
 order: 1026
 ---
 
 ## Když to nepůjde bez svíčky
 
-Začneš s něčím jednoduchým. Tři věty ráno, zápis večer. Za měsíc k tomu přidáš hudbu. Za dva měsíce to musíš dělat na tom jednom místě, protože jinde to „nejde".
+Začneš s něčím jednoduchým. Tři věty ráno, zápis večer. Za měsíc k tomu přidáš hudbu. Za dva měsíce to musíš dělat na tom jednom místě, protože jinde to „nejde“.
 
 V tu chvíli se z pomůcky stal rituál. A rituál je dobrý sluha a špatný pán.
 
@@ -17,7 +17,7 @@ V tu chvíli se z pomůcky stal rituál. A rituál je dobrý sluha a špatný p�
 
 Rituál je zkratka. Když děláš pořád to samé, hlava se přestane ptát a začne rovnou pracovat. Proto mají sportovci svoje rutiny a proto to lidi dělají.
 
-Rituál taky snižuje úzkost — tím, že dá strukturu tam, kde je nejistota. To je užitečné. A taky je to důvod, proč se na něm dá ztroskotat.
+Rituál taky snižuje úzkost – tím, že dá strukturu tam, kde je nejistota. To je užitečné. A taky je to důvod, proč se na něm dá ztroskotat.
 
 ## Tři znaky, že je to špatně
 
@@ -41,7 +41,7 @@ Rituál taky snižuje úzkost — tím, že dá strukturu tam, kde je nejistota.
 
 **Budeš si to hlídat.** Kontrola rituálu je další rituál.
 
-**Budeš z toho mít identitu.** „Já jsem člověk, který má ranní praxi." Pak ji budeš bránit místo toho, abys ji používal.
+**Budeš z toho mít identitu.** „Já jsem člověk, který má ranní praxi.“ Pak ji budeš bránit místo toho, abys ji používal.
 
 **Budeš rituál zneužívat jako odklad.** Příprava je příjemná a práce ne. Když se příprava protáhne, není to příprava.
 

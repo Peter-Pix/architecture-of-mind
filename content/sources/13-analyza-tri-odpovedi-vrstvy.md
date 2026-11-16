@@ -1,7 +1,7 @@
 ---
 id: s13
 order: 13
-title: "Analýza tří odpovědí — filtr vs. přímý vliv, HeartMath, kognitivní amplifikace"
+title: "Analýza tří odpovědí – filtr vs. přímý vliv, HeartMath, kognitivní amplifikace"
 author: ai
 role: analyza
 date: 2026-11-16

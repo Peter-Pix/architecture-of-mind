@@ -1,7 +1,7 @@
 ---
 id: s18
 order: 18
-title: "Analýza poznámek — čtyři směry, Reality Rendering Hypothesis, Mind Architecture"
+title: "Analýza poznámek – čtyři směry, Reality Rendering Hypothesis, Mind Architecture"
 author: ai
 role: analyza
 date: 2026-11-16

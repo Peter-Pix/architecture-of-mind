@@ -12,7 +12,8 @@
     "test": "node scripts/test-synchrony.mjs && node scripts/smoke.mjs",
     "sample": "node scripts/build-sample.mjs",
     "pdf": "node scripts/build-sample.mjs && node scripts/build-pdf.mjs",
-    "book": "npm run content && npm run sample && npm run pdf"
+    "book": "npm run content && npm run sample && npm run pdf",
+    "typo": "node scripts/check-typography.mjs"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

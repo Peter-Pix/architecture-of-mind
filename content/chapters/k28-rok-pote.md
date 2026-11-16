@@ -39,7 +39,7 @@ To není selhání metody. To je normální stav člověka, který něco dělá.
 
 Když chceš vědět, jestli to mělo smysl, polož si tři otázky.
 
-**1. Odpovídám jinak, než jsem odpovídal?** Ne lépe. Jinak. Když se tě někdo zeptá, co děláš, když se něco pokazí — řekneš jinou věc než před rokem?
+**1. Odpovídám jinak, než jsem odpovídal?** Ne lépe. Jinak. Když se tě někdo zeptá, co děláš, když se něco pokazí – řekneš jinou věc než před rokem?
 
 **2. Mám v ruce něco, co jsem před rokem neměl?** Větu, postup, zápis, člověka. Hmatatelnou věc.
 
@@ -49,10 +49,10 @@ Když jsou všechny tři ne, není to důvod k sebeobžalobě. Je to informace: 
 
 ## Poslední stránka
 
-Tuhle knihu jsem nepsal proto, aby ti bylo lépe. Psal jsem ji proto, aby ses o sebe mohl opřít — protože na konci ti zůstane jedna jistota a je dobré, když je tvoje.
+Tuhle knihu jsem nepsal proto, aby ti bylo lépe. Psal jsem ji proto, aby ses o sebe mohl opřít – protože na konci ti zůstane jedna jistota a je dobré, když je tvoje.
 
 Nikdo to za tebe neudělá. A to je dobrá zpráva, protože to znamená, že to není o tom, jestli potkáš správného člověka, správnou knihu nebo správnou dobu.
 
 Je to o tom, jestli zítra ráno napíšeš tři věty.
 
-Tak zítra. A když ne zítra, tak pozítří — protože návraty se počítají, ne dny v řadě.
+Tak zítra. A když ne zítra, tak pozítří – protože návraty se počítají, ne dny v řadě.

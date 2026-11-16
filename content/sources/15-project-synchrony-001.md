@@ -1,7 +1,7 @@
 ---
 id: s15
 order: 15
-title: "Project Synchrony 001 — metodika, statistika a roadmapa"
+title: "Project Synchrony 001 – metodika, statistika a roadmapa"
 author: ai
 role: analyza
 date: 2026-11-16

@@ -19,7 +19,7 @@ Nepamatuju si, co přesně jsem tenkrát řekl. Pamatuju si, jak mi u toho bylo.
 
 Tak mě napadlo: co když to jde obrátit? Když si tu vzpomínku vybavím s jinou emocí, změní se něco? Ne v tom, co se stalo. V tom, jak mě to drží dneska.
 
-Zkusil jsem to. U pár věcí to povolilo. U jiných ne. A u některých jsem zjistil, že jsem si to celou dobu vykládal špatně. Ne že bych si lhal. Jen jsem se na to díval očima člověka, kterej v tom tenkrát byl — a ne očima člověka, kterej to přežil a něco se u toho naučil.
+Zkusil jsem to. U pár věcí to povolilo. U jiných ne. A u některých jsem zjistil, že jsem si to celou dobu vykládal špatně. Ne že bych si lhal. Jen jsem se na to díval očima člověka, kterej v tom tenkrát byl – a ne očima člověka, kterej to přežil a něco se u toho naučil.
 
 To je celý. Zbytek je technika.
 
@@ -27,7 +27,7 @@ To je celý. Zbytek je technika.
 
 Protože mě štvalo, kolik lidí kolem mě vypadá, že maj hlavu nastavenou proti sobě. A netuší to. Myslej si, že jsou líní. Že nemaj talent. Že nemaj štěstí. Přitom jenom nikdy neslyšeli, že s tím jde pracovat.
 
-A druhá věc, která mě štvala ještě víc: kolik knížek o tom už existuje — a jak jsou napsaný.
+A druhá věc, která mě štvala ještě víc: kolik knížek o tom už existuje – a jak jsou napsaný.
 
 Buď jako motivační řeči. Velebíme úspěch, citujeme lidi, co to dokázali, a končíme u toho, že musíš věřit. Jenže víra bez postupu je jen nálada. Vydrží do prvního kopance.
 
@@ -39,7 +39,7 @@ Chci něco mezi tím. Návod, u kterého nemusíš mít titul, aby ti dával smy
 
 Je to příručka. Ne filozofie. Ne sbírka citátů.
 
-Jde o to, jak aktivně pracovat s vlastní hlavou. Jak ji vědomě nastavovat takovým směrem, aby ses dostal tam, kam jsi se rozhodl jít. A jak si to ověřit — protože bez ověření je to jen řeči.
+Jde o to, jak aktivně pracovat s vlastní hlavou. Jak ji vědomě nastavovat takovým směrem, aby ses dostal tam, kam jsi se rozhodl jít. A jak si to ověřit – protože bez ověření je to jen řeči.
 
 Postavil jsem to na třech nástrojích:
 
@@ -49,7 +49,7 @@ Postavil jsem to na třech nástrojích:
 
 **Zápis.** Bez něj nevíš, jestli se něco změnilo. Všechno ostatní je pocit. A pocit si pamatuje jen to, co se mu hodí.
 
-A jedno pravidlo, které platí pro celou knihu: **myšlenka sama o sobě není čin.** Ale každý čin začal myšlenkou. Kdo to zkouší obráceně — jen si to myslet a nic nedělat — skončí s pocitem, že to nefunguje. A bude mít pravdu.
+A jedno pravidlo, které platí pro celou knihu: **myšlenka sama o sobě není čin.** Ale každý čin začal myšlenkou. Kdo to zkouší obráceně – jen si to myslet a nic nedělat – skončí s pocitem, že to nefunguje. A bude mít pravdu.
 
 ## Co tahle kniha není
 
@@ -69,7 +69,7 @@ Když jsem se ptal lidí, kdy si nejvíc připadají slabí, skoro všichni řek
 
 Ne náhodou.
 
-Ráno je hlava prázdná. Ještě nemáš v sobě naloženo to, co ti během dne přivezou druhý. První věta, kterou si řekneš, je vlastně nastavení na celý den. Většina lidí tam řekne: „kurva, už zase". A pak se diví.
+Ráno je hlava prázdná. Ještě nemáš v sobě naloženo to, co ti během dne přivezou druhý. První věta, kterou si řekneš, je vlastně nastavení na celý den. Většina lidí tam řekne: „kurva, už zase“. A pak se diví.
 
 Večer je to jinak. Už nemáš kam utéct. Nemáš co dělat. Takže se ti vrací to, co jsi přes den nestihl zpracovat. A protože jsi unavenej, bereš to nejhorší možnou verzí.
 
@@ -79,23 +79,23 @@ Přesně proto je většina téhle knihy postavená na dvou chvílích denně. M
 
 Nechci, abys mi věřil. Chci, abys to zkusil.
 
-Tohle jsou věty, které si můžeš ráno a večer říct. Nejsou magické. Fungují proto, že ti nastaví pozornost a rozhodnutí — a pozornost a rozhodnutí jsou jediné dvě věci, které máš v každé situaci opravdu pod kontrolou.
+Tohle jsou věty, které si můžeš ráno a večer říct. Nejsou magické. Fungují proto, že ti nastaví pozornost a rozhodnutí – a pozornost a rozhodnutí jsou jediné dvě věci, které máš v každé situaci opravdu pod kontrolou.
 
 Ráno:
 
-> „Dneska udělám jednu věc pořádně. Ne pět věcí napůl."
+> „Dneska udělám jednu věc pořádně. Ne pět věcí napůl.“
 
-> „Nemusím mít náladu. Musím začít."
+> „Nemusím mít náladu. Musím začít.“
 
-> „Vím, proč to dělám. To mi stačí na první krok."
+> „Vím, proč to dělám. To mi stačí na první krok.“
 
 Večer:
 
-> „Co se dneska povedlo, si nechám. Co ne, to tady zůstane."
+> „Co se dneska povedlo, si nechám. Co ne, to tady zůstane.“
 
-> „To, co mě tíží, je vzpomínka. Ne hrozba."
+> „To, co mě tíží, je vzpomínka. Ne hrozba.“
 
-> „Zítra mám jeden úkol. Jeden stačí."
+> „Zítra mám jeden úkol. Jeden stačí.“
 
 Celá sada je v další kapitole, včetně toho, proč zrovna tyhle věty a jak si je upravit, když ti přestanou sedět.
 
@@ -113,9 +113,9 @@ A když ti to půjde, neznamená to, že jsi objevil tajemství vesmíru. Znamen
 
 Nepíšu to jako někdo, kdo má hotovo. Píšu to jako někdo, kdo to zkouší a má pár let náskok v tom, že si to zapisuje.
 
-Mám za sebe jednu zkušenost, kterou považuju za nejsilnější v celém životě: že se dá změnit vztah k věcem, které se změnit nedají. Ne obsah. Vztah. A že to má důsledky — v tom, co si dovolíš, komu se ozveš, co začneš a co konečně necháš bejt.
+Mám za sebe jednu zkušenost, kterou považuju za nejsilnější v celém životě: že se dá změnit vztah k věcem, které se změnit nedají. Ne obsah. Vztah. A že to má důsledky – v tom, co si dovolíš, komu se ozveš, co začneš a co konečně necháš bejt.
 
-Kdyby tahle kniha udělala jen tohle — že si pár lidí přestane myslet, že je s nima něco špatně — tak to stálo za to.
+Kdyby tahle kniha udělala jen tohle – že si pár lidí přestane myslet, že je s nima něco špatně – tak to stálo za to.
 
 Nepotřebuješ k tomu perpetuum mobile, stroj času ani rychlost světla.
 

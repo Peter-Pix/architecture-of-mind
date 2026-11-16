@@ -11,7 +11,7 @@ order: 1004
 
 Kdyby práce s myslí fungovala na všechno, nepotřebovali by ti lidé prodávat kurz.
 
-Všiml jsem si jedné věci. Čím víc někdo o síle myšlení mluví, tím dražší má webinář. A tím méně konkrétních věcí slíbí. Věty jako „změň své vibrace" se nedají vyvrátit, a proto se dobře prodávají. Když se nic nezmění, není to chyba metody. Je to tvoje chyba — málo víry, málo práce na sobě.
+Všiml jsem si jedné věci. Čím víc někdo o síle myšlení mluví, tím dražší má webinář. A tím méně konkrétních věcí slíbí. Věty jako „změň své vibrace“ se nedají vyvrátit, a proto se dobře prodávají. Když se nic nezmění, není to chyba metody. Je to tvoje chyba – málo víry, málo práce na sobě.
 
 Tohle je ta nejlacinější podvodná konstrukce, jaká existuje. Všechno, co se nedá zkontrolovat, se dá vysvětlit tím, že jsi to dost nedělal.
 
@@ -23,7 +23,7 @@ Já ti slibuju jen to, co se dá zkontrolovat. A protože kontrola je otrava, za
 
 **Nevyhraje loterii.** Ani zápas, ani volby, ani soud. Na výsledek, který závisí na náhodě nebo na rozhodnutí jiných lidí, nemá tvoje hlava žádnou páku. Může ti zvýšit šanci, že se zúčastníš. Nemůže ti zvýšit šanci, že vyhraješ.
 
-**Nezmění ostatní.** Můžeš změnit, jak na ně reaguješ. Ne to, jací jsou. Kdo si myslí opak, stráví život snahou převychovat lidi, kteří o to nestojí — a na konci bude mít pravdu o tom, že ho nikdo neposlouchá.
+**Nezmění ostatní.** Můžeš změnit, jak na ně reaguješ. Ne to, jací jsou. Kdo si myslí opak, stráví život snahou převychovat lidi, kteří o to nestojí – a na konci bude mít pravdu o tom, že ho nikdo neposlouchá.
 
 **Nenahradí práci.** Neexistuje afirmace, po které by se věc udělala sama. Existuje jen afirmace, po které tu věc začneš dělat dřív. Rozdíl je celý den.
 
@@ -33,9 +33,9 @@ Já ti slibuju jen to, co se dá zkontrolovat. A protože kontrola je otrava, za
 
 **Rozhodne dřív, než se stihneš rozhodnout špatně.** Ranní věta ti nedá výsledek. Dá ti první krok. A první krok je v drtivé většině situací jediné, co rozhoduje o tom, jestli se něco stane.
 
-**Přesměruje pozornost.** V tom samém dni uvidíš jiné věci. Ne protože se změnily, ale protože ses na ně díval. Tomuhle se v psychologii říká všímavost a v praxi tomu říkáme „najednou si toho všímám".
+**Přesměruje pozornost.** V tom samém dni uvidíš jiné věci. Ne protože se změnily, ale protože ses na ně díval. Tomuhle se v psychologii říká všímavost a v praxi tomu říkáme „najednou si toho všímám“.
 
-**Zkrátí dobu, kdy se z toho hroutíš.** Když se něco podělá, nezůstaneš na zemi tři týdny. Zůstaneš tam odpoledne. To zní jako málo — dokud si neuvědomíš, že za rok je to dvacet tři týdnů, které jsi neztratil.
+**Zkrátí dobu, kdy se z toho hroutíš.** Když se něco podělá, nezůstaneš na zemi tři týdny. Zůstaneš tam odpoledne. To zní jako málo – dokud si neuvědomíš, že za rok je to dvacet tři týdnů, které jsi neztratil.
 
 **Zlepší to, co si dovolíš.** Většina lidí nežije špatně proto, že by nemohla. Žije tak, protože si nevěří na víc. A to je věc, se kterou se dá pracovat věcně: ne přesvědčováním, ale sbíráním malých důkazů.
 
@@ -43,7 +43,7 @@ Já ti slibuju jen to, co se dá zkontrolovat. A protože kontrola je otrava, za
 
 ## Proč je ten seznam krátký
 
-Když se na to podíváš, tak ten seznam „umí" vypadá docela obyčejně: pozornost, rozhodnutí, reakce, odvaha, vztah k minulosti.
+Když se na to podíváš, tak ten seznam „umí“ vypadá docela obyčejně: pozornost, rozhodnutí, reakce, odvaha, vztah k minulosti.
 
 Zdá se to málo. Jenže si představ, že bys tyhle pět věcí skutečně řídil. Ne dokonale. Ale víc, než teď.
 
@@ -55,9 +55,9 @@ Kde přesně zůstává místo pro to, co ti chybí?
 
 Tuhle hranici chci napsat nahlas, protože se přes ni chodí pořád.
 
-Když se něco pokazí v hlavě — úzkost, deprese, zhroucení — jde to k odborníkovi. Práce s myslí k tomu patří. Ne místo něj. **Vedle.**
+Když se něco pokazí v hlavě – úzkost, deprese, zhroucení – jde to k odborníkovi. Práce s myslí k tomu patří. Ne místo něj. **Vedle.**
 
-Rozdíl je v tom, co si od toho slibuješ. Když si řekneš „tohle mi pomůže to zvládat", jsi na správné straně hranice. Když si řekneš „tohle mi to vyléčí", jsi na té špatné — a ztrácíš čas, který by ti jinak pomohl.
+Rozdíl je v tom, co si od toho slibuješ. Když si řekneš „tohle mi pomůže to zvládat“, jsi na správné straně hranice. Když si řekneš „tohle mi to vyléčí“, jsi na té špatné – a ztrácíš čas, který by ti jinak pomohl.
 
 Není to zbabělost to říct. Je to jediná věta, která drží zbytek knihy použitelný.
 
@@ -75,9 +75,9 @@ Tři čísla. Žádná intuice.
 
 ## Cvičení
 
-Napiš si dvě kolonky. Levá: „co od toho nečekej". Pravá: „co od toho čekej".
+Napiš si dvě kolonky. Levá: „co od toho nečekej“. Pravá: „co od toho čekej“.
 
-Do levé dej aspoň tři věci, které bys tam před lety napsal těžko — nemoc, peníze odnikud, změnu jiných lidí.
+Do levé dej aspoň tři věci, které bys tam před lety napsal těžko – nemoc, peníze odnikud, změnu jiných lidí.
 
 Do pravé dej jednu jedinou věc. Tu, která se týká tvého dalšího měsíce. Ne roku. Měsíce.
 
@@ -86,7 +86,7 @@ Když máš na levé straně pět položek a na pravé žádnou, neznamená to, 
 ## Shrnutí
 
 1. Začni tím, co to neumí. Jinak uvěříš zbytečně moc a zbytečně brzy tě to zklame.
-2. Neumí to nemoc, náhodu, druhé lidi a práci za tebe. Neumí to z tebe udělat někoho jiného — a to je dobře.
+2. Neumí to nemoc, náhodu, druhé lidi a práci za tebe. Neumí to z tebe udělat někoho jiného – a to je dobře.
 3. Umí to pět věcí: pozornost, rozhodnutí, reakci, odvahu a vztah k minulosti. To je skoro celý život.
 4. U nemoci a duševní krize patří odborník vedle, ne místo.
 5. Výsledek se neměří pocitem, ale tím, co jsi udělal.

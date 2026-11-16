@@ -1,19 +1,19 @@
 # Otázky pro Petra
 
-Cíl: dostat od tebe materiál, který v knize chybí — konkrétní případy, tvoje věty, tvoje data.
+Cíl: dostat od tebe materiál, který v knize chybí – konkrétní případy, tvoje věty, tvoje data.
 Ne názory. Ne to, co bys měl říkat. Co se fakt stalo.
 
 **Jak odpovídat:** číslem, krátce, klidně odrážkou, klidně jen jednou větou. Když u něčeho nemáš
-odpověď, napiš „nevím" — to je taky materiál. Když se ti chce mluvit, piš dlouze.
+odpověď, napiš „nevím“ – to je taky materiál. Když se ti chce mluvit, piš dlouze.
 
 **Co s tím pak udělám:**
 
 1. Z každé odpovědi vytáhnu tvrzení a dám mu známku A–E (A = doloženo opakovaně, E = čistá spekulace).
-2. U každého tvrzení sepíšu **protiargument** — ne aby to shodilo, ale aby to v knize vydrželo.
+2. U každého tvrzení sepíšu **protiargument** – ne aby to shodilo, ale aby to v knize vydrželo.
 3. Dohledám, co k tomu existuje: PubMed/Europe PMC/Cochrane přímými dotazy, plus známá selhání
-   replikací (když se něco „potvrdilo" a pak to nevyšlo, to je v knize cennější než úspěch).
+   replikací (když se něco „potvrdilo“ a pak to nevyšlo, to je v knize cennější než úspěch).
 4. Výsledek rozpíšu do tří kategorií: **trefa** (věda to potvrzuje), **hypotéza** (nikdo neví),
-   **blbost** (vyvráceno nebo nesmysl) — a v knize u toho nechám vidět, která je která.
+   **blbost** (vyvráceno nebo nesmysl) – a v knize u toho nechám vidět, která je která.
 
 ---
 
@@ -24,13 +24,13 @@ Konkrétně: kde, s kým, co jsi řekl nebo udělal. A co bylo předtím v hlav�
 
 **A2.** Máš větu, kterou si říkáš, když jde do tuhého? Ne afirmaci. Tu pravou, klidně cynickou.
 
-**A3.** Co jsi za posledních pět let zkusil a nefungovalo? A proč si myslíš, že to nefungovalo —
+**A3.** Co jsi za posledních pět let zkusil a nefungovalo? A proč si myslíš, že to nefungovalo –
 technika, doba, nebo jsi čekal něco jiného?
 
 **A4.** Kdy jsi naposledy někoho strhl? Ať už na blbost, nebo na něco dobrého. Co přesně jsi řekl,
 že to zabralo?
 
-**A5.** Byl jsi někdy na druhé straně — někdo strhl tebe? Co udělal, že to fungovalo?
+**A5.** Byl jsi někdy na druhé straně – někdo strhl tebe? Co udělal, že to fungovalo?
 
 **A6.** Jak vypadá tvůj den, když je to dobrý? Hodiny a činnosti, ne pocity.
 
@@ -42,7 +42,7 @@ technika, doba, nebo jsi čekal něco jiného?
 
 ## B. Komunikace (k16–k19 jsou poloviční, chybí jim případy)
 
-**B1.** Ten student se zrcadlem a stopkami — co bylo dál? Udělal to? Co se stalo?
+**B1.** Ten student se zrcadlem a stopkami – co bylo dál? Udělal to? Co se stalo?
 
 **B2.** Nejbizarnější výmluva, kterou jsi od někoho slyšel, proč nemůže udělat patnáctiminutovou věc.
 
@@ -50,13 +50,13 @@ technika, doba, nebo jsi čekal něco jiného?
 
 **B4.** Co řekneš, když nevíš, co říct? A naučil ses to, nebo to umíš odjakživa?
 
-**B5.** Nejdýl odkládaný těžký rozhovor — a co se stalo, když jsi ho udělal (nebo neudělal).
+**B5.** Nejdýl odkládaný těžký rozhovor – a co se stalo, když jsi ho udělal (nebo neudělal).
 
-**B6.** Kdy ti někdo řekl „nerozuměl jsem ti" a ty jsi věděl, že to není o obsahu, ale o podání?
+**B6.** Kdy ti někdo řekl „nerozuměl jsem ti“ a ty jsi věděl, že to není o obsahu, ale o podání?
 
 ---
 
-## C. Tělo, energie, pozornost (k20–k22 mají 337–431 slov — tam je největší díra)
+## C. Tělo, energie, pozornost (k20–k22 mají 337–431 slov – tam je největší díra)
 
 **C1.** Jak poznáš, že jsi vyčerpaný, ještě než to pozná rozum? Máš na to konkrétní signál?
 
@@ -64,7 +64,7 @@ technika, doba, nebo jsi čekal něco jiného?
 
 **C3.** Kolik hodin spíš a co děláš poslední hodinu před spaním?
 
-**C4.** Kdy jsi byl naposledy tři hodiny bez telefonu? Co se stalo — v tobě, ne ve světě?
+**C4.** Kdy jsi byl naposledy tři hodiny bez telefonu? Co se stalo – v tobě, ne ve světě?
 
 **C5.** Máš rituál, který potřebuješ, aby věci fungovaly? Bojíš se, že bez něj nebudou?
 
@@ -84,7 +84,7 @@ technika, doba, nebo jsi čekal něco jiného?
 
 **E1.** V co věříš, že je pravda, ale nedokázal bys to obhájit u stolu s chytrým skeptikem?
 
-**E2.** Co jsi zažil ty, co bys nikomu nevyprávěl, protože to zní jako blbost — a přesto se to stalo?
+**E2.** Co jsi zažil ty, co bys nikomu nevyprávěl, protože to zní jako blbost – a přesto se to stalo?
 
 **E3.** Kdy naposledy ses přistihl, že o něco prosíš (vesmír, bůh, náhoda, cokoliv)? Co to bylo?
 

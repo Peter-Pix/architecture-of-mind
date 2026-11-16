@@ -3,17 +3,17 @@ id: "k17"
 title: "Hlas a artikulace"
 subtitle: "Jak zníš, když ti na tom záleží"
 status: koncept
-note: Plná verze, část 5 — Komunikace. 16. 11. 2026.
+note: Plná verze, část 5 – Komunikace. 16. 11. 2026.
 order: 1017
 ---
 
 ## Stejná věta, dva muži
 
-Věta „potřebuju to do pátku" má v češtině pořád stejná slova. A přesto může znamenat dvě úplně různé věci.
+Věta „potřebuju to do pátku“ má v češtině pořád stejná slova. A přesto může znamenat dvě úplně různé věci.
 
 Když ji řekne člověk, který mluví pomalu, klesne na konci a mezi slovy nechá mezeru, je to informace. Druhý to udělá do telefonu a zní to jako prosba, kterou ten první může odmítnout.
 
-Rozdíl není v obsahu. Je v hlasu. A hlas se dá natrénovat, protože to není talent — je to sval a návyk.
+Rozdíl není v obsahu. Je v hlasu. A hlas se dá natrénovat, protože to není talent – je to sval a návyk.
 
 ## Co v hlase rozhoduje
 
@@ -25,7 +25,7 @@ Rozdíl není v obsahu. Je v hlasu. A hlas se dá natrénovat, protože to není
 
 **Hlasitost.** Ne hlasitěji, ale víc z hrudi. Když mluvíš z krku, zní to tenké. Když z břicha, má to váhu.
 
-**Artikulace.** Ne „správná" výslovnost. Vyhraněné koncovky a souhlásky. Čeština se mluví pohodlně a konce slov polyká. Když je vyslovíš, zníš, jako bys věděl, co říkáš.
+**Artikulace.** Ne „správná“ výslovnost. Vyhraněné koncovky a souhlásky. Čeština se mluví pohodlně a konce slov polyká. Když je vyslovíš, zníš, jako bys věděl, co říkáš.
 
 ## Postup: pět minut denně
 
@@ -41,15 +41,15 @@ Rozdíl není v obsahu. Je v hlasu. A hlas se dá natrénovat, protože to není
 
 ## Kde se to pokazí
 
-**Začneš hrát divadlo.** „Prezidentský hlas" je směšný a lidi to poznají. Cílem je tvoje přirozenost bez šumu, ne cizí přirozenost.
+**Začneš hrát divadlo.** „Prezidentský hlas“ je směšný a lidi to poznají. Cílem je tvoje přirozenost bez šumu, ne cizí přirozenost.
 
-**Budeš příliš potichu.** Polovina lidí, kteří „nejsou slyšet", nemá slabý hlas. Mají návyk mluvit na půl dechu, protože se bojí zabrat místo.
+**Budeš příliš potichu.** Polovina lidí, kteří „nejsou slyšet“, nemá slabý hlas. Mají návyk mluvit na půl dechu, protože se bojí zabrat místo.
 
 **Budeš trénovat jen v bezpečí.** Čtení nahlas doma je dobrý start. Ale skutečný test je mluvit pomalu, když ti někdo skáče do řeči.
 
 ## Jak poznáš, že to funguje
 
-Jedno měřítko: **kolikrát ti někdo řekl „počkej, nerozuměl jsem ti".**
+Jedno měřítko: **kolikrát ti někdo řekl „počkej, nerozuměl jsem ti“.**
 
 Ne že bys byl nesrozumitelný. Ale když se ptají, znamená to, že tě poslouchají. A poslouchají tě, protože v hlase je něco, co stojí za to dohnat.
 

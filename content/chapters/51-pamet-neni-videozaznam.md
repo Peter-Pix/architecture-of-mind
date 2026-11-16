@@ -9,11 +9,11 @@ order: 5001
 
 ## Stručně
 
-Paměť není záznam. Paměť pokaždé znovu skládá — a pokaždé z trochu jiného materiálu.
+Paměť není záznam. Paměť pokaždé znovu skládá – a pokaždé z trochu jiného materiálu.
 
 ## Rozhovor, ne fotka
 
-Vzpomínka není fotka v šuplíku. Je to spíš rozhovor s kamarádem o tom, co se tenkrát stalo. Pokaždé, když si to vyprávíš, to vyprávíš trochu jinak — a ta nová verze se stane tím, co si budeš pamatovat příště.
+Vzpomínka není fotka v šuplíku. Je to spíš rozhovor s kamarádem o tom, co se tenkrát stalo. Pokaždé, když si to vyprávíš, to vyprávíš trochu jinak – a ta nová verze se stane tím, co si budeš pamatovat příště.
 
 Nepřesnost není chyba. Je to mechanismus.
 
@@ -33,7 +33,7 @@ Jistota totiž mluví o tom, kolikrát sis to vyprávěl. Ne o tom, jestli to by
 
 Tohle je prakticky nejdůležitější důsledek a v knížkách o mysli se to často vynechává.
 
-Pamatuješ si věci, které ti dávají smysl. Když se něco stane podle tvého očekávání, mozek to uloží snadno — zapadá to do příběhu. Když se to stane proti, uloží se to hůř, protože to nemá kam zapadnout.
+Pamatuješ si věci, které ti dávají smysl. Když se něco stane podle tvého očekávání, mozek to uloží snadno – zapadá to do příběhu. Když se to stane proti, uloží se to hůř, protože to nemá kam zapadnout.
 
 Po pár letech máš v hlavě souvislý příběh o tom, jak se věci dějí. A v něm nejsou ta data, která by ho rozbila.
 
@@ -49,11 +49,11 @@ Nemusíš kvůli tomu dělat nic dramatického. Stačí si to přiznat. A psát 
 
 ## Kde to lidi pletou
 
-**Pletou si zapomínání s nespolehlivostí.** Zapomínat je normální. Problém je, že paměť nezapomíná rovnoměrně — vypadávají detaily a zůstávají dojmy, které vypadají jako detaily.
+**Pletou si zapomínání s nespolehlivostí.** Zapomínat je normální. Problém je, že paměť nezapomíná rovnoměrně – vypadávají detaily a zůstávají dojmy, které vypadají jako detaily.
 
 **Pletou si emoční náboj s přesností.** Čím silnější emoce, tím živější vzpomínka. Ale živost není přesnost. Silné vzpomínky se taky posouvají, jen se tolik neptáš, protože bolí.
 
-**Myslí si, že když si to vybaví hodně lidí stejně, je to důkaz.** Není. Skupina si může sdílet stejnou chybu — protože si to potom vyprávěli navzájem.
+**Myslí si, že když si to vybaví hodně lidí stejně, je to důkaz.** Není. Skupina si může sdílet stejnou chybu – protože si to potom vyprávěli navzájem.
 
 ## Jedna věta, kterou si odnes
 
@@ -61,4 +61,4 @@ Nemusíš kvůli tomu dělat nic dramatického. Stačí si to přiznat. A psát 
 
 ## Co nevím
 
-Nevím, do jaké míry se dají vzpomínky „zpevnit" tréninkem. Vím, že se dají zapsat hned a že to pomáhá. Zbytek nechávám otevřený — možná se to za deset let bude vědět lépe.
+Nevím, do jaké míry se dají vzpomínky „zpevnit“ tréninkem. Vím, že se dají zapsat hned a že to pomáhá. Zbytek nechávám otevřený – možná se to za deset let bude vědět lépe.

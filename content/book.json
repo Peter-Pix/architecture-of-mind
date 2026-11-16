@@ -2,7 +2,7 @@
   "title": "Mysl je nástroj",
   "subtitle": "Životní příručka pro práci s vlastní hlavou",
   "workingTitle": "Mysl je nástroj",
-  "thesis": "S vlastní hlavou se dá pracovat jako s nástrojem: slovo (autosugesce), obraz (vizualizace) a zápis (důkaz), použité ve dvou minutách denně — po probuzení a před spaním. Nezmění to svět. Změní to, čeho si v něm všimneš, co si dovolíš a co uděláš.",
+  "thesis": "S vlastní hlavou se dá pracovat jako s nástrojem: slovo (autosugesce), obraz (vizualizace) a zápis (důkaz), použité ve dvou minutách denně – po probuzení a před spaním. Nezmění to svět. Změní to, čeho si v něm všimneš, co si dovolíš a co uděláš.",
   "method": "Žádná technika tu není proto, že je hezká. Každá má vysvětlení, proč funguje, a hranici, kde přestává platit. Kde nevím, řeknu to.",
   "parts": [
     {
@@ -15,14 +15,14 @@
           "title": "Předmluva",
           "question": "Jak jste se tady ocitli?",
           "status": "koncept",
-          "summary": "Sarkastické uvedení: knížka si našla vás. Otázky, které vás sem dostaly, co tu není, v co autor věří (síla myšlenky ovlivní hodně — dobrým i špatným směrem) a historka o sousedovi a sáních.",
+          "summary": "Sarkastické uvedení: knížka si našla vás. Otázky, které vás sem dostaly, co tu není, v co autor věří (síla myšlenky ovlivní hodně – dobrým i špatným směrem) a historka o sousedovi a sáních.",
           "claims": [],
           "sources": []
         },
         {
           "id": "0",
           "title": "Úvod: proč tahle kniha vzniká",
-          "question": "Proč vzniká kniha o práci s vlastní hlavou — a co od ní čekat?",
+          "question": "Proč vzniká kniha o práci s vlastní hlavou – a co od ní čekat?",
           "status": "koncept",
           "summary": "Osobní důvod: procházení vlastního života a zjištění, že u vzpomínek zůstává emoce, ne obsah. Co kniha je (příručka se třemi nástroji: slovo, obraz, zápis) a co není (kouzlo, vesmír, pozitivní myšlení bez činů). Proč to celé stojí na dvou minutách denně.",
           "claims": [
@@ -117,7 +117,7 @@
           "title": "Bůh, univerzální vědomí a hranice jazyka",
           "question": "Kdy je „vyšší inteligence“ popis zkušenosti a kdy vysvětlení světa?",
           "status": "planovano",
-          "summary": "Rozlišit spiritualitu jako prožitek od spirituality jako fyzikální teorie. Držet otevřené otázky otevřené — bez nároku na odpověď.",
+          "summary": "Rozlišit spiritualitu jako prožitek od spirituality jako fyzikální teorie. Držet otevřené otázky otevřené – bez nároku na odpověď.",
           "claims": [],
           "sources": [
             "s02"
@@ -126,9 +126,9 @@
         {
           "id": "1.6",
           "title": "Reality Rendering Hypothesis",
-          "question": "Je realita hotová struktura, do které se jen díváme — nebo se vykresluje za pochodu?",
+          "question": "Je realita hotová struktura, do které se jen díváme – nebo se vykresluje za pochodu?",
           "status": "planovano",
-          "summary": "Blokový vesmír vs. mnohasvětová interpretace vs. výběr větve vědomím — tři tvrzení, která se v popularizaci slévají. Vlastní hypotéza: realita jako informační struktura s omezeným přístupem pozorovatele. Kde to přestává být fyzika a začíná metafyzika.",
+          "summary": "Blokový vesmír vs. mnohasvětová interpretace vs. výběr větve vědomím – tři tvrzení, která se v popularizaci slévají. Vlastní hypotéza: realita jako informační struktura s omezeným přístupem pozorovatele. Kde to přestává být fyzika a začíná metafyzika.",
           "claims": [
             "c42"
           ],
@@ -149,7 +149,7 @@
           "title": "Vědomá a nevědomá mysl",
           "question": "Kolik z toho, co si myslím, vlastně řídím?",
           "status": "planovano",
-          "summary": "Dvě vrstvy, jeden systém. Co se dá vědomě ovlivnit a co jen nepřímo — přes pozornost, kontext a návyky.",
+          "summary": "Dvě vrstvy, jeden systém. Co se dá vědomě ovlivnit a co jen nepřímo – přes pozornost, kontext a návyky.",
           "claims": [],
           "sources": [
             "s03",
@@ -176,7 +176,7 @@
           "title": "Autosugesce a opakování",
           "question": "Kdy se opakovaná myšlenka změní v přesvědčení?",
           "status": "planovano",
-          "summary": "Myšlenka k myšlence. Jak opakování, emoční náboj a identita spolupracují — a kde placebo efekt končí.",
+          "summary": "Myšlenka k myšlence. Jak opakování, emoční náboj a identita spolupracují – a kde placebo efekt končí.",
           "claims": [
             "c05",
             "c14",
@@ -209,7 +209,7 @@
           "title": "Identita a sebepojetí",
           "question": "Kdo rozhoduje o tom, co si o sobě dovolím myslet?",
           "status": "planovano",
-          "summary": "Sebepojetí jako brzda i motor. Goddard, Maltz, Kehoe — přeloženo do testovatelných tvrzení.",
+          "summary": "Sebepojetí jako brzda i motor. Goddard, Maltz, Kehoe – přeloženo do testovatelných tvrzení.",
           "claims": [],
           "sources": [
             "s01",
@@ -242,7 +242,7 @@
           "title": "Myšlenka, emoce, fyziologie",
           "question": "Jak dlouhá je cesta od věty v hlavě k tepu srdce?",
           "status": "planovano",
-          "summary": "Autonomní nervový systém, kortizol, dech. Emoce jako zesilovač — bez emoce je myšlenka jen text.",
+          "summary": "Autonomní nervový systém, kortizol, dech. Emoce jako zesilovač – bez emoce je myšlenka jen text.",
           "claims": [
             "c09",
             "c38"
@@ -297,7 +297,7 @@
           "title": "Voda, buňky a elektromagnetické jevy",
           "question": "Je člověk vodní anténa, nebo elektrochemický systém?",
           "status": "planovano",
-          "summary": "Voda reaguje na fyzikální prostředí — to je fakt. Emoto a struktura krystalů je jiná liga. Kapitola, kde se intuice čistí od mýtu.",
+          "summary": "Voda reaguje na fyzikální prostředí – to je fakt. Emoto a struktura krystalů je jiná liga. Kapitola, kde se intuice čistí od mýtu.",
           "claims": [
             "c08",
             "c32",
@@ -379,7 +379,7 @@
           "title": "Mentální kontrastování a plány IF–THEN",
           "question": "Jak převést přání na konkrétní spouštěč jednání?",
           "status": "planovano",
-          "summary": "MCII (g ≈ 0,336) a implementační záměry — s upozorněním na publikační zkreslení. Nejlepší poměr důkazů a praktického efektu.",
+          "summary": "MCII (g ≈ 0,336) a implementační záměry – s upozorněním na publikační zkreslení. Nejlepší poměr důkazů a praktického efektu.",
           "claims": [
             "c14",
             "c15"
@@ -441,7 +441,7 @@
           "title": "Princip reinterpretace",
           "question": "Jak změnit minulost, aniž bych změnil minulost?",
           "status": "planovano",
-          "summary": "Událost je neměnná, význam ne. Integrace místo popírání bolesti — včetně mezí (falešné vzpomínky).",
+          "summary": "Událost je neměnná, význam ne. Integrace místo popírání bolesti – včetně mezí (falešné vzpomínky).",
           "claims": [
             "c17"
           ],
@@ -484,7 +484,7 @@
           "title": "Šest vrstev času",
           "question": "K čemu je člověku minulost, přítomnost a tři horizonty budoucnosti?",
           "status": "planovano",
-          "summary": "Minulost jako rekonstrukce a zdroj informací, přítomnost jako prostor jednání, blízká budoucnost jako simulace, střední jako strategie, vzdálená jako identita a směr. Model, který jde praktikovat — a testovat: platí, že vzdálenější horizont je ovlivnitelnější?",
+          "summary": "Minulost jako rekonstrukce a zdroj informací, přítomnost jako prostor jednání, blízká budoucnost jako simulace, střední jako strategie, vzdálená jako identita a směr. Model, který jde praktikovat – a testovat: platí, že vzdálenější horizont je ovlivnitelnější?",
           "claims": [
             "c07",
             "c18"
@@ -506,7 +506,7 @@
           "title": "Tělo jako rozhraní",
           "question": "Kolik z mého vnitřního stavu je venku vidět dřív, než promluvím?",
           "status": "planovano",
-          "summary": "Hlas, výraz, postoj, distance. Bez univerzálního slovníku — kontext rozhoduje.",
+          "summary": "Hlas, výraz, postoj, distance. Bez univerzálního slovníku – kontext rozhoduje.",
           "claims": [
             "c22",
             "c12"
@@ -521,7 +521,7 @@
           "title": "Kongruence",
           "question": "Proč pozitivní řeči nefungují, když je tělo nepodepíše?",
           "status": "planovano",
-          "summary": "Soulad myšlenky, citu, slov a chování. Proč sugesce nemusí měnit ostatní — stačí, když změní tebe.",
+          "summary": "Soulad myšlenky, citu, slov a chování. Proč sugesce nemusí měnit ostatní – stačí, když změní tebe.",
           "claims": [
             "c12"
           ],
@@ -554,7 +554,7 @@
           "title": "Sebe-naplňující proroctví",
           "question": "Jak se z přesvědčení stane sebe-potvrzující realita?",
           "status": "planovano",
-          "summary": "Dva cykly: uzavřený a otevřený. A jasná hranice — ovlivňování pravděpodobnosti není ovládání výsledku.",
+          "summary": "Dva cykly: uzavřený a otevřený. A jasná hranice – ovlivňování pravděpodobnosti není ovládání výsledku.",
           "claims": [
             "c06",
             "c23"
@@ -591,7 +591,7 @@
         {
           "id": "6.7",
           "title": "Synchronizace vědomí",
-          "question": "Může jeden člověk vědět to, co ví druhý — a jak to rozeznáme od dobrého odhadu?",
+          "question": "Může jeden člověk vědět to, co ví druhý – a jak to rozeznáme od dobrého odhadu?",
           "status": "planovano",
           "summary": "Nevědomá vodítka vs. anomální přenos. Zenerovy karty, ganzfeld, Transparent Psi Project. Vlastní preregistrovaný test: Test A (kontakt, 200 pokusů) a Test B (izolace, 400 pokusů). Kapitola stojí na tom, že umíme rozlišit „nevím“ od „neměřil jsem“.",
           "claims": [
@@ -632,7 +632,7 @@
           "title": "Model MIND → STATE → ACTION → REALITY",
           "question": "Jak vypadá pracovní smyčka v praxi?",
           "status": "planovano",
-          "summary": "Záměr, emoční stav, konkrétní krok, pozorovatelný výsledek — a zpětná vazba zpátky do myšlenky.",
+          "summary": "Záměr, emoční stav, konkrétní krok, pozorovatelný výsledek – a zpětná vazba zpátky do myšlenky.",
           "claims": [],
           "sources": [
             "s09",
@@ -644,7 +644,7 @@
           "title": "Myšlenka jako předloha hmoty",
           "question": "Proč každá věc kolem mě byla nejdřív myšlenka?",
           "status": "planovano",
-          "summary": "Od potřeby k prototypu k výrobku. A nutná poznámka: myšlenka sama nestačí — chce materiál, energii, čas a práci.",
+          "summary": "Od potřeby k prototypu k výrobku. A nutná poznámka: myšlenka sama nestačí – chce materiál, energii, čas a práci.",
           "claims": [
             "c10"
           ],
@@ -697,7 +697,7 @@
           "title": "Durkheim: kolektivní vědomí jako fakt",
           "question": "Jak může něco existovat jen proto, že na tom všichni souhlasí?",
           "status": "planovano",
-          "summary": "Peníze, jazyk, normy. Sociologická verze kolektivního vědomí — dobře podložená a neesoterická.",
+          "summary": "Peníze, jazyk, normy. Sociologická verze kolektivního vědomí – dobře podložená a neesoterická.",
           "claims": [
             "c21"
           ],
@@ -737,7 +737,7 @@
           "title": "Hyperscanning: synchronizace mozků",
           "question": "Jsou dva mozky v jednom rozhovoru propojené?",
           "status": "planovano",
-          "summary": "Synchronizace ano, společný mozek ne. Metodologické nástrahy — společné podněty a pohybové artefakty.",
+          "summary": "Synchronizace ano, společný mozek ne. Metodologické nástrahy – společné podněty a pohybové artefakty.",
           "claims": [
             "c25"
           ],
@@ -750,7 +750,7 @@
           "title": "Inkubace a nápad „odjinud“",
           "question": "Proč mi dobrý nápad přijde ve sprše?",
           "status": "planovano",
-          "summary": "Inkubační efekt, nevědomé zpracování, multiple discovery. Tři možné zdroje nové myšlenky — a který z nich umíme doložit.",
+          "summary": "Inkubační efekt, nevědomé zpracování, multiple discovery. Tři možné zdroje nové myšlenky – a který z nich umíme doložit.",
           "claims": [
             "c20",
             "c13"
@@ -784,9 +784,9 @@
         {
           "id": "9.1",
           "title": "Energie, hmota, informace",
-          "question": "Rozklad slova energie na tři různá použití — fyzikální veličina, pocit kapacity, ezoterické tvrzení. Proč se to nedá míchat.",
+          "question": "Rozklad slova energie na tři různá použití – fyzikální veličina, pocit kapacity, ezoterické tvrzení. Proč se to nedá míchat.",
           "status": "koncept",
-          "summary": "Rozklad slova energie na tři různá použití — fyzikální veličina, pocit kapacity, ezoterické tvrzení. Proč se to nedá míchat.",
+          "summary": "Rozklad slova energie na tři různá použití – fyzikální veličina, pocit kapacity, ezoterické tvrzení. Proč se to nedá míchat.",
           "claims": [
             "c62"
           ],
@@ -815,7 +815,7 @@
           "title": "Bellovy nerovnosti",
           "question": "Co Aspectův experiment dokázal a co ne?",
           "status": "planovano",
-          "summary": "Korelace provázaných fotonů porušují lokální realismus. Z toho neplyne nic o myšlenkách — a to je celý point.",
+          "summary": "Korelace provázaných fotonů porušují lokální realismus. Z toho neplyne nic o myšlenkách – a to je celý point.",
           "claims": [
             "c34"
           ],
@@ -933,10 +933,10 @@
         },
         {
           "id": "10.6",
-          "title": "Mind Architecture — čtyři moduly",
+          "title": "Mind Architecture – čtyři moduly",
           "question": "Jak z téorie udělat systém, který jde praktikovat a měřit?",
           "status": "planovano",
-          "summary": "Reprogramming the Past (změna emočního vztahu ke vzpomínce), Present State Control (stav a pozornost), Future Simulation (včetně překážek a proher), Reality Engineering (chování, prostředí, vztahy). Každý modul s výchozím stavem, měřením a opakováním — experimentální deník jako důkaz, že to není jen teorie.",
+          "summary": "Reprogramming the Past (změna emočního vztahu ke vzpomínce), Present State Control (stav a pozornost), Future Simulation (včetně překážek a proher), Reality Engineering (chování, prostředí, vztahy). Každý modul s výchozím stavem, měřením a opakováním – experimentální deník jako důkaz, že to není jen teorie.",
           "claims": [
             "c14",
             "c17"
@@ -950,7 +950,7 @@
     },
     {
       "id": "N",
-      "title": "Mysl je nástroj — pracovní verze",
+      "title": "Mysl je nástroj – pracovní verze",
       "subtitle": "Plné kapitoly (části 1–7, 29 kapitol) + předmluva",
       "chapters": [
         {
@@ -958,7 +958,7 @@
           "title": "Hlava je nástroj, ne osud",
           "question": "Co když hlava není to, co máš, ale to, s čím pracuješ?",
           "status": "koncept",
-          "summary": "Proti větě „nemám na to hlavu“: hlava filtruje, vysvětluje a opakuje — tři mechanismy, které jdou použít oběma směry.",
+          "summary": "Proti větě „nemám na to hlavu“: hlava filtruje, vysvětluje a opakuje – tři mechanismy, které jdou použít oběma směry.",
           "claims": [],
           "sources": []
         },
@@ -967,7 +967,7 @@
           "title": "Myšlenka má podobu",
           "question": "Co se stane, když po té cestě začneš chodit úmyslně?",
           "status": "koncept",
-          "summary": "Myšlenka jako hmotný proces (20 W, dráha, opakování), ne obláček — a proč kvůli tomu nemusíme mluvit o magii.",
+          "summary": "Myšlenka jako hmotný proces (20 W, dráha, opakování), ne obláček – a proč kvůli tomu nemusíme mluvit o magii.",
           "claims": [],
           "sources": []
         },
@@ -976,7 +976,7 @@
           "title": "Jak funguje autosugesce",
           "question": "Jak je možné, že ti sugesce funguje celý život proti tobě?",
           "status": "koncept",
-          "summary": "Opakování, emoce, identita. Sugesce nemění fakta, mění pozornost — a není to výmluva.",
+          "summary": "Opakování, emoce, identita. Sugesce nemění fakta, mění pozornost – a není to výmluva.",
           "claims": [],
           "sources": []
         },
@@ -992,7 +992,7 @@
         {
           "id": "k5",
           "title": "První minuta po probuzení",
-          "question": "Když jedna věta po probuzení rozhodne, čeho si ten den všimneš — proč ji necháváš na náhodě?",
+          "question": "Když jedna věta po probuzení rozhodne, čeho si ten den všimneš – proč ji necháváš na náhodě?",
           "status": "koncept",
           "summary": "Ráno je jediná chvíle, kdy si určuješ, co do hlavy pustíš první. Minuta, ne hodina. První týden se nestane nic.",
           "claims": [],
@@ -1012,7 +1012,7 @@
           "title": "Vnitřní dialog",
           "question": "Kdo ti to celý den říká?",
           "status": "koncept",
-          "summary": "Vnitřní řeč vznikla z hlasité dětské řeči a vymkla se kontrole. Tři hlasy — kritik, ochránce, plánovač — a jak je zmapovat, pojmenovat a přestat plést s vlastním názorem.",
+          "summary": "Vnitřní řeč vznikla z hlasité dětské řeči a vymkla se kontrole. Tři hlasy – kritik, ochránce, plánovač – a jak je zmapovat, pojmenovat a přestat plést s vlastním názorem.",
           "claims": [],
           "sources": []
         },
@@ -1030,7 +1030,7 @@
           "title": "Přerámování",
           "question": "Stejná událost, jiný význam?",
           "status": "koncept",
-          "summary": "Rám nemění fakt, mění jeho důsledek. Tři nástroje (měřítko, role, otázka) a postup v pěti krocích — včetně hranice: nejdřív prožít, potom rámovat.",
+          "summary": "Rám nemění fakt, mění jeho důsledek. Tři nástroje (měřítko, role, otázka) a postup v pěti krocích – včetně hranice: nejdřív prožít, potom rámovat.",
           "claims": [],
           "sources": []
         },
@@ -1048,7 +1048,7 @@
           "title": "Proč mozek nerozezná přípravu od zkoušky",
           "question": "Co mentální nácvik opravdu dělá?",
           "status": "koncept",
-          "summary": "Představa trénuje rozhodování, ne svaly. Snižuje nejistotu — a ta blokuje výkon víc než chybějící dovednost. Pět kroků + past: představa triumfu bere energii.",
+          "summary": "Představa trénuje rozhodování, ne svaly. Snižuje nejistotu – a ta blokuje výkon víc než chybějící dovednost. Pět kroků + past: představa triumfu bere energii.",
           "claims": [
             "c51"
           ],
@@ -1082,7 +1082,7 @@
           "title": "Scénář dne",
           "question": "Tři věty místo ranní paniky?",
           "status": "koncept",
-          "summary": "Ranní scénář se složí dřív, než se probudíš. Věta o dnešku, if-then věta, jedna věc navíc a fyzická kotva — dvě minuty před telefonem.",
+          "summary": "Ranní scénář se složí dřív, než se probudíš. Věta o dnešku, if-then věta, jedna věc navíc a fyzická kotva – dvě minuty před telefonem.",
           "claims": [],
           "sources": []
         },
@@ -1233,7 +1233,7 @@
         {
           "id": "k29",
           "title": "Šest otázek skeptika",
-          "question": "Jak si nechat vymluvit to, co nedrží — a udržet to, co drží",
+          "question": "Jak si nechat vymluvit to, co nedrží – a udržet to, co drží",
           "status": "koncept",
           "summary": "Metodická kapitola: šest otázek, kterými projde každé tvrzení v knize. Vznikla z přiznání, že autor věří na něco, co neumí obhájit.",
           "claims": [
