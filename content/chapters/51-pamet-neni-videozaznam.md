@@ -7,13 +7,13 @@ note: "Vysvětlovací část, psaná bez Petra. 16. 11. 2026."
 order: 5001
 ---
 
-## V jedné větě
+## Stručně
 
-Paměť si nevzpomíná — paměť pokaždé znovu skládá, a pokaždé z trochu jiného materiálu.
+Paměť není záznam. Paměť pokaždé znovu skládá — a pokaždé z trochu jiného materiálu.
 
-## Přirovnání, které drží
+## Rozhovor, ne fotka
 
-Vzpomínka není fotka v šuplíku. Je to spíš rozhovor s kamarádem o tom, co se tenkrát stalo. Pokaždé, když si to vyprávíš, se to vypráví trochu jinak — a ta nová verze se stane tím, co si budeš pamatovat příště.
+Vzpomínka není fotka v šuplíku. Je to spíš rozhovor s kamarádem o tom, co se tenkrát stalo. Pokaždé, když si to vyprávíš, to vyprávíš trochu jinak — a ta nová verze se stane tím, co si budeš pamatovat příště.
 
 Nepřesnost není chyba. Je to mechanismus.
 
@@ -23,7 +23,7 @@ Když si něco pamatuješ, tvůj mozek to nečte. Skládá to z kousků: obrazy,
 
 Ty kousky jsou uložené na různých místech a při vzpomínání se znovu spojují. Spojení ale není neutrální. Míchá se do něj současný stav, nové informace i to, co by se hodilo, aby to bylo.
 
-Proto existuje jev, kterému se říká misinformace. Když se tě někdo po události na něco zeptá špatně formulovanou otázkou, tvoje vzpomínka se tím posune. Ne na papíře. V hlavě.
+Právě proto existuje misinformační efekt. Když se tě někdo po události na něco zeptá špatně formulovanou otázkou, tvoje vzpomínka se tím posune. Ne na papíře. V hlavě.
 
 A pak je tady nejnepříjemnější věc: **jistota a přesnost nejdou spolu.** Můžeš si být naprosto jistý vzpomínkou, která je špatně. A můžeš si být nejistý vzpomínkou, která je přesná.
 
@@ -37,7 +37,7 @@ Pamatuješ si věci, které ti dávají smysl. Když se něco stane podle tvého
 
 Po pár letech máš v hlavě souvislý příběh o tom, jak se věci dějí. A v něm nejsou ta data, která by ho rozbila.
 
-Nemusíš kvůli tomu dělat nic dramatického. Stačí si to přiznat a psát si věci, které nechceš, aby se ztratily — hlavně ty, které ti nevyhovují.
+Nemusíš kvůli tomu dělat nic dramatického. Stačí si to přiznat. A psát si hlavně ty věci, které ti nevyhovují.
 
 ## Co to znamená pro tebe
 
@@ -55,10 +55,10 @@ Nemusíš kvůli tomu dělat nic dramatického. Stačí si to přiznat a psát s
 
 **Myslí si, že když si to vybaví hodně lidí stejně, je to důkaz.** Není. Skupina si může sdílet stejnou chybu — protože si to potom vyprávěli navzájem.
 
-## Jedna věta na zapamatování
+## Jedna věta, kterou si odnes
 
 **Nejsi nespolehlivý. Máš hlavu, která je navržená na přežití, ne na záznam.**
 
-## Kde je moje hranice
+## Co nevím
 
 Nevím, do jaké míry se dají vzpomínky „zpevnit" tréninkem. Vím, že se dají zapsat hned a že to pomáhá. Zbytek nechávám otevřený — možná se to za deset let bude vědět lépe.

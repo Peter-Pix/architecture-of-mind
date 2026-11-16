@@ -7,11 +7,11 @@ note: "Vysvětlovací část, psaná bez Petra. Přímo navazuje na k29 a na př
 order: 9001
 ---
 
-## V jedné větě
+## Stručně
 
-Slovo „energie" znamená ve fyzice něco jiného než v běžné řeči — a skoro všechno zmatení kolem „energií" pochází z toho, že se ta dvě použití míchají.
+Slovo „energie" znamená ve fyzice něco jiného než v běžné řeči. Skoro všechno zmatení kolem „energií" pochází z toho, že se ta dvě použití míchají.
 
-## Přirovnání, které drží
+## Jouly versus chuť do života
 
 Když řekneš „mám dneska energii", nemyslíš tím jouly. Myslíš tím, že se ti chce.
 
@@ -19,7 +19,7 @@ Když fyzik řekne „energie", myslí tím číslo, které se při žádné zn�
 
 Obě použití jsou legitimní. Ale nejsou to tatáž věc a nedají se zaměňovat.
 
-## Tři věci, které se pletou
+## Tři věci pod jedním slovem
 
 **Energie (fyzika).** Veličina. Má jednotku, dá se spočítat, dá se přeměnit, nedá se vyrobit ani zničit. Vždycky se s ní dá udělat bilance.
 
@@ -45,7 +45,7 @@ Když řekneš „z toho člověka jde dobrá energie", pravděpodobně popisuje
 - **svoji reakci na něj** — cítíš se u něj bezpečněji, protože čteš neverbálku,
 - **přenos nálady** — dochází k emoční nákaze, protože jste lidi v jedné místnosti.
 
-Všechno tři jsou reálné jevy. Ani jeden z nich není pole. A všechny tři se dají trénovat — na rozdíl od „čištění aury".
+Všechny tři jsou reálné jevy. Ani jeden z nich není pole. A všechny tři se dají trénovat — na rozdíl od „čištění aury".
 
 ## Informace: třetí slovo, které do toho patří
 
@@ -57,16 +57,16 @@ A ta věta je použitelná okamžitě: **myšlenka není síla. Myšlenka je inf
 
 ## Co to znamená pro tebe
 
-**Nepřestávej používat slovo „energie" v běžné řeči.** Je to pohodlné a všichni vědí, co tím myslíš.
+**Nepřestávej používat slovo „energie" v běžné řeči.** Je to pohodlné a všichni vlastně vědí, co tím myslíš.
 
 **Ale když jde o tvrzení o světě, přelož si to.** „Cítím z něj energii" přelož jako „čtu jeho stav". Když to přeložíš a pořád to drží, máš zajímavé pozorování. Když to po překladu zmizí, byl to jen obal.
 
 **A nikdy nepoužívej fyziku jako nálepku pro pocit.** Když se k pocitu přilepí „kvantový", nezíská tím důkaz. Získá tím imunitu proti otázkám — a to je nejhorší, co může myšlenka udělat.
 
-## Jedna věta na zapamatování
+## Jedna věta na konec
 
 **Energie je účetní veličina. Pocit je pocit. A když se ta dvě slova spojí do jedné věty, vznikne z toho něco, co se nedá ani dokázat, ani vyvrátit — a to není síla, to je slepá ulička.**
 
-## Kde je moje hranice
+## Co nevím
 
 Nevím, jestli existuje nějaká forma přenosu mezi lidmi, kterou zatím neumíme měřit. Vím, že zatím žádná měřená nebyla. A vím, že „nevím" není totéž jako „je to tak".

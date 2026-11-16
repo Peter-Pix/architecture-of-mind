@@ -7,21 +7,21 @@ note: "Vysvětlovací část, psaná bez Petra. Cíl: rychle a bez woo. 16. 11. 
 order: 3003
 ---
 
-## V jedné větě
+## Krátká odpověď
 
 Srdce není jen pumpa a není to ani druhý mozek — je to nejrychlejší ukazatel toho, jak je na tom tvoje tělo se zátěží.
 
-## Přirovnání, které drží
+## Auto, plyn a brzda
 
 Představ si auto. Motor je srdce, plyn a brzda je nervový systém.
 
 HRV je to, jak plynule umíš přidat a ubrat. Ne jak rychle jedeš. Jak hladce měníš tempo.
 
-Zdravé srdce netluče jako metronom. Mezi údery jsou mezery nestejně dlouhé — a **čím víc se ta mezera mění, tím je to obvykle lepší**. To zní jako protiklad toho, co ti říkali. Není.
+Zdravé srdce v klidu netluče jako metronom. Mezi údery jsou mezery nestejně dlouhé — a **čím víc se ta mezera mění, tím je to obvykle lepší**. To zní jako protiklad toho, co ti říkali. Není.
 
 ## Co se v tom děje
 
-Tlukot řídí uzel v srdci sám. Ale jeho tempo přizpůsobují dvě větve nervové soustavy.
+Tlukot vzniká sám, v uzlu v srdci. Ale jeho tempo přizpůsobují dvě větve nervové soustavy.
 
 **Sympatikus** — plyn. Zvyšuje tep, zužuje cévy, připravuje tělo na akci.
 
@@ -35,13 +35,13 @@ Proto se HRV používá jako ukazatel schopnosti přizpůsobit se zátěži — 
 
 ## Koherence: co to je a co to není
 
-Když dýcháš zhruba šestkrát za minutu, děje se něco měřitelného. Dechová frekvence se trefí do vlastního rytmu oběhu a křivka HRV se zvlní do pravidelné sinusoidy.
+Když dýcháš zhruba šestkrát za minutu, děje se něco měřitelného. Dech se trefí do vlastního rytmu oběhové regulace a křivka HRV se zvlní do pravidelné sinusoidy.
 
 Tomu se říká respirační sinusová arytmie. Je to fyziologie. Funguje to a dá se to změřit.
 
 Některé metody tomu říkají „srdeční koherence" a prodávají to jako stav, ve kterém se srdce, mozek a emoce sladí. První půlka je fyziologie. Druhá půlka je marketing.
 
-A pak je tady tvrzení, že srdce vysílá elektromagnetické pole, které ovlivňuje lidi kolem. Fyzikálně srdce pole opravdu vytváří — je měřitelné magnetometrem u hrudníku. Ale to pole je slabé a s vzdáleností rychle mizí. Že by přes něj šlo někomu předat náladu, doložené není. **Nálada se předává řečí, výrazem a chováním. Ne polem.**
+A pak je tady tvrzení, že srdce vysílá elektromagnetické pole, které ovlivňuje lidi kolem. Fyzikálně srdce pole opravdu vytváří — je měřitelné magnetometrem u hrudníku. Ale to pole je slabé a se vzdáleností rychle mizí. Že by přes něj šlo někomu předat náladu, doložené není. **Nálada se předává řečí, výrazem a chováním. Ne polem.**
 
 ## Co to znamená pro tebe
 
@@ -53,16 +53,16 @@ Dvě věci, a stačí.
 
 ## Kde to lidi pletou
 
-**Pletou si vysoké HRV s dobrým zdravím obecně.** Je to ukazatel pružnosti autonomní soustavy, ne kondice. Být fyzicky fit a mít hrubé HRV nejsou totéž.
+**Pletou si vysoké HRV s dobrým zdravím obecně.** Je to ukazatel pružnosti autonomní soustavy, ne kondice. Být fyzicky fit a mít vysoké HRV nejsou totéž. A naopak.
 
-**Pletou si měření z hodinek s měřením.** Optický senzor na zápěstí je fajn trend. Není to EKG. Rozdíly mezi přístroji jsou velké a hodnoty mezi lidmi nejsou srovnatelné vůbec.
+**Pletou si měření z hodinek s měřením.** Optický senzor na zápěstí je fajn trend. Není to EKG. Rozdíly mezi přístroji jsou velké a hodnoty mezi dvěma lidmi se nedají srovnávat vůbec.
 
-**Pletou si koherenci s klidem.** Pravidelná sinusoida v grafu znamená, že dýcháš pomalu. Ne že jsi v klidu. Klid je někde jinde.
+**Pletou si koherenci s klidem.** Pravidelná sinusoida v grafu znamená, že dýcháš pomalu. Ne že jsi v klidu. Klid je prostě někde jinde.
 
-## Jedna věta na zapamatování
+## Zapamatuj si jednu věc
 
 **Srdce ti neřekne, co si máš myslet. Řekne ti, jak jsi na tom se zátěží — a jen když se měří pořádně.**
 
-## Kde je moje hranice
+## Co nevím
 
 Nevím, jestli je „koherence" užitečný pojem, nebo jen přejmenovaná respirační arytmie. Vím, že pomalé dýchání funguje. Zbytek je otázka, ne fakt, a v téhle knize to tak zůstane.

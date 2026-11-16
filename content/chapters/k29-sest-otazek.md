@@ -91,7 +91,7 @@ Vidíš ten rozdíl? Stejná zkušenost. Jiná věta. A jen jedna z nich vede k 
 
 ## Kde se to pokazí
 
-**Za prvé: použiješ to na druhé místo na sebe.** Šest otázek je snadné použít jako zbraň. „A co by tě vyvedlo z víry?" je skvělá věta, dokud ji neřekneš někomu, kdo ti právě řekl něco osobního. Pak je to útok. Tyhle otázky nejsou na cizí přesvědčení. Jsou na svoje.
+**Za prvé: použiješ je na druhé, místo na sebe.** Šest otázek je snadné použít jako zbraň. „A co by tě vyvedlo z víry?" je skvělá věta, dokud ji neřekneš někomu, kdo ti právě řekl něco osobního. Pak je to útok. Tyhle otázky nejsou na cizí přesvědčení. Jsou na svoje.
 
 **Za druhé: z druhé otázky se stane paralýza.** Když po každém „co by tě vyvedlo z víry" zjistíš, že nic, můžeš dojít k tomu, že nemá smysl věřit ničemu. To je taky blbost. Většina věcí, podle kterých se dá žít, je nevyvratitelná — láska, věrnost, smysl. Jen se to nemá plést s poznatky.
 

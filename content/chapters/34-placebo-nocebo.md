@@ -7,15 +7,15 @@ note: "Vysvětlovací část, psaná bez Petra. 16. 11. 2026."
 order: 3004
 ---
 
-## V jedné větě
+## Nejkratší verze
 
 Očekávání mění to, co cítíš — a to je reálné, měřitelné a silně omezené.
 
-## Přirovnání, které drží
+## Poslední runda
 
 Placebo je jako když se v hospodě dohodnete, že poslední rundu platí ten, kdo nejdřív vstane. Najednou nikdo nechce vstát.
 
-Nic se nezměnilo na tom, kdo má peníze. Změnilo se jen to, co lidi čekají, že se stane — a podle toho se začnou chovat.
+Na tom, kdo má peníze, se nezměnilo nic. Změnilo se jen to, co lidi čekají, že se stane — a podle toho se začnou chovat.
 
 ## Co se v tom děje
 
@@ -31,23 +31,23 @@ Mechanismus není jeden. Jsou tam nejméně tři vrstvy.
 
 A nocebo je totéž z druhé strany. Když ti někdo řekne, že po tom prášku je ti špatně, tak ti často špatně je. Ne proto, že bys byl slabý. Proto, že očekávání je součást toho, jak tělo reaguje.
 
-## Kde to má jasnou hranici
+## Kde to končí
 
 Tohle je nejdůležitější část a málokdo ji zmiňuje.
 
 Placebo má **nejsilnější efekt tam, kde je výsledkem pocit**: bolest, únava, nevolnost, nálada, kvalita spánku.
 
-Placebo má **slabý nebo žádný efekt tam, kde se dá měřit něco objektivního**: velikost nádoru, hladina cukru v krvi, počet virů, zlomená kost.
+Placebo má **slabý nebo žádný efekt tam, kde se dá měřit něco objektivního**: velikost nádoru, hladina cukru v krvi, počet virů, srostlá kost.
 
-Když ti někdo tvrdí, že prášek bez účinné látky vyléčil rakovinu, tak buď lže, nebo se mýlí, nebo mluví o tom, že se mu mezitím pacient cítil lépe. To třetí je pravda a je to důležité. Ale není to vyléčení.
+Když ti někdo tvrdí, že prášek bez účinné látky vyléčil rakovinu, tak lže. Nebo se mýlí. Nebo mluví o tom, že se pacient mezitím cítil lépe. To třetí je pravda a je to důležité. Ale není to vyléčení.
 
-## Zajímavý detail, který bourá jednoduchý výklad
+## Placebo, o kterém víš
 
 Placebo funguje i tehdy, když člověk **ví**, že je to placebo. Říká se tomu open-label placebo. Efekty jsou menší než u klasického placeba, ale objevují se.
 
 To znamená, že to není jen podvod na nevědomou část hlavy. Funguje i rituál sám — když ho děláš s očekáváním, že to něco udělá.
 
-A tím se dostáváme k místu, kde je tenká hranice: **rituál má reálný efekt. Ale jen na to, co se dá pocítit.**
+A tím se dostáváme na tenkou hranici: **rituál má reálný efekt. Ale jen na to, co se dá pocítit.**
 
 ## Co to znamená pro tebe
 
@@ -59,14 +59,14 @@ Nedělej to ale u věcí, kde jde o objektivní výsledek. Tam očekávání nep
 
 **Pletou si „placebo zabralo" s „onemocnění zmizelo".** První je často pravda. Druhé málokdy.
 
-**Pletou si nocebo se slabostí.** Není to slabost. Je to běžná vlastnost nervové soustavy a je silnější u lidí, kteří víc sledují svoje tělo.
+**Pletou si nocebo se slabostí.** Není to slabost. Je to běžná vlastnost nervové soustavy. A nocebo je silnější u lidí, kteří víc sledují svoje tělo.
 
 **Zaměňují placebo s vírou v zázrak.** Placebo je úzký, měřitelný jev. Zázrak je tvrzení bez hranic. Ta dvě slova se nesmí míchat, protože pak se z poctivého zjištění stane zbraň.
 
-## Jedna věta na zapamatování
+## To podstatné
 
 **Očekávání léčí to, jak se cítíš. Neléčí to, co máš v těle.**
 
-## Kde je moje hranice
+## Co nevím
 
 Nevím, jak velký podíl placeba je učení a jak velký je to jen posun v pozornosti. Vím, že efekt existuje, že je největší u pocitů a že se s ním dá počítat. Zbytek je otázka pro výzkum, ne pro tuhle kapitolu.
