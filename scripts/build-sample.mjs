@@ -9,6 +9,23 @@ import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+// Pevná mezera za jednopísmennou předložkou/spojkou. Jen pro sazbu (HTML → PDF).
+// Do content/ se nesahá: zdroj má obyčejné mezery, aby se v něm dobře editovalo.
+// Bez tohohle zůstávají na konci řádku „v", „k", „a" — v tisku je to vidět na první pohled.
+const PREPS = "ksvzouaiKSVZOUAI";
+function nbsp(html) {
+  const re = new RegExp(`(^|[\\s(„"“‘–/])[${PREPS}] `, "g");
+  return html
+    .split(/(<[^>]+>)/g)
+    .map((part) =>
+      part.startsWith("<")
+        ? part
+        : part.replace(re, (m, pre) => `${pre}${m.slice(pre.length, pre.length + 1)}\u00a0`)
+    )
+    .join("");
+}
+
 const read = (p) => readFileSync(join(root, p), "utf8");
 
 const book = JSON.parse(read("content/book.json"));
@@ -119,7 +136,7 @@ for (const set of SETS) {
 
   writeFileSync(
     join(root, "sample", `${set.name}.html`),
-    `<!doctype html><html lang="cs"><meta charset="utf-8"><title>${esc(book.title)} — ${set.name}</title><style>${css}</style><body>${htmlBody}</body></html>`
+    `<!doctype html><html lang="cs"><meta charset="utf-8"><title>${esc(book.title)} — ${set.name}</title><style>${css}</style><body>${nbsp(htmlBody)}</body></html>`
   );
   console.log(`✓ sample/${set.name}.md + .html · ${chapters.length} textů · ${words} slov`);
 }
