@@ -951,7 +951,7 @@
     {
       "id": "N",
       "title": "Mysl je nástroj — pracovní verze",
-      "subtitle": "Plné kapitoly (části 1–7, 28 kapitol)",
+      "subtitle": "Plné kapitoly (části 1–7, 29 kapitol) + předmluva",
       "chapters": [
         {
           "id": "k1",
@@ -1228,6 +1228,17 @@
           "status": "koncept",
           "summary": "Doslov. Tři otázky po roce a poslední stránka.",
           "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k29",
+          "title": "Šest otázek skeptika",
+          "question": "Jak si nechat vymluvit to, co nedrží — a udržet to, co drží",
+          "status": "koncept",
+          "summary": "Metodická kapitola: šest otázek, kterými projde každé tvrzení v knize. Vznikla z přiznání, že autor věří na něco, co neumí obhájit.",
+          "claims": [
+            "c56"
+          ],
           "sources": []
         }
       ]

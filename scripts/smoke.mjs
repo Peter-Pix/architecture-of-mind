@@ -35,6 +35,7 @@ const routes = [
   ["#/text/k23", ["Když ti nikdo neřekne ne", "dvacet tisíc"]],
   ["#/text/k27", ["Mysl je nástroj, který se dá trénovat"]],
   ["#/text/k28", ["Rok poté"]],
+  ["#/text/k29", ["Šest otázek skeptika", "co by tě vyvedlo z víry"]],
   ["#/text/p", ["soused a sáně", "tak si ty sáně sežer", "Nikdo mu nic neudělal"]],
   ["#/kapitola/0", ["Úvod: proč tahle kniha vzniká"]],
   ["#/text/0", ["Začalo to jedním večerem", "perpetuum mobile"]],

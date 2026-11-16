@@ -32,6 +32,23 @@ Jeden člověk. Ne publikum. Představ si konkrétního člověka, který včera
 
 **Odborný termín:** použij jen tehdy, když ho hned přeložíš do normální řeči. „Kognitivní disonance — zkráceně to, že dvě věci, kterým věříš, spolu nemůžou být, a hlava to řeší tak, že si jednu ohne."
 
+## Šest otázek skeptika — povinná zkouška
+
+Každé tvrzení v knize projde šesti otázkami (celá kapitola `k29-sest-otazek.md`). Není to ozdoba, je to vstupní brána.
+
+1. **Jaký je rozdíl** mezi tvrzením a nudnějším vysvětlením, které nic nového nepotřebuje?
+2. **Co by ho vyvedlo z víry?** Když nic, není to poznatek, ale víra — a musí se tak označit.
+3. **Kolikrát to nevyšlo** a nebylo to zapsané? (paměť je zkorumpovaný svědek)
+4. **Proč to funguje jen u těch, kdo už věří?**
+5. **Když se dva neshodnou, čí čtení platí?** Když se to nedá rozhodnout, není to měřitelné.
+6. **Co z toho plyne pro chování** zítra? Když nic, je to názor do hospody, ne nástroj.
+
+Pravidla:
+- Vlastní myšlenka, která neprojde otázkou 2, patří do `hypotheses.json`, ne do textu jako fakt.
+- Každé tvrzení v `claims.json` má neprázdný `counter` — a ten `counter` musí být skutečný protiargument, ne „někdo může namítnout".
+- Když kapitola nepřizná aspoň jednu hranici nebo nejistotu, není hotová.
+- Víru, kterou autor neumí obhájit, je možné v knize mít — ale musí být pojmenovaná jako víra, v první osobě, jednou větou.
+
 ## Jak pracovat s fakty a čísly
 
 - Číslo patří do textu jen tehdy, když z něj plyne důsledek pro čtenáře.

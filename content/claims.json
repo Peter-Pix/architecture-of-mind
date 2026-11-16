@@ -1005,6 +1005,22 @@
         "socialni"
       ],
       "sources": []
+    },
+    {
+      "id": "c56",
+      "grade": "A",
+      "part": "N",
+      "statement": "Tvrzení, které žádné možné pozorování nevyvrátí, se nedá ani potvrdit, ani se z něj nedá nic odvodit pro praxi.",
+      "evidence": "Základ metodologie vědy od Poppera: falzifikovatelnost jako kritérium empirického tvrzení. Není to empirický nález, ale definice toho, co znamená empirické tvrzení — proto A a ne experiment.",
+      "counter": "V běžném životě je většina nosných přesvědčení nevyvratitelná (láska, věrnost, smysl) a přesto užitečná. Falzifikovatelnost je podmínka poznatku, ne podmínka života.",
+      "practice": "V knize jako práh: co neprojde, se přeřadí z poznatků do víry. Nezahazuje se to, jen se to přestane vydávat za měření.",
+      "test": "—",
+      "tags": [
+        "metodologie",
+        "falzifikace",
+        "hranice"
+      ],
+      "sources": []
     }
   ]
 }
