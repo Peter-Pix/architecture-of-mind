@@ -649,20 +649,25 @@
     {
       "id": "c36",
       "grade": "D",
-      "part": "VII",
-      "statement": "Při opakovaném hádání barvy karty (4 barvy, náhoda 25 %) dosáhla dvojice blízkých přátel stabilně kolem 50 % úspěšnosti, zatímco s jinými partnery zůstávala úspěšnost na úrovni náhody.",
-      "evidence": "Vlastní opakovaná zkušenost autora (kolem 17–18 let a později v Nottinghamu): mnoho sezení, stejný výsledek, po změně partnera se úspěšnost vrátila k 25 %.",
-      "counter": "Bez záznamu, protokolu, randomizace a slepého zadání. Mikropohyby, dech, oční pohyb a délka ticha jsou při blízkém kontaktu dostatečná vodítka. Vzpomínka selektivně drží úspěchy. 50 % při čtyřech barvách je dvojnásobek náhody — dost na to, aby to stálo za test, ne dost na to, aby to byl důkaz.",
-      "practice": "Brát to jako osobní důvod k testu, ne jako argument v knize.",
-      "test": "e6 — slepý karetní protokol: 3 sezení × 60 pokusů, rozhodčí, tři typy partnerů.",
+      "part": "VI",
+      "statement": "Více než 100 pokusů s fyzickými kartami (4 barvy, náhoda 25 %) vedlo u dvojice blízkých přátel k úspěšnosti kolem 50 %, zatímco s jinými partnery se úspěšnost blížila 25 %.",
+      "evidence": "Svědectví autora s doplněnou metodikou (s16): během pokusů se zapisovalo, série měla přes 100 pokusů, role se střídaly, úspěšnost ~50 %. Při ideální nezávislosti má 50 a více z 100 pokusů pravděpodobnost 6,6 × 10⁻⁸ (1 : 15 milionům).",
+      "counter": "Tři vážné vady: (1) stejná místnost a vizuální kontakt — nevědomá vodítka (dech, oči, svaly, manipulace s kartou) nejsou vyloučena; (2) míchání po sériích bez vracení — pokusy nejsou nezávislé a znalost předchozích karet mění pravděpodobnost další; (3) zápisy se nedochovaly — nelze ověřit počet pokusů, pořadí ani selektivitu zapisování. Ani jedno není obvinění z podvodu; každé z toho ale stačí na to, aby výsledek nebyl důkazem.",
+      "practice": "Používat jako důvod k preregistrovanému testu (e6), ne jako argument v textu knihy.",
+      "test": "e6 — Project Synchrony 001: Test A (200 pokusů, vizuální kontakt) a Test B (400 pokusů, izolace); hranice 121/400 při α = 1 %.",
       "tags": [
         "karty",
         "pravdepodobnost",
         "prenos-myslenek",
-        "osobni-zkusenost"
+        "osobni-zkusenost",
+        "metodika"
       ],
       "sources": [
-        "s10"
+        "s10",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
       ]
     },
     {
@@ -723,6 +728,26 @@
       "sources": [
         "s10",
         "s02"
+      ]
+    },
+    {
+      "id": "c40",
+      "grade": "B",
+      "part": "VI",
+      "statement": "Anomální přenos informace bez známých smyslových kanálů nebyl v kontrolovaných a předem registrovaných studiích spolehlivě replikován.",
+      "evidence": "Transparent Psi Project: 37 836 pokusů, úspěšnost 49,89 % proti očekávaným 50 %. Preregistrované studie v parapsychologii vykazují méně pozitivních výsledků než studie bez preregistrace.",
+      "counter": "Absence průkazu není průkaz absence: ganzfeldové meta-analýzy hlásí malý efekt (řádově 0,08) a část výzkumníků ho považuje za reálný. Velké preregistrované studie jsou ale silnější důkaz než soubor malých studií.",
+      "practice": "Nepoužívat ani „věda to nezkoumala“, ani „věda to vyvrátila“. Správně: zkoumala, nenašla reprodukovatelný efekt.",
+      "test": "e6 — vlastní preregistrovaná replikace.",
+      "tags": [
+        "psi",
+        "ganzfeld",
+        "telepatie",
+        "replikace"
+      ],
+      "sources": [
+        "s13",
+        "s14"
       ]
     }
   ]

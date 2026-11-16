@@ -108,22 +108,50 @@
     },
     {
       "id": "e6",
-      "title": "Karetní slepý test",
-      "duration": "3 sezení × 60 pokusů",
+      "title": "Project Synchrony 001 — karetní test, verze 2",
+      "duration": "2 fáze, 600 pokusů (A 200 + B 400)",
       "status": "navrzeno",
-      "hypothesis": "h9",
-      "setup": "Čtyři barvy (kule, žaludy, zelené, srdce). Hádající nesedí tak, aby viděl kartu. Karty otáčí rozhodčí — třetí osoba. Střídají se tři partneři: blízký člověk, známý, cizí. Každé sezení 60 pokusů, pořadí barev vygenerované předem a zaznamenané. Hádající řekne barvu před otočením, rozhodčí zapíše.",
+      "hypothesis": "h13",
+      "setup": "Počítač generuje cílový symbol ze čtyř možností (náhoda 25 %). Odesílatel ho vidí, příjemce ne. Příjemce zapíše tip dřív, než se cíl odhalí; odpověď se uzamkne s časem. Bez průběžné zpětné vazby. Test A: stejná místnost, vizuální kontakt, žádná řeč ani gesta, 200 pokusů. Test B: oddělené místnosti, žádný zrakový ani sluchový kontakt, 400 pokusů — primární test. Pořadí fází se losuje předem. Role odesílatele a příjemce jsou pevné v hlavním bloku, samostatný blok s obrácenými rolemi.",
       "measures": [
-        "Úspěšnost podle typu partnera (% z 60)",
-        "Úspěšnost podle barvy",
-        "Čas rozhodnutí (s)",
-        "Rozdíl mezi reakcí do 1 s a po 3 s"
+        "Úspěšnost v Testu B (% ze 400)",
+        "Úspěšnost v Testu A (% ze 200)",
+        "Rozdíl A − B (míra nevědomých vodítek)",
+        "Úspěšnost podle role (odesílatel vs. příjemce)",
+        "Čas rozhodnutí a jeho vztah k úspěchu",
+        "Vývoj úspěšnosti v průběhu série (bez rozhodování o ukončení)"
       ],
-      "confounds": "Neverbální vodítka (dech, oční pohyb, tón hlasu), naučené pořadí barev z minulých sezení, únava, očekávání rozhodčího, neúmyslně vynechané pokusy.",
-      "fail_if": "Pokud úspěšnost u blízkého partnera nepřekročí 95% interval spolehlivosti pro 25 % (u 60 pokusů zhruba ±11 p. b.), a nezopakuje se ve všech třech sezeních, hypotéza neobstojí.",
-      "ethics": "Rozhodčí nesmí znát předchozí výsledky, aby neposiloval očekávání. Zapisují se i sezení, která vyjdou jako náhoda.",
+      "confounds": "Nezávislost pokusů (generátor, ne karty), sdílený hardware, možnost vidět obrazovku druhé strany, zvuk kláves, známé pořadí symbolů, únava, očekávání experimentátora, tiché vynechávání pokusů, neúmyslná komunikace mezi místnostmi.",
+      "fail_if": "Primární kritérium: v Testu B méně než 121 správných ze 400 (jednostranný binomický test, α = 1 %) → efekt se nezopakoval a hypotéza v této podobě neobstojí. Pokud Test A výrazně převýší Test B, je vysvětlením nevědomá komunikace, ne anomální přenos. Pokud se výsledky nezopakují v nezávislé replikaci, ani průchod primární hranicí nic neznamená.",
+      "ethics": "Oba účastníci vědí, že jde o test nevědomých vodítek i anomálního přenosu, a mohou kdykoli skončit. Bez podvádění v neprospěch druhého, bez natáčení bez souhlasu. Výsledek se zveřejní i tehdy, když vyjde náhoda.",
       "sources": [
-        "s10"
+        "s10",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
+      ],
+      "phases": [
+        {
+          "name": "Fáze A — kontakt",
+          "detail": "Stejná místnost, vizuální kontakt, 200 pokusů. Explorační: ukazuje, kolik úspěchu dokážou nevědomá vodítka."
+        },
+        {
+          "name": "Fáze B — izolace",
+          "detail": "Oddělené místnosti, 400 pokusů. Primární test; jediná fáze, ze které se vyvozuje závěr."
+        },
+        {
+          "name": "Fáze C — obrácené role",
+          "detail": "Samostatný blok po 100 pokusech, oddělené vyhodnocení. Zjišťuje, zda je efekt vázaný na osobu."
+        }
+      ],
+      "stats": [
+        "Náhodné očekávání: 100 ze 400 (25 %).",
+        "Primární hranice: 121 ze 400 (jednostranný binomický test, α = 1 %; přesně p = 0,00997).",
+        "Síla testu při n = 400: 98 % pro skutečnou úspěšnost 35 %, 89 % pro 33 %, jen 48 % pro 30 %.",
+        "Test A (n = 200) má při α = 1 % hranici 66 ze 200 a sílu 75 % pro 35 % — proto je pouze explorační.",
+        "95% interval spolehlivosti pro 25 %: ±8,5 p. b. při n = 100, ±6,0 při n = 200, ±4,2 při n = 400.",
+        "Zakázáno: průběžné vyhodnocování a předčasné ukončení podle výsledků. Analýza až po dosažení 400 pokusů."
       ]
     }
   ]

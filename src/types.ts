@@ -97,6 +97,8 @@ export interface Experiment {
   fail_if: string;
   ethics: string;
   sources: string[];
+  phases?: { name: string; detail: string }[];
+  stats?: string[];
 }
 
 export interface Stats {

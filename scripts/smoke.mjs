@@ -32,7 +32,9 @@ const routes = [
   ["#/zdroj/s09", ["Reality Shaping", "Kapitoly, které z toho čerpají"]],
   ["#/tvrzeni", ["tvrzení, každé se známkou", "Korelace"]],
   ["#/hypotezy", ["Co si myslíme, že platí", "Social Resonance"]],
-  ["#/experimenty", ["Experimenty", "Social Resonance Test"]],
+  ["#/experimenty", ["Experimenty", "Social Resonance Test", "121 ze 400", "Fáze B"]],
+  ["#/kapitola/6.7", ["Synchronizace vědomí"]],
+  ["#/hypotezy", ["Synchronizace blízkých lidí"]],
   ["#/metodika", ["Jak tenhle projekt funguje", "Známky evidence"]],
   ["#/neexistuje", ["Tahle stránka neexistuje"]],
 ];

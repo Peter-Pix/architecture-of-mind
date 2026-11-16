@@ -439,7 +439,9 @@
           "sources": [
             "s06",
             "s07",
-            "s10"
+            "s10",
+            "s13",
+            "s16"
           ]
         },
         {
@@ -453,7 +455,9 @@
           ],
           "sources": [
             "s06",
-            "s07"
+            "s07",
+            "s13",
+            "s16"
           ]
         },
         {
@@ -493,6 +497,24 @@
           "sources": [
             "s06",
             "s09"
+          ]
+        },
+        {
+          "id": "6.7",
+          "title": "Synchronizace vědomí",
+          "question": "Může jeden člověk vědět to, co ví druhý — a jak to rozeznáme od dobrého odhadu?",
+          "status": "planovano",
+          "summary": "Nevědomá vodítka vs. anomální přenos. Zenerovy karty, ganzfeld, Transparent Psi Project. Vlastní preregistrovaný test: Test A (kontakt, 200 pokusů) a Test B (izolace, 400 pokusů). Kapitola stojí na tom, že umíme rozlišit „nevím“ od „neměřil jsem“.",
+          "claims": [
+            "c36",
+            "c40"
+          ],
+          "sources": [
+            "s10",
+            "s13",
+            "s14",
+            "s15",
+            "s16"
           ]
         }
       ]
@@ -776,10 +798,12 @@
           "status": "planovano",
           "summary": "Potvrzovací zkreslení, base rate, psaní neúspěchů. Nejnedoceněnější kapitola knihy.",
           "claims": [
-            "c23"
+            "c23",
+            "c40"
           ],
           "sources": [
-            "s03"
+            "s03",
+            "s15"
           ]
         },
         {

@@ -136,12 +136,33 @@ export function Experiments() {
                       ))}
                     </ul>
                   </div>
+                  {e.phases && (
+                    <div className="mini" style={{ marginTop: 16 }}>
+                      <b>Fáze</b>
+                      {e.phases.map((p) => (
+                        <div key={p.name} style={{ marginBottom: 8 }}>
+                          <span className="tag">{p.name}</span>
+                          <div>{p.detail}</div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
                 <div>
                   <div className="mini">
                     <b>Kdy to selhalo</b>
                     {e.fail_if}
                   </div>
+                  {e.stats && (
+                    <div className="mini" style={{ marginTop: 16 }}>
+                      <b>Statistická pravidla</b>
+                      <ul>
+                        {e.stats.map((s) => (
+                          <li key={s}>{s}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                   <div className="mini" style={{ marginTop: 16 }}>
                     <b>Zavádějící proměnné</b>
                     {e.confounds}

@@ -218,6 +218,24 @@
       "sources": [
         "s11"
       ]
+    },
+    {
+      "id": "h13",
+      "name": "Synchronizace blízkých lidí",
+      "status": "otevrena",
+      "confidence": 0.2,
+      "statement": "Úspěšnost přenosu informace bez známých smyslových kanálů je vyšší u dvojic s blízkým vztahem než u dvojic náhodných.",
+      "mechanism": "Blízkost → sdílené vzorce pozornosti a neverbálního projevu → lepší čtení mikroskopických vodítek. Anomální varianta: lepší „spojení“ bez známého kanálu.",
+      "supports": [
+        "c36"
+      ],
+      "falsifies": "Pokud v Testu B (izolace, 400 pokusů) nepřekročí hranici 121/400 ani jedna dvojice a rozdíl mezi blízkou a náhodnou dvojicí nebude větší než vnitřní variabilita, hypotéza padá.",
+      "note": "Hypotéza záměrně pokrývá dvě konkurenční vysvětlení — nevědomá vodítka (Test A) a anomální přenos (Test B). Proto se testují odděleně a primární je až Test B.",
+      "sources": [
+        "s10",
+        "s13",
+        "s16"
+      ]
     }
   ]
 }
