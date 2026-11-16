@@ -70,7 +70,9 @@ const htmlBody = esc(md)
   .replace(/^---$/gm, "<hr>")
   .split(/\n{2,}/)
   .map((b) => (/^<(h1|h2|h3|hr|blockquote|p)/.test(b.trim()) ? b : `<p>${b.trim().replace(/\n/g, " ")}</p>`))
-  .join("\n");
+  .join("\n")
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+  .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
 const css = `
 @page { size: A5; margin: 18mm 16mm; }
 body { font: 11pt/1.55 Georgia, "Times New Roman", serif; color: #1a1a1a; max-width: 34em; margin: 0 auto; padding: 24px; }
