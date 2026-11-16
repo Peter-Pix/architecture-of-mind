@@ -55,7 +55,36 @@ for (const ch of chapters) {
 }
 out.push(`*${book.title} — ${book.subtitle}. © Petr Piskacek.`);
 
-mkdirSync(join(root, "dist"), { recursive: true });
-const target = join(root, "dist", "mysl-je-nastroj-sample.md");
-writeFileSync(target, out.join("\n"));
-console.log(`✓ dist/mysl-je-nastroj-sample.md · ${chapters.length} textů · ${words} slov`);
+mkdirSync(join(root, "sample"), { recursive: true });
+const md = out.join("\n");
+writeFileSync(join(root, "sample", "mysl-je-nastroj-sample.md"), md);
+
+// Print-ready HTML pro "Uložit jako PDF" z prohlížeče (bez závislosti na pandoc/LaTeXu).
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const htmlBody = esc(md)
+  .replace(/^### (.+)$/gm, "<h3>$1</h3>")
+  .replace(/^## (.+)$/gm, "<h2>$1</h2>")
+  .replace(/^# (.+)$/gm, "<h1>$1</h1>")
+  .replace(/^\*\*(.+)\*\*$/gm, "<p><strong>$1</strong></p>")
+  .replace(/^&gt; (.+)$/gm, "<blockquote>$1</blockquote>")
+  .replace(/^---$/gm, "<hr>")
+  .split(/\n{2,}/)
+  .map((b) => (/^<(h1|h2|h3|hr|blockquote|p)/.test(b.trim()) ? b : `<p>${b.trim().replace(/\n/g, " ")}</p>`))
+  .join("\n");
+const css = `
+@page { size: A5; margin: 18mm 16mm; }
+body { font: 11pt/1.55 Georgia, "Times New Roman", serif; color: #1a1a1a; max-width: 34em; margin: 0 auto; padding: 24px; }
+h1 { font-size: 20pt; margin: 2.2em 0 .4em; line-height: 1.15; }
+h1:first-of-type { margin-top: 0; }
+h2 { font-size: 14pt; margin: 1.6em 0 .3em; }
+h3 { font-size: 11.5pt; font-style: italic; font-weight: normal; color: #555; margin: 0 0 1.2em; }
+p { margin: 0 0 .85em; }
+blockquote { margin: .8em 0; padding-left: 1em; border-left: 2px solid #bbb; font-style: italic; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 2.4em 0; }
+strong { font-weight: 700; }
+`;
+writeFileSync(
+  join(root, "sample", "mysl-je-nastroj-sample.html"),
+  `<!doctype html><html lang="cs"><meta charset="utf-8"><title>${esc(book.title)} — ukázka</title><style>${css}</style><body>${htmlBody}</body></html>`
+);
+console.log(`✓ sample/mysl-je-nastroj-sample.md + .html · ${chapters.length} textů · ${words} slov`);
