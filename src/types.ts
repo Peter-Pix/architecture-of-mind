@@ -112,7 +112,22 @@ export interface Stats {
   claims: number;
   hypotheses: number;
   experiments: number;
+  journal: number;
   byGrade: Record<Grade, number>;
+}
+
+export interface JournalEntry {
+  id: string;
+  date: string;
+  module: string;
+  method: string;
+  status: string;
+  baseline: string;
+  target: string;
+  measurement: string;
+  result: string;
+  note: string;
+  file: string;
 }
 
 export interface IndexEntry {
@@ -132,6 +147,7 @@ export interface Content {
   hypotheses: { intro: string; hypotheses: Hypothesis[] };
   experiments: { intro: string; experiments: Experiment[] };
   sources: SourceDoc[];
+  journal: JournalEntry[];
   chapters: Draft[];
   chaptersById: Record<string, Draft>;
   stats: Stats;

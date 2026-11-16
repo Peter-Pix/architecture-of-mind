@@ -22,6 +22,8 @@ const nav = [
   { to: "/hypotezy", label: "Hypotézy", ico: "◇", count: content.stats.hypotheses },
   { to: "/experimenty", label: "Experimenty", ico: "⚗", count: content.stats.experiments },
   { to: "/zdroje", label: "Zdroje", ico: "▤", count: content.stats.sources },
+  { to: "/denik", label: "Deník", ico: "✐", count: content.stats.journal },
+  { to: "/synchrony", label: "Synchrony", ico: "⚏" },
   { to: "/metodika", label: "Metodika", ico: "§" },
 ];
 

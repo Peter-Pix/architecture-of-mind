@@ -103,6 +103,33 @@ for (const part of book.parts) {
   }
 }
 
+/* ---------- deník ---------- */
+const section = (md, name) => {
+  const re = new RegExp(`## ${name}\\s*\\n([\\s\\S]*?)(?=\\n## |$)`);
+  const m = md.match(re);
+  return m ? m[1].trim() : "";
+};
+
+const journal = [];
+for (const file of readDir("journal")) {
+  const raw = fs.readFileSync(path.join(CONTENT, "journal", file), "utf8");
+  const { data, content } = matter(raw);
+  journal.push({
+    id: data.id ?? file.replace(/\.md$/, ""),
+    date: data.date ?? "",
+    module: String(data.module ?? ""),
+    method: data.method ?? file,
+    status: data.status ?? "zaznamenano",
+    baseline: section(content, "Výchozí stav"),
+    target: section(content, "Cíl"),
+    measurement: section(content, "Měření"),
+    result: section(content, "Výsledek"),
+    note: section(content, "Poznámka"),
+    file: `content/journal/${file}`,
+  });
+}
+journal.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id.localeCompare(b.id)));
+
 /* ---------- stats ---------- */
 const allChapters = book.parts.flatMap((p) => p.chapters);
 const stats = {
@@ -116,6 +143,7 @@ const stats = {
   claims: claims.length,
   hypotheses: readJson("hypotheses.json").hypotheses.length,
   experiments: readJson("experiments.json").experiments.length,
+  journal: journal.length,
   byGrade: ["A", "B", "C", "D", "E"].reduce((acc, g) => {
     acc[g] = claims.filter((c) => c.grade === g).length;
     return acc;
@@ -164,6 +192,7 @@ const payload = {
   hypotheses: readJson("hypotheses.json"),
   experiments: readJson("experiments.json"),
   sources,
+  journal,
   chapters: chapterList,
   chaptersById: chapters,
   stats,
@@ -175,5 +204,5 @@ const kb = (fs.statSync(path.join(OUT, "content.json")).size / 1024).toFixed(0);
 console.log(
   `✓ content.json (${kb} kB) · ${stats.parts} částí · ${stats.chapters} kapitol (${stats.chaptersWithDraft} s textem) · ` +
     `${stats.sources} zdrojů · ${stats.claims} tvrzení (A${stats.byGrade.A} B${stats.byGrade.B} C${stats.byGrade.C} D${stats.byGrade.D} E${stats.byGrade.E}) · ` +
-    `${stats.hypotheses} hypotéz · ${stats.experiments} experimentů · ${stats.sourceWords + stats.draftWords} slov celkem`
+    `${stats.hypotheses} hypotéz · ${stats.experiments} experimentů · ${stats.journal} zápisů v deníku · ${stats.sourceWords + stats.draftWords} slov celkem`
 );

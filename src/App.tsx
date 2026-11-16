@@ -8,6 +8,8 @@ import { SourcePage, Sources } from "./pages/Sources";
 import { Claims } from "./pages/Claims";
 import { Experiments, Hypotheses } from "./pages/Theory";
 import { About } from "./pages/About";
+import { Synchrony } from "./pages/Synchrony";
+import { Journal } from "./pages/Journal";
 import { content } from "./lib/data";
 
 export default function App() {
@@ -63,6 +65,14 @@ export default function App() {
     case "experimenty":
       page = <Experiments />;
       crumbs = [{ label: "Experimenty" }];
+      break;
+    case "synchrony":
+      page = <Synchrony />;
+      crumbs = [{ label: "Synchrony 001" }];
+      break;
+    case "denik":
+      page = <Journal />;
+      crumbs = [{ label: "Deník" }];
       break;
     case "metodika":
       page = <About />;

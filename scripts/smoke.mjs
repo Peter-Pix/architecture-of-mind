@@ -36,6 +36,10 @@ const routes = [
   ["#/kapitola/6.7", ["Synchronizace vědomí"]],
   ["#/hypotezy", ["Synchronizace blízkých lidí"]],
   ["#/metodika", ["Jak tenhle projekt funguje", "Známky evidence"]],
+  ["#/synchrony", ["Synchrony 001", "hranice"]],
+  ["#/synchrony?seed=test1234&n=200&role=sender", ["Odesílatel", "Další karta"]],
+  ["#/synchrony?seed=test1234&n=400&role=receiver", ["Příjemce", "Která barva to je?", "Klávesy 1–4"]],
+  ["#/denik", ["Co se skutečně stalo", "Reprogramming the Past"]],
   ["#/neexistuje", ["Tahle stránka neexistuje"]],
 ];
 

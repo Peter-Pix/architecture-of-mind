@@ -1388,3 +1388,321 @@ h1.title em {
     color: #111;
   }
 }
+
+/* ============================================================
+   Laboratoř — Synchrony 001 a deník
+   ============================================================ */
+
+.lab-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 22px 0 18px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+
+.lab-tab {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-faint);
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 400ms var(--ease), border-color 400ms var(--ease),
+    background 400ms var(--ease);
+}
+
+.lab-tab:hover {
+  color: var(--text);
+}
+
+.lab-tab.on {
+  color: var(--brass);
+  border-color: rgba(216, 166, 87, 0.32);
+  background: rgba(216, 166, 87, 0.06);
+}
+
+.lab-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--bg-soft);
+  padding: 22px;
+  margin-top: 18px;
+}
+
+.lab-fields {
+  display: grid;
+  gap: 10px;
+}
+
+.lab-fields .field > span {
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  padding-top: 9px;
+}
+
+.lab-fields input,
+.lab-fields select,
+.lab-fields textarea {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 9px 12px;
+  color: var(--text);
+  font: inherit;
+  font-size: 13.5px;
+  resize: vertical;
+  transition: border-color 400ms var(--ease);
+}
+
+.lab-fields input:focus,
+.lab-fields select:focus,
+.lab-fields textarea:focus {
+  outline: none;
+  border-color: rgba(216, 166, 87, 0.45);
+}
+
+.lab-note {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-faint);
+  letter-spacing: 0.02em;
+}
+
+.lab-hash {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--brass);
+  word-break: break-all;
+  margin-top: 4px;
+}
+
+.lab-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.lab-strip {
+  display: flex;
+  gap: 3px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.lab-strip span {
+  width: 9px;
+  height: 16px;
+  border-radius: 2px;
+  opacity: 0.85;
+}
+
+.lab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--raised);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  padding: 9px 16px;
+  border-radius: 9px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 400ms var(--ease), color 400ms var(--ease),
+    background 400ms var(--ease), transform 400ms var(--ease);
+}
+
+.lab-btn:hover {
+  border-color: rgba(216, 166, 87, 0.45);
+  color: var(--brass);
+}
+
+.lab-btn:active {
+  transform: translateY(1px);
+}
+
+.lab-btn.primary {
+  background: rgba(216, 166, 87, 0.14);
+  border-color: rgba(216, 166, 87, 0.42);
+  color: var(--brass);
+}
+
+.lab-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* ---------- běh ---------- */
+
+.lab-run-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 10px;
+}
+
+.lab-role {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.lab-count {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.lab-bar {
+  height: 3px;
+  background: var(--line);
+  border-radius: 2px;
+  overflow: hidden;
+  margin: 10px 0 30px;
+}
+
+.lab-bar span {
+  display: block;
+  height: 100%;
+  background: var(--brass);
+  transition: width 400ms var(--ease);
+}
+
+.lab-prompt {
+  font-family: var(--serif);
+  font-size: 24px;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.lab-guess {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.lab-guess-btn {
+  background: var(--bg-soft);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  padding: 26px 16px;
+  font: inherit;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  transition: border-color 400ms var(--ease), background 400ms var(--ease),
+    transform 400ms var(--ease);
+}
+
+.lab-guess-btn:hover {
+  background: var(--raised);
+  transform: translateY(-2px);
+}
+
+.lab-guess-btn .sym {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.lab-guess-btn .name {
+  font-size: 14px;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
+
+.lab-guess-btn .key {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-faint);
+}
+
+.lab-card-big {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 22px;
+  background: var(--bg-soft);
+  min-height: 300px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: border-color 400ms var(--ease), background 400ms var(--ease);
+}
+
+.lab-card-big .sym {
+  font-size: 78px;
+  line-height: 1;
+}
+
+.lab-card-big .name {
+  font-family: var(--serif);
+  font-size: 26px;
+}
+
+.lab-card-big.hidden .sym,
+.lab-card-big.hidden .name {
+  filter: blur(16px);
+  opacity: 0.25;
+}
+
+.lab-card-big .cover {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.lab-foot {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+.lab-verdict {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+}
+
+.lab-verdict .big {
+  font-family: var(--serif);
+  font-size: 46px;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 620px) {
+  .lab-fields .field {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .lab-guess {
+    grid-template-columns: 1fr;
+  }
+  .lab-card-big .sym {
+    font-size: 60px;
+  }
+}

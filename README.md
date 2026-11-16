@@ -106,3 +106,25 @@ npm run content
 2. Kapitola 2.2 „Pozornost jako filtr" jako první skutečný text vedle manifestu.
 3. Rozjet experiment e1 (Social Resonance Test) a zapisovat měření.
 4. Doplnit primární literaturu (Hill 1937, Goddard, Holmes, Dispenza, Seth).
+
+## Laboratoř a deník
+
+Dvě praktické části, které z projektu dělají pracoviště, ne jen čítanku.
+
+**Synchrony 001** (`#/synchrony`) — karetní test bez karet:
+
+- sekvence se generuje deterministicky ze seedu (`mulberry32`), obě zařízení vidí stejné pořadí
+- hash sekvence se zobrazí **před** během — to je preregistrace, kterou už nejde ohnout
+- dvě role přes odkaz: odesílatel odklikává karty, příjemce hádá naslepo (bez zpětné vazby)
+- fáze A (200, kontakt) / B (400, izolace) / C (100, obrácené role)
+- vyhodnocení: jednostranný binomický test proti 25 %, Wilsonův interval, hranice 121/400 při α = 1 %
+- export CSV pro obě strany, výsledek do Markdownu
+
+**Deník** (`#/denik`) — zápisy z metod:
+
+- formulář zapisuje Markdown do `content/journal/` přes dev middleware (`/api/journal`)
+- každý zápis má výchozí stav, cíl, měření, výsledek a poznámku
+- v produkčním buildu je zápis jen ke stažení (statický web neumí psát na disk)
+
+Testy: `npm test` spouští `scripts/test-synchrony.mjs` (statistika, generátor, CSV) a `scripts/smoke.mjs`
+(SSR render všech rout).
