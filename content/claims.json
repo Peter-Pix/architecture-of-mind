@@ -16,8 +16,16 @@
       "counter": "Efekt silně závisí na typu představované činnosti, délce a kvalitě provedení. Samotná vizualizace bez fyzického tréninku nenahradí dovednost.",
       "practice": "Představovat si rozhodnutí a provedení, ne jen výsledek. Kombinovat s reálným tréninkem.",
       "test": "30 dní: 5 min imagery před tréninkem vs. 5 min neutrálního čtení, měřit výkon ve stejné sadě úloh.",
-      "tags": ["vizualizace", "vykon", "neuroveda"],
-      "sources": ["s03", "s05", "s09"]
+      "tags": [
+        "vizualizace",
+        "vykon",
+        "neuroveda"
+      ],
+      "sources": [
+        "s03",
+        "s05",
+        "s09"
+      ]
     },
     {
       "id": "c02",
@@ -28,8 +36,15 @@
       "counter": "Aktivace není identická. Překryv neznamená, že představa je „totéž jako“ vjem — a neříká nic o vlivu na vnější svět.",
       "practice": "Představa je použitelný tréninkový kanál, protože sdílí hardware s vnímáním.",
       "test": "Subjektivní ostrost představy vs. kvalita provedení pohybu po sérii imagery.",
-      "tags": ["mozek", "vniemani", "vizualizace"],
-      "sources": ["s03", "s05"]
+      "tags": [
+        "mozek",
+        "vniemani",
+        "vizualizace"
+      ],
+      "sources": [
+        "s03",
+        "s05"
+      ]
     },
     {
       "id": "c03",
@@ -40,8 +55,15 @@
       "counter": "Přenos není automatický — záleží na vztahu, kontextu, osobnosti a aktuálním rozpoložení. Přehled z 2025 (277 publikací) upozorňuje na metodické mezery v celé oblasti.",
       "practice": "Vlastní naladění je nástroj: ovlivňuje prostředí, ve kterém se pohybuješ.",
       "test": "Social Resonance Test: 7 dní baseline + 7 dní vědomého nastavení, měřit reakce druhých 0–10.",
-      "tags": ["socialni", "emoce", "nakaza"],
-      "sources": ["s06", "s07"]
+      "tags": [
+        "socialni",
+        "emoce",
+        "nakaza"
+      ],
+      "sources": [
+        "s06",
+        "s07"
+      ]
     },
     {
       "id": "c04",
@@ -52,8 +74,14 @@
       "counter": "Velký vzorek, ale slabé efekty a specifické prostředí jedné platformy. Etická kontroverze ohledně manipulace bez souhlasu.",
       "practice": "To, co vypouštíš do sítě, má měřitelný emoční dosah. Timbre příspěvku není detail.",
       "test": "Vlastní 14denní záznam: emoční valence vlastních postů vs. valence reakcí.",
-      "tags": ["socialni", "digitalni", "emoce"],
-      "sources": ["s07"]
+      "tags": [
+        "socialni",
+        "digitalni",
+        "emoce"
+      ],
+      "sources": [
+        "s07"
+      ]
     },
     {
       "id": "c05",
@@ -64,8 +92,14 @@
       "counter": "Placebo neuzdraví struktuře poškozenou tkáň. Efekty jsou nejsilnější u subjektivně vnímaných stavů (bolest, únava, nálada).",
       "practice": "Nastavení očekávání je legitimní součást přípravy, ne „jen psychika“.",
       "test": "Vlastní záznam: očekávaná vs. skutečná náročnost situace po dobu 30 dní.",
-      "tags": ["placebo", "ocekavani", "fyziologie"],
-      "sources": ["s03"]
+      "tags": [
+        "placebo",
+        "ocekavani",
+        "fyziologie"
+      ],
+      "sources": [
+        "s03"
+      ]
     },
     {
       "id": "c06",
@@ -76,8 +110,14 @@
       "counter": "Účinky nejsou neomezené a nefungují pokaždé. Nelze pozitivním přístupem přinutit někoho, aby tě měl rád.",
       "practice": "Měň vstupní nastavení interakce, ne jen výstupní přání.",
       "test": "14denní protokol: uzavřený vs. otevřený cyklus, záznam iniciací a reakcí.",
-      "tags": ["socialni", "ocekavani", "proroctvi"],
-      "sources": ["s07"]
+      "tags": [
+        "socialni",
+        "ocekavani",
+        "proroctvi"
+      ],
+      "sources": [
+        "s07"
+      ]
     },
     {
       "id": "c07",
@@ -88,8 +128,14 @@
       "counter": "Sdílené mechanismy neznamenají, že vzpomínku lze libovolně přepsat. Riziko falešných detailů a záměny pozdější interpretace za původní zážitek.",
       "practice": "Práce s minulostí je práce s významem, ne s obsahem události.",
       "test": "Life Review 2.0: zapsat, co si pamatuju / co si myslím, že se stalo / jak jsem to chápal tehdy / jak dnes.",
-      "tags": ["pamet", "budoucnost", "mozek"],
-      "sources": ["s05"]
+      "tags": [
+        "pamet",
+        "budoucnost",
+        "mozek"
+      ],
+      "sources": [
+        "s05"
+      ]
     },
     {
       "id": "c08",
@@ -100,8 +146,13 @@
       "counter": "Žádný z těchto efektů nevyžaduje ani nenaznačuje vliv lidské emoce.",
       "practice": "Metafora „vodní anténa“ je použitelná jen pokud zůstane metaforou.",
       "test": "—",
-      "tags": ["voda", "fyzika"],
-      "sources": ["s02"]
+      "tags": [
+        "voda",
+        "fyzika"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c09",
@@ -112,8 +163,15 @@
       "counter": "Existence pole neznamená, že přenáší emoce na dálku. Síla pole s rostoucí vzdáleností rychle klesá.",
       "practice": "Lze měřit vnitřní stav — to je základ biofeedbacku.",
       "test": "HRV měření před/po dechovém cvičení.",
-      "tags": ["telo", "emg", "fyziologie"],
-      "sources": ["s02", "s07"]
+      "tags": [
+        "telo",
+        "emg",
+        "fyziologie"
+      ],
+      "sources": [
+        "s02",
+        "s07"
+      ]
     },
     {
       "id": "c10",
@@ -124,8 +182,16 @@
       "counter": "Myšlenka sama nestačí — potřebuje materiál, energii, čas, technologii a lidskou práci. Příroda tvořila realitu dávno před vědomím.",
       "practice": "Formulace „všechno bylo nejdřív myšlenka“ platí pro artefakty, ne pro fyzikální zákony.",
       "test": "—",
-      "tags": ["tvorba", "myslenka", "hmota"],
-      "sources": ["s06", "s08", "s09"]
+      "tags": [
+        "tvorba",
+        "myslenka",
+        "hmota"
+      ],
+      "sources": [
+        "s06",
+        "s08",
+        "s09"
+      ]
     },
     {
       "id": "c11",
@@ -136,8 +202,14 @@
       "counter": "Korelace stacku a finálového stolu je z velké části důsledek předchozího výkonu, ne důkaz „přitažení“ výsledku.",
       "practice": "Opakovaná účast na finálových stolech má doložitelné vysvětlení ve schopnosti, ne v manifestaci.",
       "test": "—",
-      "tags": ["poker", "vykon", "dovednost"],
-      "sources": ["s09"]
+      "tags": [
+        "poker",
+        "vykon",
+        "dovednost"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c12",
@@ -148,8 +220,13 @@
       "counter": "To neznamená, že neverbálka nic neříká — jen že ji nelze číst jako slovníček.",
       "practice": "Kongruence se posuzuje z celku (hlas, tempo, postoj, obsah), ne z jednoho gesta.",
       "test": "Vlastní záznam: který signál se opakoval u stejného člověka ve stejné situaci aspoň 3×.",
-      "tags": ["neverbalka", "komunikace"],
-      "sources": ["s07"]
+      "tags": [
+        "neverbalka",
+        "komunikace"
+      ],
+      "sources": [
+        "s07"
+      ]
     },
     {
       "id": "c13",
@@ -160,8 +237,13 @@
       "counter": "Vysvětlení je materiální: společný fond znalostí, technologie a společenská potřeba. Není to důkaz sdíleného vědomí.",
       "practice": "Nápad „ve vzduchu“ je signál zralosti problému, ne telepatie.",
       "test": "—",
-      "tags": ["kreativita", "historie-vedy"],
-      "sources": ["s09"]
+      "tags": [
+        "kreativita",
+        "historie-vedy"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c14",
@@ -172,8 +254,15 @@
       "counter": "Autoři sami upozorňují na možné publikační zkreslení. Efekt je menší než u imagery samotné.",
       "practice": "Představa cíle + „když X, udělám Y“ + konkrétní překážka. Nejlepší poměr efektu a námahy.",
       "test": "30 dní: cíl s IF–THEN plánem vs. cíl bez plánu.",
-      "tags": ["cile", "metodika", "mcii"],
-      "sources": ["s03", "s09"]
+      "tags": [
+        "cile",
+        "metodika",
+        "mcii"
+      ],
+      "sources": [
+        "s03",
+        "s09"
+      ]
     },
     {
       "id": "c15",
@@ -184,8 +273,14 @@
       "counter": "Platí pro pasivní fantazírování bez plánu; nejde o argument proti vizualizaci jako takové.",
       "practice": "Nikdy nekončit u představy výsledku. Vždy dodat překážku a krok.",
       "test": "Záznam: po které formě vizualizace jsem skutečně jednal do 24 h.",
-      "tags": ["vizualizace", "motivace"],
-      "sources": ["s09", "s03"]
+      "tags": [
+        "vizualizace",
+        "motivace"
+      ],
+      "sources": [
+        "s09",
+        "s03"
+      ]
     },
     {
       "id": "c16",
@@ -196,8 +291,15 @@
       "counter": "Směšování fyziologie a metafyziky v marketingu HeartMath je přesně ten typ posunu, který kniha musí pojmenovat.",
       "practice": "Používat HRV a dechová cvičení jako fyziologický nástroj — bez nároku na „vysílání“.",
       "test": "HRV před/po 5 min pomalého dýchání (6 dechů/min).",
-      "tags": ["heartmath", "hrv", "koherence"],
-      "sources": ["s02", "s07"]
+      "tags": [
+        "heartmath",
+        "hrv",
+        "koherence"
+      ],
+      "sources": [
+        "s02",
+        "s07"
+      ]
     },
     {
       "id": "c17",
@@ -208,8 +310,14 @@
       "counter": "Ne každé vybavení vzpomínky vyvolá reconsolidaci. Mechanismus terapeutické změny je stále předmětem výzkumu; model je zjednodušený.",
       "practice": "Přerámování má smysl jen s novou zkušeností nebo novým porozuměním, ne s pouhým opakováním pozitivní věty.",
       "test": "Life Review 2.0 se záznamem emočního stavu před a po.",
-      "tags": ["pamet", "reconsolidace", "terapie"],
-      "sources": ["s05"]
+      "tags": [
+        "pamet",
+        "reconsolidace",
+        "terapie"
+      ],
+      "sources": [
+        "s05"
+      ]
     },
     {
       "id": "c18",
@@ -220,8 +328,14 @@
       "counter": "Efekt nálady na vybavování je spolehlivý, ale velikost efektu je střední — nevysvětlí celou paměť.",
       "practice": "Nikdy nedělat definitivní závěry o minulosti ve špatném stavu. Vrátit se jindy.",
       "test": "Stejná vzpomínka zapsaná ve dvou různých emočních stavech, porovnat interpretaci.",
-      "tags": ["pamet", "emoe", "vybavovani"],
-      "sources": ["s05"]
+      "tags": [
+        "pamet",
+        "emoe",
+        "vybavovani"
+      ],
+      "sources": [
+        "s05"
+      ]
     },
     {
       "id": "c19",
@@ -232,8 +346,14 @@
       "counter": "Laboratorní úlohy, ne dlouhodobé reálné týmy. „Faktor c“ je statistická konstrukce, ne entita.",
       "practice": "Investovat do kvality spolupráce víc než do nabírání hvězd.",
       "test": "—",
-      "tags": ["kolektiv", "inteligence", "spoluprace"],
-      "sources": ["s09"]
+      "tags": [
+        "kolektiv",
+        "inteligence",
+        "spoluprace"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c20",
@@ -244,8 +364,13 @@
       "counter": "Efekt je závislý na délce a typu pauzy a na předchozím úsilí; není univerzální.",
       "practice": "Intenzivní fáze → vědomá pauza → zachycení nápadu. Ne obráceně.",
       "test": "Záznam: kdy přišel nápad (během práce / při pauze / při jiné činnosti).",
-      "tags": ["kreativita", "inkubace"],
-      "sources": ["s09"]
+      "tags": [
+        "kreativita",
+        "inkubace"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c21",
@@ -256,8 +381,14 @@
       "counter": "Modely normové dynamiky jsou citlivé na parametry; predikce konkrétní změny je slabá.",
       "practice": "Změna normy je pomalejší a systematičtější cesta než změna jednotlivce — ale možná.",
       "test": "—",
-      "tags": ["normy", "socialni", "site"],
-      "sources": ["s09"]
+      "tags": [
+        "normy",
+        "socialni",
+        "site"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c22",
@@ -268,8 +399,15 @@
       "counter": "„Čitelnost“ je omezená a tréninkem i kulturou modifikovaná. Úsudky o kongruenci jsou náchylné k chybám.",
       "practice": "Nepředstírat stav, který nemám. Lepší je stav skutečně navodit (dech, pozornost) než ho hrát.",
       "test": "Video záznam vlastní interakce, hodnocení kongruence nezávislým pozorovatelem.",
-      "tags": ["neverbalka", "kongruence", "duvery"],
-      "sources": ["s06", "s07"]
+      "tags": [
+        "neverbalka",
+        "kongruence",
+        "duvery"
+      ],
+      "sources": [
+        "s06",
+        "s07"
+      ]
     },
     {
       "id": "c23",
@@ -280,8 +418,15 @@
       "counter": "Hranice nejsou přesně změřené — neexistuje kalibrovaný model „kolik přidá“ konkrétní nastavení.",
       "practice": "Formulovat cíle jako zvýšení šance, ne jako objednávku reality.",
       "test": "Záznam predikce vs. výsledek u 20 interakcí.",
-      "tags": ["realita", "meze", "ocekavani"],
-      "sources": ["s07", "s09"]
+      "tags": [
+        "realita",
+        "meze",
+        "ocekavani"
+      ],
+      "sources": [
+        "s07",
+        "s09"
+      ]
     },
     {
       "id": "c24",
@@ -292,8 +437,14 @@
       "counter": "Pilotní, hodnotí estetiku fotografií, ne molekulární strukturu. Nereprodukováno nezávisle. Neprokazuje vliv myšlenky na vodu.",
       "practice": "Zajímavý okraj, nepoužitelný jako základ teorie.",
       "test": "Replikace s předregistrovaným protokolem a nezávislým hodnocením.",
-      "tags": ["emoto", "voda", "krystaly"],
-      "sources": ["s02"]
+      "tags": [
+        "emoto",
+        "voda",
+        "krystaly"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c25",
@@ -304,8 +455,14 @@
       "counter": "Synchronizace neznamená společný mozek. Může vznikat ze společných podnětů nebo pohybových artefaktů; metodologické přehledy to výslovně upozorňují.",
       "practice": "Používat jako indikátor kvality koordinace, ne jako důkaz přenosu myšlenek.",
       "test": "—",
-      "tags": ["hyperscanning", "kolektiv", "eeg"],
-      "sources": ["s09"]
+      "tags": [
+        "hyperscanning",
+        "kolektiv",
+        "eeg"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c26",
@@ -316,8 +473,14 @@
       "counter": "—",
       "practice": "Při citování videa vždy ověřit, kdo autor je a co skutečně publikoval.",
       "test": "—",
-      "tags": ["kushi", "kritika", "zdroje"],
-      "sources": ["s02"]
+      "tags": [
+        "kushi",
+        "kritika",
+        "zdroje"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c27",
@@ -328,8 +491,14 @@
       "counter": "Tvrzení o potlačování samo není důkazem objevu — je to rétorická figura, která má vysvětlit absenci důkazů.",
       "practice": "Nepoužívat v knize jako fakt. Lze citovat jako příklad narativu.",
       "test": "—",
-      "tags": ["kushi", "ezoterika", "chyba"],
-      "sources": ["s02"]
+      "tags": [
+        "kushi",
+        "ezoterika",
+        "chyba"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c28",
@@ -340,8 +509,14 @@
       "counter": "Kritická analýza 17 let dat a téměř 500 událostí dospěla k závěru, že výsledky hypotézu nepodporují a mohou mít jiné vysvětlení (účastníci, způsob vyhodnocení).",
       "practice": "Uvést jako příklad hypotézy, která neprošla testem — metodologická kapitola.",
       "test": "Předregistrovaná replikace s nezávislým vyhodnocením.",
-      "tags": ["gcp", "kolektivni-vedomi", "nahoda"],
-      "sources": ["s09"]
+      "tags": [
+        "gcp",
+        "kolektivni-vedomi",
+        "nahoda"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c29",
@@ -352,8 +527,15 @@
       "counter": "Nevyřčeno — ale absence důkazů po desetiletích snažení je sama informace. Alternativní model (pozornost → rozhodnutí → jednání) vysvětluje pozorované efekty bez nové fyziky.",
       "practice": "Držet jako otevřenou hypotézu, nikdy jako základ praktické metody.",
       "test": "Dvojitě zaslepený protokol s náhodnými cíli, kontrolní skupinou a nezávislými laboratořemi.",
-      "tags": ["kvantum", "vedomi", "hypoteza"],
-      "sources": ["s02", "s09"]
+      "tags": [
+        "kvantum",
+        "vedomi",
+        "hypoteza"
+      ],
+      "sources": [
+        "s02",
+        "s09"
+      ]
     },
     {
       "id": "c30",
@@ -364,8 +546,14 @@
       "counter": "Existence transpersonálního kolektivního nevědomí nebyla prokázána; teoretické základy jsou předmětem kritiky. Univerzální vzorce lze vysvětlit sdílenou zkušeností.",
       "practice": "Použitelné jako interpretační rámec pro symboly, ne jako tvrzení o mechanismu.",
       "test": "—",
-      "tags": ["jung", "archetypy", "hypoteza"],
-      "sources": ["s09"]
+      "tags": [
+        "jung",
+        "archetypy",
+        "hypoteza"
+      ],
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "c31",
@@ -376,8 +564,14 @@
       "counter": "Gravitační účinek běžné změny mozkové aktivity je prakticky zanedbatelný. Záměna „měřitelné“ a „má hmotnost jako objekt“.",
       "practice": "Nepoužívat fyzikální slovník jako metaforu s nárokem na pravdu.",
       "test": "—",
-      "tags": ["fyzika", "metafora", "chyba"],
-      "sources": ["s02"]
+      "tags": [
+        "fyzika",
+        "metafora",
+        "chyba"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c32",
@@ -388,8 +582,14 @@
       "counter": "Voda reaguje na fyzikální prostředí, ne na význam slov. Emoto efekt nebyl nezávisle replikován.",
       "practice": "Vyřadit z praktické části. Ponechat jako případovou studii o tom, jak vzniká mýtus.",
       "test": "Předregistrovaná replikace s Ramanovou spektroskopií a slepým vyhodnocením.",
-      "tags": ["voda", "emoto", "chyba"],
-      "sources": ["s02"]
+      "tags": [
+        "voda",
+        "emoto",
+        "chyba"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c33",
@@ -400,8 +600,14 @@
       "counter": "Žádná anatomická struktura odpovídající meridiánům nebyla prokázána.",
       "practice": "Nepoužívat jako fyzikální tvrzení. Tradiční mapy lze citovat jako historický model.",
       "test": "—",
-      "tags": ["meridians", "tcm", "chyba"],
-      "sources": ["s02"]
+      "tags": [
+        "meridians",
+        "tcm",
+        "chyba"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c34",
@@ -412,8 +618,14 @@
       "counter": "Dokazuje se nemožnost určitých teorií lokálního realismu, ne vliv vědomí. „Pozorovatel“ je měřicí zařízení.",
       "practice": "Nejčastější zneužití kvantové fyziky v literatuře o manifestaci — explicitně vyvrátit.",
       "test": "—",
-      "tags": ["bell", "kvantum", "chyba"],
-      "sources": ["s02"]
+      "tags": [
+        "bell",
+        "kvantum",
+        "chyba"
+      ],
+      "sources": [
+        "s02"
+      ]
     },
     {
       "id": "c35",
@@ -424,8 +636,94 @@
       "counter": "Kolaps je popsán interakcí s měřicím zařízením a prostředím (dekoherence), ne vědomým pozorovatelem.",
       "practice": "Vyřadit jako argument. Ponechat jako vysvětlení, proč „kvantový“ jazyk v ezoterice nefunguje.",
       "test": "—",
-      "tags": ["kvantum", "dekoherence", "chyba"],
-      "sources": ["s02", "s07"]
+      "tags": [
+        "kvantum",
+        "dekoherence",
+        "chyba"
+      ],
+      "sources": [
+        "s02",
+        "s07"
+      ]
+    },
+    {
+      "id": "c36",
+      "grade": "D",
+      "part": "VII",
+      "statement": "Při opakovaném hádání barvy karty (4 barvy, náhoda 25 %) dosáhla dvojice blízkých přátel stabilně kolem 50 % úspěšnosti, zatímco s jinými partnery zůstávala úspěšnost na úrovni náhody.",
+      "evidence": "Vlastní opakovaná zkušenost autora (kolem 17–18 let a později v Nottinghamu): mnoho sezení, stejný výsledek, po změně partnera se úspěšnost vrátila k 25 %.",
+      "counter": "Bez záznamu, protokolu, randomizace a slepého zadání. Mikropohyby, dech, oční pohyb a délka ticha jsou při blízkém kontaktu dostatečná vodítka. Vzpomínka selektivně drží úspěchy. 50 % při čtyřech barvách je dvojnásobek náhody — dost na to, aby to stálo za test, ne dost na to, aby to byl důkaz.",
+      "practice": "Brát to jako osobní důvod k testu, ne jako argument v knize.",
+      "test": "e6 — slepý karetní protokol: 3 sezení × 60 pokusů, rozhodčí, tři typy partnerů.",
+      "tags": [
+        "karty",
+        "pravdepodobnost",
+        "prenos-myslenek",
+        "osobni-zkusenost"
+      ],
+      "sources": [
+        "s10"
+      ]
+    },
+    {
+      "id": "c37",
+      "grade": "B",
+      "part": "II",
+      "statement": "Změna formulace vlastního prožitku mění jeho emoční dopad a následné chování — přerámování funguje i tehdy, když se na faktech nic nemění.",
+      "evidence": "Kognitivní reappraisal a affect labeling patří k nejlépe prozkoumaným regulacím emocí (Gross; Lieberman). Placebo a nocebo ukazují totéž z druhé strany: očekávání mění fyziologii.",
+      "counter": "NLP jako celek nemá silnou experimentální podporu a jeho vysvětlení („přeprogramování mozku“) je metafora. Účinnost jde na vrub pozornosti, přerámování a očekávání — ne celému NLP systému.",
+      "practice": "Pojmenovat prožitek konkrétněji a střízlivěji, ne pozitivně naslepo: „nebylo to legendární“ místo „bylo to na hovno“.",
+      "test": "e3 — 30denní záznam: formulace → nálada (0–10) → akce.",
+      "tags": [
+        "jazyk",
+        "preramovani",
+        "nlp",
+        "regulace"
+      ],
+      "sources": [
+        "s11",
+        "s03"
+      ]
+    },
+    {
+      "id": "c38",
+      "grade": "B",
+      "part": "III",
+      "statement": "Emoce jsou rychlé hodnotící reakce (instinktivní myšlenky) a ve spojení se silnou myšlenkou fungují jako nejsilnější hybná síla jednání.",
+      "evidence": "Appraisal teorie: emoce vzniká jako rychlé zhodnocení relevance podnětu (přiblížit / utéct / zkoumat). Emoční vzrušení zvyšuje ochotu jednat a upevňuje paměťovou stopu.",
+      "counter": "Ne každá emoce je „myšlenka“ — část je tělesná reakce bez kognitivního obsahu. A silná emoce bez myšlenky vede k impulzivitě, ne k výkonu. „Myšlenka + emoce = hybná síla“ je zjednodušení: rozhoduje směr a schopnost odložit odměnu.",
+      "practice": "Zapisovat obojí — co si myslím a co cítím — a co z toho vzniklo.",
+      "test": "e3.",
+      "tags": [
+        "emoce",
+        "instinkt",
+        "motivace",
+        "appraisal"
+      ],
+      "sources": [
+        "s12",
+        "s03"
+      ]
+    },
+    {
+      "id": "c39",
+      "grade": "B",
+      "part": "III",
+      "statement": "Srdce i mozek produkují měřitelná elektromagnetická pole; magnetické pole srdce je řádově silnější než mozkové a je běžně snímáno magnetokardiografií.",
+      "evidence": "EKG, EEG a MEG jsou standardní měřicí metody. Magnetické pole srdce je o několik řádů silnější než pole mozkové a měří se rutinně.",
+      "counter": "Existence pole ≠ přenos informace. Signál je v okolí těla hluboko pod prahem, který by druhý člověk rozlišil od šumu; žádná studie neprokázala, že by tato pole nesla rozlišitelnou informaci mezi lidmi.",
+      "practice": "Držet oddělené: „pole existuje“ (B, fakt) a „pole přenáší informaci“ (h9, hypotéza). Nikdy naopak.",
+      "test": "—",
+      "tags": [
+        "elektromagnetismus",
+        "srdce",
+        "mozek",
+        "mereni"
+      ],
+      "sources": [
+        "s10",
+        "s02"
+      ]
     }
   ]
 }

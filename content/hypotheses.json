@@ -8,10 +8,19 @@
       "confidence": 0.7,
       "statement": "Opakovaná myšlenka s emočním nábojem mění pozornost, rozhodování a jednání člověka natolik, že se změní pravděpodobnost jeho budoucích výsledků.",
       "mechanism": "Myšlenka → pozornost → rozhodnutí → jednání → reakce okolí → nová zkušenost → přesvědčení.",
-      "supports": ["c01", "c05", "c06", "c14", "c23"],
+      "supports": [
+        "c01",
+        "c05",
+        "c06",
+        "c14",
+        "c23"
+      ],
       "falsifies": "Pokud se po 90 dnech nezmění měřitelné chování ani výsledky při dodržení protokolu, hypotéza v této podobě neobstojí.",
       "note": "Nepotřebuje žádnou novou fyziku. To je její výhoda i limit — nevysvětlí „přitažení“ nezávislé na jednání.",
-      "sources": ["s03", "s09"]
+      "sources": [
+        "s03",
+        "s09"
+      ]
     },
     {
       "id": "h2",
@@ -20,10 +29,17 @@
       "confidence": 0.6,
       "statement": "Vědomá reinterpretace minulé zkušenosti mění současné sebepojetí a pravděpodobnost budoucího jednání — aniž by se změnil obsah události.",
       "mechanism": "Aktivace vzpomínky → nová perspektiva → nové emoční spojení → integrace → jiné automatické chování.",
-      "supports": ["c07", "c17", "c18"],
+      "supports": [
+        "c07",
+        "c17",
+        "c18"
+      ],
       "falsifies": "Pokud přerámování nevede k žádné změně v automatických reakcích v obdobných situacích, jde jen o příjemný prožitek.",
       "note": "Riziko: záměna nové interpretace za původní vzpomínku, falešné detaily. Proto se v protokolu rozlišují čtyři vrstvy paměti.",
-      "sources": ["s04", "s05"]
+      "sources": [
+        "s04",
+        "s05"
+      ]
     },
     {
       "id": "h3",
@@ -32,10 +48,19 @@
       "confidence": 0.75,
       "statement": "Vnitřní stav člověka se projeví v neverbální komunikaci a mění emoční stav a chování lidí v jeho okolí — a to i bez slov.",
       "mechanism": "Stav → projev (hlas, výraz, postoj, tempo) → mimikry a interpretace u druhého → jeho stav → jeho chování zpět.",
-      "supports": ["c03", "c04", "c06", "c12", "c22"],
+      "supports": [
+        "c03",
+        "c04",
+        "c06",
+        "c12",
+        "c22"
+      ],
       "falsifies": "Pokud při kontrolovaných interakcích (stejná slova, jiné naladění) nebudou pozorovatelné rozdíly v reakcích druhých, hypotéza padá.",
       "note": "Nejsilnější doložený článek celého projektu. Nevyžaduje pole ani kvantum.",
-      "sources": ["s06", "s07"]
+      "sources": [
+        "s06",
+        "s07"
+      ]
     },
     {
       "id": "h4",
@@ -44,10 +69,16 @@
       "confidence": 0.2,
       "statement": "Součet vnitřních nastavení mnoha lidí v určitém prostředí mění pravděpodobnostní rozdělení událostí v tomto prostředí.",
       "mechanism": "Koncepční zápis P(O) = f(I, B, R, N, C): vnitřní nastavení, chování, reakce ostatních, síť, kontext. Není to kalibrovaná rovnice.",
-      "supports": ["c03", "c19", "c21"],
+      "supports": [
+        "c03",
+        "c19",
+        "c21"
+      ],
       "falsifies": "Kontrolovaný test na úrovni skupin s předem definovanou metrikou. Zatím žádný kandidát.",
       "note": "Zní fyzikálně, ale je to zatím jen metafora pro souhru psychologie a sociologie. Nesmí se v knize vydávat za model.",
-      "sources": ["s09"]
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "h5",
@@ -59,7 +90,10 @@
       "supports": [],
       "falsifies": "Dvojitě zaslepený protokol s náhodnými cíli, kontrolní skupinou, předregistrovanou hypotézou a nezávislými laboratořemi. Global Consciousness Project je příklad, který testem neprošel.",
       "note": "Toto je jediná část, kde se projekt dotýká neprokázaného. Drží se otevřená, ne jako základ knihy.",
-      "sources": ["s08", "s09"]
+      "sources": [
+        "s08",
+        "s09"
+      ]
     },
     {
       "id": "h6",
@@ -68,10 +102,16 @@
       "confidence": 0.65,
       "statement": "Rozhoduje opakování a emoční náboj, ne jednotlivá myšlenka. Jedna myšlenka mění málo; myšlenka k myšlence mění přesvědčení.",
       "mechanism": "Opakovaná sugesce + emoční prožitek + identita → přesvědčení → filtr pozornosti.",
-      "supports": ["c05", "c14", "c15"],
+      "supports": [
+        "c05",
+        "c14",
+        "c15"
+      ],
       "falsifies": "Pokud počet opakování a emoční intenzita nepredikují změnu přesvědčení, hypotéza neplatí.",
       "note": "Prakticky nejdůležitější hypotéza knihy — určuje dávkování metody.",
-      "sources": ["s08"]
+      "sources": [
+        "s08"
+      ]
     },
     {
       "id": "h7",
@@ -80,10 +120,15 @@
       "confidence": 0.05,
       "statement": "Tělo jako vodní systém rezonuje s emocemi a každá buňka může „vibrovat pozitivně nebo negativně“ podle myšlenek.",
       "mechanism": "Metafora. Fyziologicky: voda umožňuje transport iontů, reakce, termoregulaci; emoce působí přes nervový, hormonální a imunitní systém.",
-      "supports": ["c08"],
+      "supports": [
+        "c08"
+      ],
       "falsifies": "Přímé měření struktury vody v těle v závislosti na emočním stavu — neexistuje.",
       "note": "Zachovat jako básnický obraz, ne jako teorii. Nahrazeno dobře doloženou cestou přes ANS a hormony.",
-      "sources": ["s01", "s02"]
+      "sources": [
+        "s01",
+        "s02"
+      ]
     },
     {
       "id": "h8",
@@ -92,10 +137,87 @@
       "confidence": 0.4,
       "statement": "Každý člověk ovlivňuje realitu svého okolí, vědomě nebo nevědomě. Vědomé a dobré ovlivňování je lepší než nevědomé.",
       "mechanism": "Inspirace vs. přesvědčování vs. manipulace. Čtyři pravidla vědomého pozitivního vlivu.",
-      "supports": ["c03", "c06"],
+      "supports": [
+        "c03",
+        "c06"
+      ],
       "falsifies": "Etika se nedá falzifikovat experimentem, jen argumentem. Jde o filozofickou pozici, ne o empirické tvrzení.",
       "note": "Do knihy patří jako kapitola o etice, ne jako empirické tvrzení.",
-      "sources": ["s08", "s09"]
+      "sources": [
+        "s08",
+        "s09"
+      ]
+    },
+    {
+      "id": "h9",
+      "name": "Biologické pole jako nosič informace",
+      "status": "otevrena",
+      "confidence": 0.25,
+      "statement": "Elektromagnetická pole mozku a srdce mohou nést informaci, kterou druhý člověk v blízkosti rozliší i bez známých smyslů — a vysvětlují tak část jevů, které si lidé vyprávějí jako „přenos myšlenek“.",
+      "mechanism": "Měřitelné pole → otázka, zda nese rozlišitelnou informaci → příjemce → efekt by musel zmizet se stíněním a vzdáleností.",
+      "supports": [
+        "c39"
+      ],
+      "falsifies": "Slepý test s 200+ pokusy a stíněním: pokud úspěšnost zůstane na 25 % (4 barvy), hypotéza v této podobě padá.",
+      "note": "Dvě tvrzení, která ezoterika slévá: pole existuje (B) a pole přenáší informaci (D). Sléváním ztrácí i to doložené.",
+      "sources": [
+        "s10",
+        "s02"
+      ]
+    },
+    {
+      "id": "h10",
+      "name": "Vědomí jako transceiver",
+      "status": "otevrena",
+      "confidence": 0.3,
+      "statement": "Vědomí není jen přijímač ani jen vysílač, ale obojí: mění, na co člověk v prostředí reaguje, a zároveň tím mění chování lidí kolem sebe.",
+      "mechanism": "Vnitřní stav → filtr pozornosti → výběr podnětů → projev → reakce okolí → potvrzení stavu (smyčka).",
+      "supports": [
+        "c01",
+        "c05",
+        "c14",
+        "c19"
+      ],
+      "falsifies": "Pokud se veškerý efekt dá vysvětlit selektivní pozorností, očekáváním a chováním, je „ladění“ jen metafora pro pozornost — hypotéza se redukuje na h1 a h3.",
+      "note": "Riziko: z metafory se stane vysvětlení. „Naladil jsem se na jinou realitu“ nesmí znamenat víc než „jinak jsem se díval, rozhodoval a jednal“.",
+      "sources": [
+        "s11",
+        "s07"
+      ]
+    },
+    {
+      "id": "h11",
+      "name": "Myšlenka × emoce",
+      "status": "testovana",
+      "confidence": 0.65,
+      "statement": "Myšlenka sama nestačí; hybnou silou se stává až spojení s emočním nábojem. Platí to oběma směry: silná emoce bez myšlenky vede k impulzu, myšlenka bez emoce k nečinnosti.",
+      "mechanism": "Myšlenka (směr) × emoce (energie) → ochota jednat → opakování → zvyk → identita.",
+      "supports": [
+        "c38",
+        "c09",
+        "c10"
+      ],
+      "falsifies": "Pokud u lidí s vysokou sebekontrolou nezáleží na emočním náboji a rozhoduje jen jasnost myšlenky, je emoce v modelu nadbytečná.",
+      "note": "Letadlo jako příklad: myšlenka + touha + spolupráce. Chybí kterýkoli člen a neletí to — a to se dá testovat v malém (e3).",
+      "sources": [
+        "s12"
+      ]
+    },
+    {
+      "id": "h12",
+      "name": "Jazyk jako programovací jazyk",
+      "status": "testovana",
+      "confidence": 0.55,
+      "statement": "Opakovaná formulace prožitku mění jeho emoční náboj a následné automatické chování — člověk si „programuje“ mozek každou větou, kterou si řekne, i když to nedělá vědomě.",
+      "mechanism": "Slovo → aktivace asociací → emoční odezva → očekávání → chování → nová zkušenost.",
+      "supports": [
+        "c37"
+      ],
+      "falsifies": "Pokud změna formulace nezmění fyziologickou odezvu ani chování v obdobné situaci, jde o kosmetiku, ne o programování.",
+      "note": "Nepoužívat „NLP“ jako značku důkazu. Doložené je přerámování a affect labeling, ne celý NLP systém.",
+      "sources": [
+        "s11"
+      ]
     }
   ]
 }

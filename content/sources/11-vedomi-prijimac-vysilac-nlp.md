@@ -1,0 +1,12 @@
+---
+id: s11
+order: 11
+title: "Vědomí jako přijímač i vysílač — NLP a přeprogramování"
+author: petr
+role: odpoved
+date: 2026-11-16
+summary: "Vědomí není jen přijímač ani jen vysílač, ale obojí: lze ladit realitu sobě i ostatním, měnit emoční dopad minulosti a tím směr budoucnosti. Mozek je programovatelný každým slovem."
+tags: ["vedomi", "nlp", "preprogramovani", "ladit-realitu", "jazyk"]
+---
+
+2. Vietomia coprodukt Moskou ale ne jako přijímač, ne jako vysílač, ale jako obojí. Podle mě se můžeme na různou realitu naladit, můžeme na různou realitu naladit i ostatní. Můžeme přeladit realitu minulosti, respektive emoční dopad nás na ni tím ovlivnit nalazení na budoucnost a tím přitáhnout nebo sformovat určitým směrem. To určitě jde. A vědomí můžeme ovlivnit. Vidíme například jasný důkazy v neurolingvistickým programování, kde jenom změnou našich myšlenkových toků toho, co říkáme, ať už navenek přímo někomu, říkáme nahlas sami sobě, nebo říkáme sami sobě pouze v myšlenkách, to už jenom tou modulací, změnou myšlenek z negativních na pozitivní, například můžu říct, dneska bylo všechno na hovno, dneska to bylo úplně na píču. Dneska mě nic nebavilo. Nebo můžu říct, dneska to nebylo úplně legendární. Mohlo to být ještě o trošku lepší, řekl bych dokonalejší, ale co už, věřím, že zítra to dopadne ještě o kousek líp. No když ne, minimálně budu mít co vyprávět, jo? Prostě všechno se dá říct jinak. Že mě něco strašně bolelo, můžu říct zrovna tak, no nebylo mi úplně nejlíp. Ale už tím, že změním tyhle slova, tak ty slova aktivují v tom mozku jiný asociace. A ano, opravdu si můžu vmluvit, že je mi líp. Opravdu si můžu vmluvit, že je mi hůř. A to je prokázaný. Takže neurolingvistický programování sama sebe úmyslně může pozitivně změnit náš život i životy ostatních lidí. A náš mozek je programovatelný a programujeme ho každej den, ať už chceme nebo ne. A programujeme ho my sami sobě. Ale zrovna tak těm, s kterými komunikujeme. Ať už se to nechají více či méně podle toho, jak moc jsou náchylní k tomu být programováni od ostatních. A většina z nás to dělá nevědomě. Jasný příklad je to, že jsem úplně jinej než když mi bylo sedm, úplně jinej než když mi byly dva, úplně jinej než když mi bylo patnáct, dvacet, třicet, protože teď je mi čtyřicet. Moje myšlení se přeprogramovalo, moje behaviorální vzorce se přeprogramovaly, zkrátka skoro všechno se přeprogramovalo na mojí identitu, kterou reprezentuju teď. A s tím se přechylila a sformovala i moje vnitřní vnější realita. To je můj mozek a jeho vědomí

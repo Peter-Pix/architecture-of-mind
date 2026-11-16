@@ -19,7 +19,9 @@
       "confounds": "Denní doba, typ zákazníka, únava, počasí, délka směny. Bez záznamu těchto proměnných nelze efekt připsat nastavení.",
       "fail_if": "Rozdíl mezi týdny je menší než variabilita uvnitř týdnů.",
       "ethics": "Cílem není manipulovat lidmi, ale změnit vlastní nastavení. Žádné techniky na konkrétní osobu.",
-      "sources": ["s07"]
+      "sources": [
+        "s07"
+      ]
     },
     {
       "id": "e2",
@@ -37,7 +39,10 @@
       "confounds": "Nálada v den sezení, výběr vzpomínky, očekávání výsledku. Ideálně střídat lehké a těžké vzpomínky.",
       "fail_if": "Po 3 sezeních žádná změna v automatické reakci v odpovídající situaci.",
       "ethics": "Pokud vzpomínka výrazně rozruší, cvičení přerušit. Není potřeba se nutit do bolestivých vzpomínek.",
-      "sources": ["s04", "s05"]
+      "sources": [
+        "s04",
+        "s05"
+      ]
     },
     {
       "id": "e3",
@@ -56,7 +61,10 @@
       "confounds": "Nový projekt sám o sobě zvyšuje úsilí (Hawthorne efekt). Chybí kontrolní skupina — proto se měří i dny, kdy se protokol nedodržel.",
       "fail_if": "Výsledek není lepší než u stejného cíle bez protokolu v předchozím období.",
       "ethics": "Neslibovat výsledek. Cíl musí být v dosahu vlastního jednání, ne závislý na rozhodnutí jiných.",
-      "sources": ["s03", "s09"]
+      "sources": [
+        "s03",
+        "s09"
+      ]
     },
     {
       "id": "e4",
@@ -74,7 +82,10 @@
       "confounds": "Souběžný reálný trénink — imagery nelze izolovat bez kontrolní podmínky.",
       "fail_if": "Žádný rozdíl proti dnům bez imagery ve stejné disciplíně.",
       "ethics": "Vizualizovat správná rozhodnutí, ne vítězství. U pokeru lze hrát správně a prohrát.",
-      "sources": ["s08", "s09"]
+      "sources": [
+        "s08",
+        "s09"
+      ]
     },
     {
       "id": "e5",
@@ -91,7 +102,29 @@
       "confounds": "Únik informace, selektivní vyhodnocení, opakované testování do „signifikance“, nejasná definice cíle.",
       "fail_if": "Výsledek nerozlišitelný od náhody při dostatečné síle testu.",
       "ethics": "Předregistrace, zveřejnění i negativních výsledků. Bez toho nemá smysl experiment spouštět.",
-      "sources": ["s09"]
+      "sources": [
+        "s09"
+      ]
+    },
+    {
+      "id": "e6",
+      "title": "Karetní slepý test",
+      "duration": "3 sezení × 60 pokusů",
+      "status": "navrzeno",
+      "hypothesis": "h9",
+      "setup": "Čtyři barvy (kule, žaludy, zelené, srdce). Hádající nesedí tak, aby viděl kartu. Karty otáčí rozhodčí — třetí osoba. Střídají se tři partneři: blízký člověk, známý, cizí. Každé sezení 60 pokusů, pořadí barev vygenerované předem a zaznamenané. Hádající řekne barvu před otočením, rozhodčí zapíše.",
+      "measures": [
+        "Úspěšnost podle typu partnera (% z 60)",
+        "Úspěšnost podle barvy",
+        "Čas rozhodnutí (s)",
+        "Rozdíl mezi reakcí do 1 s a po 3 s"
+      ],
+      "confounds": "Neverbální vodítka (dech, oční pohyb, tón hlasu), naučené pořadí barev z minulých sezení, únava, očekávání rozhodčího, neúmyslně vynechané pokusy.",
+      "fail_if": "Pokud úspěšnost u blízkého partnera nepřekročí 95% interval spolehlivosti pro 25 % (u 60 pokusů zhruba ±11 p. b.), a nezopakuje se ve všech třech sezeních, hypotéza neobstojí.",
+      "ethics": "Rozhodčí nesmí znát předchozí výsledky, aby neposiloval očekávání. Zapisují se i sezení, která vyjdou jako náhoda.",
+      "sources": [
+        "s10"
+      ]
     }
   ]
 }
