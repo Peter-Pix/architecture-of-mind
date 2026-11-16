@@ -1093,7 +1093,8 @@
           "status": "koncept",
           "summary": "Petrova zkušenost se zpětným vzorcem. Tři mechanismy bez magie (pozornost, chování, výklad), past rekonstrukce a deník dominantních myšlenek jako test i cvičení.",
           "claims": [
-            "c50"
+            "c50",
+            "c55"
           ],
           "sources": []
         },
@@ -1215,7 +1216,9 @@
           "question": "Závěr, který není shrnutím",
           "status": "koncept",
           "summary": "Rozklad, trénink, hranice. Proč jsou cvičení jediná část, která se přenese do života.",
-          "claims": [],
+          "claims": [
+            "c55"
+          ],
           "sources": []
         },
         {

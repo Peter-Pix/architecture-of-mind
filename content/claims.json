@@ -988,6 +988,23 @@
         "etika"
       ],
       "sources": []
+    },
+    {
+      "id": "c55",
+      "grade": "E",
+      "part": "N",
+      "statement": "Lidské myšlenky a stavy vytvářejí „energii“ či „vibraci“, kterou lze z člověka vycítit a která působí na druhé nezávisle na slovech a viditelném chování.",
+      "evidence": "Pro přenos stavu existují doložené cesty: emoční nákaza, fyziologická synchronie (efekty malé a metodicky křehké) a čtení neverbálních vodítek. Pro samotné „pole či vibrace“ mechanismus znám není; nejsilnější experiment v této rodině tvrzení (STEP, modlitba na dálku, PMID 16569567) vyšel nulově a u skupiny, která o modlitbě věděla, s více komplikacemi. Nejblíž je metaanalýza presentimentu (Mossbridge et al., 2012, PMID 23109927) — malý efekt, sporné replikace.",
+      "counter": "Vše, co se pozoruje, se dá vysvětlit čtením jemných vodítek, přenosem afektu a paměťovým zkreslením. Tvrzení v této podobě není testovatelné, takže ho nelze ani vyvrátit — a to je jeho hlavní slabina.",
+      "practice": "V knize nepoužívat slovo „energie“ jako fakt. Popsat tři doložené cesty a víru v „pole“ nechat jednou větou jako víru, kterou autor neumí obhájit.",
+      "test": "e8: 20 lidí, 60s klip bez zvuku, předem zapsaný odhad stavu vs. sebehodnocení; měřit počet shod.",
+      "tags": [
+        "energie",
+        "vira",
+        "hranice",
+        "socialni"
+      ],
+      "sources": []
     }
   ]
 }

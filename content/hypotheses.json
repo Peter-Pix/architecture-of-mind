@@ -301,6 +301,20 @@
       "falsifies": "Když v deseti situacích druhá strana po „vidím to, nechávám ti to“ častěji eskaluje nebo si stěžuje na nezájem než po nabídnutí řešení, hypotéza v této podobě neplatí.",
       "note": "Vychází z Petrovy praxe (odpovědi 16. 11. 2026). V knize jako hypotéza, ne jako návod.",
       "sources": []
+    },
+    {
+      "id": "h18",
+      "name": "Čitelnost stavu z krátkého pozorování",
+      "status": "k testování",
+      "confidence": 0.55,
+      "statement": "Stav člověka (únava, tíseň, nadšení) se dá z krátkého pozorování bez zvuku odhadnout výrazně lépe než náhodou a někteří lidé jsou v tom soustavně lepší.",
+      "mechanism": "Výkonné neverbální čtení (mikro-napětí, tempo, držení) + přenos afektu + zkušenostní knihovna vzorců. Žádné „pole“ není potřeba.",
+      "supports": [
+        "c55"
+      ],
+      "falsifies": "Když u 20 lidí předem zapsané odhady stavu nesednou častěji než náhodná volba, schopnost „vycítit to z člověka“ v této podobě neexistuje a jde o projekci.",
+      "note": "Tohle je testovatelná verze Petrovy víry v „energii z lidí“. Rozdíl proti c55: mluví o čtení vodítek, ne o poli.",
+      "sources": []
     }
   ]
 }
