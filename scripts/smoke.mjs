@@ -24,7 +24,7 @@ const routes = [
   ["#/osnova", ["Deset částí", "Co je realita?", "Sociální rezonance"]],
   ["#/texty", ["Co je napsané", "Manifest"]],
   ["#/text/manifest", ["Manifest", "Knih o síle myšlenek jsou tuny"]],
-  ["#/text/k1", ["nemám na to ruku", "Otázka téhle kapitoly"]],
+  ["#/text/k1", ["nemám na to ruku", "Přelož diagnózu na dovednost"]],
   ["#/text/k6", ["Telefon na stole"]],
   ["#/kapitola/0", ["Úvod: proč tahle kniha vzniká"]],
   ["#/text/0", ["Začalo to jedním večerem", "perpetuum mobile"]],
