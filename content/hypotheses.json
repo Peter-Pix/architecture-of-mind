@@ -1,0 +1,101 @@
+{
+  "intro": "Vlastní hypotézy projektu. Nejsou to fakta ani citace — jsou to pracovní tvrzení, která mají být testována. Každá má status, míru jistoty a cestu, jak ji vyvrátit.",
+  "hypotheses": [
+    {
+      "id": "h1",
+      "name": "Reality Shaping",
+      "status": "testovana",
+      "confidence": 0.7,
+      "statement": "Opakovaná myšlenka s emočním nábojem mění pozornost, rozhodování a jednání člověka natolik, že se změní pravděpodobnost jeho budoucích výsledků.",
+      "mechanism": "Myšlenka → pozornost → rozhodnutí → jednání → reakce okolí → nová zkušenost → přesvědčení.",
+      "supports": ["c01", "c05", "c06", "c14", "c23"],
+      "falsifies": "Pokud se po 90 dnech nezmění měřitelné chování ani výsledky při dodržení protokolu, hypotéza v této podobě neobstojí.",
+      "note": "Nepotřebuje žádnou novou fyziku. To je její výhoda i limit — nevysvětlí „přitažení“ nezávislé na jednání.",
+      "sources": ["s03", "s09"]
+    },
+    {
+      "id": "h2",
+      "name": "Time Reframing Effect",
+      "status": "testovana",
+      "confidence": 0.6,
+      "statement": "Vědomá reinterpretace minulé zkušenosti mění současné sebepojetí a pravděpodobnost budoucího jednání — aniž by se změnil obsah události.",
+      "mechanism": "Aktivace vzpomínky → nová perspektiva → nové emoční spojení → integrace → jiné automatické chování.",
+      "supports": ["c07", "c17", "c18"],
+      "falsifies": "Pokud přerámování nevede k žádné změně v automatických reakcích v obdobných situacích, jde jen o příjemný prožitek.",
+      "note": "Riziko: záměna nové interpretace za původní vzpomínku, falešné detaily. Proto se v protokolu rozlišují čtyři vrstvy paměti.",
+      "sources": ["s04", "s05"]
+    },
+    {
+      "id": "h3",
+      "name": "Social Resonance",
+      "status": "testovana",
+      "confidence": 0.75,
+      "statement": "Vnitřní stav člověka se projeví v neverbální komunikaci a mění emoční stav a chování lidí v jeho okolí — a to i bez slov.",
+      "mechanism": "Stav → projev (hlas, výraz, postoj, tempo) → mimikry a interpretace u druhého → jeho stav → jeho chování zpět.",
+      "supports": ["c03", "c04", "c06", "c12", "c22"],
+      "falsifies": "Pokud při kontrolovaných interakcích (stejná slova, jiné naladění) nebudou pozorovatelné rozdíly v reakcích druhých, hypotéza padá.",
+      "note": "Nejsilnější doložený článek celého projektu. Nevyžaduje pole ani kvantum.",
+      "sources": ["s06", "s07"]
+    },
+    {
+      "id": "h4",
+      "name": "Collective Probability Field",
+      "status": "otevrena",
+      "confidence": 0.2,
+      "statement": "Součet vnitřních nastavení mnoha lidí v určitém prostředí mění pravděpodobnostní rozdělení událostí v tomto prostředí.",
+      "mechanism": "Koncepční zápis P(O) = f(I, B, R, N, C): vnitřní nastavení, chování, reakce ostatních, síť, kontext. Není to kalibrovaná rovnice.",
+      "supports": ["c03", "c19", "c21"],
+      "falsifies": "Kontrolovaný test na úrovni skupin s předem definovanou metrikou. Zatím žádný kandidát.",
+      "note": "Zní fyzikálně, ale je to zatím jen metafora pro souhru psychologie a sociologie. Nesmí se v knize vydávat za model.",
+      "sources": ["s09"]
+    },
+    {
+      "id": "h5",
+      "name": "Kolektivní vědomí jako informační pole",
+      "status": "nedolozene",
+      "confidence": 0.1,
+      "statement": "Existuje pole nebo síť, do které jsou jednotlivá vědomí napojená, a myšlenku lze z tohoto pole přijmout bez běžného smyslového kanálu.",
+      "mechanism": "Neznámý. Kandidátní vysvětlení: nevědomé zpracování, inkubace, sdílené kulturní zdroje.",
+      "supports": [],
+      "falsifies": "Dvojitě zaslepený protokol s náhodnými cíli, kontrolní skupinou, předregistrovanou hypotézou a nezávislými laboratořemi. Global Consciousness Project je příklad, který testem neprošel.",
+      "note": "Toto je jediná část, kde se projekt dotýká neprokázaného. Drží se otevřená, ne jako základ knihy.",
+      "sources": ["s08", "s09"]
+    },
+    {
+      "id": "h6",
+      "name": "Myšlenka k myšlence",
+      "status": "testovana",
+      "confidence": 0.65,
+      "statement": "Rozhoduje opakování a emoční náboj, ne jednotlivá myšlenka. Jedna myšlenka mění málo; myšlenka k myšlence mění přesvědčení.",
+      "mechanism": "Opakovaná sugesce + emoční prožitek + identita → přesvědčení → filtr pozornosti.",
+      "supports": ["c05", "c14", "c15"],
+      "falsifies": "Pokud počet opakování a emoční intenzita nepredikují změnu přesvědčení, hypotéza neplatí.",
+      "note": "Prakticky nejdůležitější hypotéza knihy — určuje dávkování metody.",
+      "sources": ["s08"]
+    },
+    {
+      "id": "h7",
+      "name": "Voda a buňky jako anténa",
+      "status": "zamitnuta",
+      "confidence": 0.05,
+      "statement": "Tělo jako vodní systém rezonuje s emocemi a každá buňka může „vibrovat pozitivně nebo negativně“ podle myšlenek.",
+      "mechanism": "Metafora. Fyziologicky: voda umožňuje transport iontů, reakce, termoregulaci; emoce působí přes nervový, hormonální a imunitní systém.",
+      "supports": ["c08"],
+      "falsifies": "Přímé měření struktury vody v těle v závislosti na emočním stavu — neexistuje.",
+      "note": "Zachovat jako básnický obraz, ne jako teorii. Nahrazeno dobře doloženou cestou přes ANS a hormony.",
+      "sources": ["s01", "s02"]
+    },
+    {
+      "id": "h8",
+      "name": "Vědomé ohýbání reality je eticky neutrální nástroj",
+      "status": "otevrena",
+      "confidence": 0.4,
+      "statement": "Každý člověk ovlivňuje realitu svého okolí, vědomě nebo nevědomě. Vědomé a dobré ovlivňování je lepší než nevědomé.",
+      "mechanism": "Inspirace vs. přesvědčování vs. manipulace. Čtyři pravidla vědomého pozitivního vlivu.",
+      "supports": ["c03", "c06"],
+      "falsifies": "Etika se nedá falzifikovat experimentem, jen argumentem. Jde o filozofickou pozici, ne o empirické tvrzení.",
+      "note": "Do knihy patří jako kapitola o etice, ne jako empirické tvrzení.",
+      "sources": ["s08", "s09"]
+    }
+  ]
+}

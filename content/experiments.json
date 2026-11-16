@@ -1,0 +1,97 @@
+{
+  "intro": "Protokoly, které jdou spustit bez laboratoře. Každý má hypotézu, metriku a pravidlo, kdy ho prohlásit za neúspěšný. Neúspěch se zapisuje stejně pečlivě jako úspěch — jinak si systém vždy najde důvod, proč měl pravdu.",
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Social Resonance Test",
+      "duration": "14 dní",
+      "status": "navrzeno",
+      "hypothesis": "h3",
+      "setup": "Dny 1–7 bez záměrné změny přístupu (baseline). Dny 8–14 vědomý režim: uvědomit stav, 3 nádechy, představa příjemné interakce, záměr projevit zájem a respekt.",
+      "measures": [
+        "Vlastní nálada před interakcí (0–10)",
+        "Napětí před interakcí (0–10)",
+        "Přívětivost vlastní komunikace (0–10)",
+        "Ochota druhých komunikovat (0–10)",
+        "Počet pozorovatelných pozitivních reakcí",
+        "Vlastní pocit po interakci (0–10)"
+      ],
+      "confounds": "Denní doba, typ zákazníka, únava, počasí, délka směny. Bez záznamu těchto proměnných nelze efekt připsat nastavení.",
+      "fail_if": "Rozdíl mezi týdny je menší než variabilita uvnitř týdnů.",
+      "ethics": "Cílem není manipulovat lidmi, ale změnit vlastní nastavení. Žádné techniky na konkrétní osobu.",
+      "sources": ["s07"]
+    },
+    {
+      "id": "e2",
+      "title": "Life Review 2.0",
+      "duration": "20–30 min / sezení",
+      "status": "navrzeno",
+      "hypothesis": "h2",
+      "setup": "Fáze 1 Vybavení (prostředí, lidé, tehdejší emoce, co si skutečně pamatuju). Fáze 2 Perspektiva (co jsem si o sobě myslel, co jsem nevěděl, co dnes chápu jinak). Fáze 3 Nový význam (co si odnáším, co už nemusím opakovat). Fáze 4 Budoucnost (starý vzorec v nové situaci + jeden krok v realitě).",
+      "measures": [
+        "Emoční stav před a po (0–10)",
+        "Kategorie prožitku: pozitivní / smíšený / neutrální / náročný",
+        "Konkrétní uvědomění (volný text)",
+        "Jeden krok do 7 dnů (ano/ne)"
+      ],
+      "confounds": "Nálada v den sezení, výběr vzpomínky, očekávání výsledku. Ideálně střídat lehké a těžké vzpomínky.",
+      "fail_if": "Po 3 sezeních žádná změna v automatické reakci v odpovídající situaci.",
+      "ethics": "Pokud vzpomínka výrazně rozruší, cvičení přerušit. Není potřeba se nutit do bolestivých vzpomínek.",
+      "sources": ["s04", "s05"]
+    },
+    {
+      "id": "e3",
+      "title": "30denní MIND → STATE → ACTION → REALITY",
+      "duration": "30 dní",
+      "status": "navrzeno",
+      "hypothesis": "h1",
+      "setup": "Jeden cíl, ne deset. Denně: 3 min dech, 5 min vizualizace výsledku, 3 min prožití stavu, 3 min představa překážek a reakce, 1 min zápis jednoho kroku, 20–60 min realizace.",
+      "measures": [
+        "Dodržené dny / 30",
+        "Počet konkrétních kroků",
+        "Motivace (0–10) denně",
+        "Víra v dosažitelnost cíle (0–10) denně",
+        "Objektivní výsledek (definovaný před startem)"
+      ],
+      "confounds": "Nový projekt sám o sobě zvyšuje úsilí (Hawthorne efekt). Chybí kontrolní skupina — proto se měří i dny, kdy se protokol nedodržel.",
+      "fail_if": "Výsledek není lepší než u stejného cíle bez protokolu v předchozím období.",
+      "ethics": "Neslibovat výsledek. Cíl musí být v dosahu vlastního jednání, ne závislý na rozhodnutí jiných.",
+      "sources": ["s03", "s09"]
+    },
+    {
+      "id": "e4",
+      "title": "Full Sequence Imagery",
+      "duration": "4 týdny, 10 min / den",
+      "status": "navrzeno",
+      "hypothesis": "h1",
+      "setup": "Šest fází: ENTRY (vstup do situace) → TRANSITION (přechod, první překážky) → EXECUTION (rozhodnutí a pohyby) → ADAPTATION (co když plán selže) → COMPLETION (správné zakončení) → INTEGRATION (ponaučení). Vždy včetně reakce na selhání.",
+      "measures": [
+        "Kvalita provedení v reálné situaci (hodnocení 0–10)",
+        "Počet situací, kde jsem použil natrénovaný scénář",
+        "Subjektivní jistota před situací",
+        "Video/audio záznam, pokud je k dispozici"
+      ],
+      "confounds": "Souběžný reálný trénink — imagery nelze izolovat bez kontrolní podmínky.",
+      "fail_if": "Žádný rozdíl proti dnům bez imagery ve stejné disciplíně.",
+      "ethics": "Vizualizovat správná rozhodnutí, ne vítězství. U pokeru lze hrát správně a prohrát.",
+      "sources": ["s08", "s09"]
+    },
+    {
+      "id": "e5",
+      "title": "Test kolektivního vědomí",
+      "duration": "design, zatím nespouštěno",
+      "status": "navrzeno",
+      "hypothesis": "h5",
+      "setup": "Skupina A dostane náhodně vygenerovaný cíl. Skupina B ho nezávisle identifikuje z předem daných možností. Bez možnosti běžného přenosu informace.",
+      "measures": [
+        "Úspěšnost identifikace vs. náhodná baseline",
+        "Statistická významnost předregistrované hypotézy",
+        "Výsledky z více laboratoří"
+      ],
+      "confounds": "Únik informace, selektivní vyhodnocení, opakované testování do „signifikance“, nejasná definice cíle.",
+      "fail_if": "Výsledek nerozlišitelný od náhody při dostatečné síle testu.",
+      "ethics": "Předregistrace, zveřejnění i negativních výsledků. Bez toho nemá smysl experiment spouštět.",
+      "sources": ["s09"]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+# Architektura mysli — pracoviště knihy
+
+Pracovní prostředí pro knihu **The Architecture of Mind** (česky *Architektura mysli*).
+Není to poznámkový blok ani blog. Je to systém, který má unést knihu, jež obstojí i před
+skeptickým čtenářem: **zdroje → tvrzení se známkou → hypotézy → experimenty → osnova →
+text**.
+
+> **Stav (16. 11. 2026):** 9 zdrojů (15 843 slov), 53 kapitol v osnově, 35 tvrzení
+> s evidencí A–E, 8 hypotéz, 5 experimentů, 1 hotový text (manifest).
+> `npm run build` prochází, `node scripts/smoke.mjs` prochází na všech 13 routách.
+
+## Co to řeší
+
+Knih o síle myšlenek jsou tuny a většina stojí na falešných důkazech. Tenhle projekt
+odděluje čtyři věci, které se v takových knihách slévají dohromady:
+
+1. **Co je prokázané** (A) — a co jen podložené s omezeními (B).
+2. **Co je zajímavý experiment** (C) a co zatím hypotéza (D).
+3. **Co odporuje důkazům** (E) — a v knize to musí být vidět.
+4. **Co je vlastní myšlenka autora** — ta se neukládá jako fakt, ale jako hypotéza
+   s podmínkou vyvrácení.
+
+## Struktura
+
+```
+content/
+├── book.json          10 částí, 53 kapitol — každá má otázku, kterou zodpovídá
+├── claims.json        35 tvrzení: známka A–E, důkazy, protiargument, praxe, test
+├── hypotheses.json    8 vlastních hypotéz se statusem a mírou jistoty
+├── experiments.json   5 protokolů (měřítka, zavádějící proměnné, kdy to selhalo)
+├── sources/*.md       9 zdrojových dokumentů (vlastní vstupy × AI rešerše)
+└── chapters/*.md      souvislý text kapitol (markdown + frontmatter)
+scripts/
+├── build-content.mjs  content/* → src/generated/content.json
+├── ingest-source.mjs  nový pasted text → content/sources/NN-slug.md
+└── smoke.mjs          SSR render každé routy (chytá runtime chyby)
+src/
+├── pages/             Dashboard, Osnova, Kapitola, Texty, Zdroje, Tvrzení, Hypotézy…
+└── components/        Layout, SearchPalette (⌘K), GradeBadge…
+```
+
+Web je jen **pohled** na data. Zdroj pravdy jsou soubory v `content/` — dají se editovat
+v editoru a verzovat v gitu. Žádná databáze, žádný server.
+
+## Spuštění
+
+```bash
+cd ~/projects/architecture-of-mind
+npm install
+npm run dev        # http://localhost:3121
+npm run build      # content + typecheck + produkční build do dist/
+node scripts/smoke.mjs
+```
+
+> Node: domácí `node` z Homebrew je na téhle mašině rozbitý (`libsimdjson`).
+> Používej `export PATH="$HOME/.nvm/versions/node/v24.18.0/bin:$PATH"`.
+
+## Přidání nového zdroje
+
+Zkopíruj text do souboru a spusť ingest — vyčistí artefakty copy-paste (`\:`, `&#x20;`),
+přidělí číslo a zapíše metadata:
+
+```bash
+node scripts/ingest-source.mjs vstup.txt \
+  --title "Analýza videa: X" \
+  --author ai \
+  --role analyza \
+  --summary "Dvě věty, o čem to je" \
+  --tags "kvantum,kritika"
+
+npm run content
+```
+
+`--author petr` = vlastní myšlenka (originální přínos projektu).
+`--author ai` = rešerše nebo analýza (musí se ověřovat, necituje se jako fakt).
+
+## Přidání kapitoly / tvrzení
+
+- **Kapitola v osnově:** `content/book.json` → `parts[].chapters[]`. Povinné je
+  `question` — kapitola bez otázky je článek, ne kapitola.
+- **Text kapitoly:** `content/chapters/NN-slug.md` s frontmatterem `id` rovným `id`
+  kapitoly v osnově. Build ho automaticky připojí.
+- **Tvrzení:** `content/claims.json`. Bez `counter` (protiargument) tvrzení do databáze
+  nepatří — to je filtr proti nekritickému hromadění.
+
+## Pravidla projektu
+
+1. **Vlastní myšlenka není zdroj.** Jde do hypotéz, ne mezi fakta.
+2. **Každé tvrzení má protistranu.** Prázdný `counter` = tvrzení nepatří do databáze.
+3. **Známka se mění.** Nová studie může posunout A → B nebo D → E. Verzuje se v gitu.
+4. **Neúspěch se zapisuje.** Jinak si systém vždy najde důvod, proč měl pravdu.
+5. **Working tree nikdy nenechávej dlouho dirty.** `src/generated/content.json` je
+   odvozený artefakt — commituje se spolu s `content/`.
+
+## Klávesy
+
+| Zkratka | Akce |
+| --- | --- |
+| `⌘K` / `Ctrl+K` | hledání napříč kapitolami, tvrzeními a zdroji |
+| `↑` `↓` `Enter` | pohyb ve výsledcích |
+| `Esc` | zavřít hledání |
+
+## Kam dál
+
+1. Rešeršní moduly k prvním kapitolám (neuroplasticita, pozornost, placebo, HRV).
+2. Kapitola 2.2 „Pozornost jako filtr" jako první skutečný text vedle manifestu.
+3. Rozjet experiment e1 (Social Resonance Test) a zapisovat měření.
+4. Doplnit primární literaturu (Hill 1937, Goddard, Holmes, Dispenza, Seth).

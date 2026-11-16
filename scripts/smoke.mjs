@@ -1,0 +1,71 @@
+#!/usr/bin/env node
+/**
+ * smoke.mjs — vyrenderuje každou routu přes React SSR a zkontroluje obsah.
+ * Chytá runtime chyby, které typecheck nevidí. Nespouští efekt y ani fetch.
+ */
+import { createServer } from "vite";
+import React from "react";
+import { renderToString } from "react-dom/server";
+
+const stubWindow = {
+  location: { hash: "#/" },
+  addEventListener() {},
+  removeEventListener() {},
+  scrollTo() {},
+  setTimeout,
+  clearTimeout,
+  matchMedia: () => ({ matches: false, addEventListener() {} }),
+};
+globalThis.window = stubWindow;
+globalThis.document = { getElementById: () => null, addEventListener() {} };
+
+const routes = [
+  ["#/", ["The Architecture", "Rozložení důkazů", "Pokrytí osnovy"]],
+  ["#/osnova", ["Deset částí", "Co je realita?", "Sociální rezonance"]],
+  ["#/texty", ["Co je napsané", "Manifest"]],
+  ["#/text/manifest", ["Manifest", "Knih o síle myšlenek jsou tuny"]],
+  ["#/kapitola/3.5", ["Voda, buňky", "Co má kapitola říct"]],
+  ["#/kapitola/8.6", ["Jak bychom kolektivní vědomí testovali"]],
+  ["#/zdroje", ["Odkud to všechno je", "Vlastní myšlenky"]],
+  ["#/zdroj/s09", ["Reality Shaping", "Kapitoly, které z toho čerpají"]],
+  ["#/tvrzeni", ["tvrzení, každé se známkou", "Korelace"]],
+  ["#/hypotezy", ["Co si myslíme, že platí", "Social Resonance"]],
+  ["#/experimenty", ["Experimenty", "Social Resonance Test"]],
+  ["#/metodika", ["Jak tenhle projekt funguje", "Známky evidence"]],
+  ["#/neexistuje", ["Tahle stránka neexistuje"]],
+];
+
+const vite = await createServer({
+  server: { middlewareMode: true },
+  appType: "custom",
+  logLevel: "error",
+});
+
+let failed = 0;
+try {
+  const mod = await vite.ssrLoadModule("/src/App.tsx");
+  const App = mod.default;
+  for (const [hash, needles] of routes) {
+    globalThis.window.location.hash = hash;
+    let html = "";
+    try {
+      html = renderToString(React.createElement(App));
+    } catch (err) {
+      failed++;
+      console.log(`✗ ${hash} — render error: ${err.message}`);
+      continue;
+    }
+    const missing = needles.filter((n) => !html.includes(n));
+    if (missing.length) {
+      failed++;
+      console.log(`✗ ${hash} — chybí: ${missing.join(", ")} (${html.length} znaků)`);
+    } else {
+      console.log(`✓ ${hash} — ${html.length} znaků`);
+    }
+  }
+} finally {
+  await vite.close();
+}
+
+console.log(failed === 0 ? "\nVŠECHNY ROUTY OK" : `\n${failed} ROUT SELHALO`);
+process.exit(failed === 0 ? 0 : 1);
