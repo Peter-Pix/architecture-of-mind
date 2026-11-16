@@ -26,6 +26,8 @@ const routes = [
   ["#/text/manifest", ["Manifest", "Knih o síle myšlenek jsou tuny"]],
   ["#/text/k1", ["nemám na to ruku", "Přelož diagnózu na dovednost"]],
   ["#/text/k6", ["Telefon zůstane na stole", "Tři věty, které noc nezachrání"]],
+  ["#/text/k7", ["Hlas z osmé třídy", "Ochránce", "Vnitřní dialog"]],
+  ["#/text/k10", ["Test lži", "Mluvím první, neomlouvám se"]],
   ["#/kapitola/0", ["Úvod: proč tahle kniha vzniká"]],
   ["#/text/0", ["Začalo to jedním večerem", "perpetuum mobile"]],
   ["#/text/0.1", ["Afirmace na ráno a na noc", "Musím začít", "Nikdo to za mě neudělá"]],

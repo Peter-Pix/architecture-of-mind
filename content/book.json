@@ -942,7 +942,7 @@
     {
       "id": "N",
       "title": "Mysl je nástroj — pracovní verze",
-      "subtitle": "Otevření kapitol (6 z 24)",
+      "subtitle": "Otevření a plné kapitoly (části 1–3, 10 z 24)",
       "chapters": [
         {
           "id": "k1",
@@ -995,6 +995,42 @@
           "question": "Jak odejít spát tak, aby ses ráno nevzbudil s cizí náladou?",
           "status": "koncept",
           "summary": "V noci je hlava unavená a bere nejhorší verzi. Pět vět před spaním a telefon na stole.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k7",
+          "title": "Vnitřní dialog",
+          "question": "Kdo ti to celý den říká?",
+          "status": "koncept",
+          "summary": "Vnitřní řeč vznikla z hlasité dětské řeči a vymkla se kontrole. Tři hlasy — kritik, ochránce, plánovač — a jak je zmapovat, pojmenovat a přestat plést s vlastním názorem.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k8",
+          "title": "Jak mluvit sám se sebou",
+          "question": "Řekl bys to kamarádovi?",
+          "status": "koncept",
+          "summary": "Forma věty rozhoduje o režimu: rozsudek vyvolá obranu, zadání práci. Druhá osoba, slovo „ještě“, popis procesu místo identity + čtyři kroky přepisu věty.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k9",
+          "title": "Přerámování",
+          "question": "Stejná událost, jiný význam?",
+          "status": "koncept",
+          "summary": "Rám nemění fakt, mění jeho důsledek. Tři nástroje (měřítko, role, otázka) a postup v pěti krocích — včetně hranice: nejdřív prožít, potom rámovat.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k10",
+          "title": "Hranice autosugesce",
+          "question": "Kdy je to lež a kdy zpráva sobě?",
+          "status": "koncept",
+          "summary": "Tři kritéria (ovlivnitelnost, ověřitelnost, neškodnost), šedá zóna nemoc/závislost/vztahy/peníze, test lži a pravidlo: věta o procesu, ne o výsledku.",
           "claims": [],
           "sources": []
         }

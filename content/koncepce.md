@@ -92,3 +92,24 @@ To všechno zůstává v projektu `architecture-of-mind` jako databáze. Tahle k
 ## Vztah k databázi
 
 Stávající osnova (10 částí, 58 kapitol, 43 tvrzení, 18 zdrojů) je **materiálová banka**, ne tuhle knihu. Nová kostra má 24 kapitol a stojí na praktickém použití. Až kostru odsouhlasíš, přepíšu `book.json` na novou strukturu a starou osnovu uložím jako `content/archiv/osnova-v1.md`.
+
+---
+
+## Rozšíření na 50+ tisíc slov (návrh)
+
+Zadání je 50+ tisíc. Stávajících 24 kapitol při hustotě, kterou drží tenhle hlas, vychází na ~30 tisíc. Dvě cesty: nafouknout kapitoly vatou (ne), nebo přidat kapitoly, které tam chybí (ano).
+
+**Návrh: 32 kapitol.**
+
+| Nová kapitola | Kam | Proč tam patří |
+|---|---|---|
+| Spánek a energie | část 2 | bez spánku nemá žádná technika na čem běžet |
+| Tělo jako první nástroj | část 1 | pohyb, dech, držení těla jako vstup do stavu |
+| Pozornost a telefon | část 4 | vizualizace je bez pozornosti nemožná |
+| Peníze a sebehodnota | část 5 | nejčastější místo, kde se to lidem rozsype |
+| Když to partner dělá jinak | část 6 | polovina lidí to vzdá, protože je doma sám |
+| Selhání a návrat | část 6 | co dělat po dvou týdnech vynechání |
+| Rituál versus závislost na rituálu | část 2 | kdy se z pomůcky stane pověra |
+| Rok poté | doslov | co z toho zůstane, když se to přestane dělat |
+
+32 × ~1 500 = 48 000 + úvod, afirmace a doslov ≈ 52 000 slov.
