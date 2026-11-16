@@ -10,14 +10,16 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => readFileSync(join(root, p), "utf8");
 
 const book = JSON.parse(read("content/book.json"));
-const SAMPLE = ["0", "0.1", "k1", "k4", "k5"];
+const SAMPLE = ["p", "0", "0.1", "k1", "k4", "k16"];
 
 const files = {
+  p: "content/chapters/00-predmluva.md",
   "0": "content/chapters/00-uvod.md",
   "0.1": "content/chapters/00-afirmace.md",
   k1: "content/chapters/k1-hlava-je-nastroj.md",
   k4: "content/chapters/k4-co-dokaze-a-co-ne.md",
   k5: "content/chapters/k5-prvni-minuta.md",
+  k16: "content/chapters/k16-cviceni-pred-zrcadlem.md",
 };
 
 const chapters = SAMPLE.map((id) => {
@@ -30,7 +32,7 @@ const out = [];
 out.push(`# ${book.title}`);
 out.push(`### ${book.subtitle}`);
 out.push("");
-out.push("*Ukázka z rukopisu — úvod, afirmace a tři kapitoly*");
+out.push("*Ukázka z rukopisu — předmluva, úvod, afirmace a tři kapitoly*");
 out.push("");
 out.push("Petr Piskacek");
 out.push("");
@@ -40,7 +42,7 @@ out.push("## Obsah ukázky");
 out.push("");
 chapters.forEach((ch, i) => out.push(`${i + 1}. ${ch.title}`));
 out.push("");
-out.push(`*${words} slov.` + " Plná kniha: 6 částí, 24 kapitol." + "*");
+out.push(`*${words} slov.` + ` Plná kniha: 7 částí, ${(book.parts.find((x) => x.id === "N").chapters.length)} kapitol.` + "*");
 out.push("");
 out.push("---");
 out.push("");

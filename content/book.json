@@ -8,8 +8,17 @@
     {
       "id": "0",
       "title": "Než začneme",
-      "subtitle": "Úvod a afirmace",
+      "subtitle": "Předmluva, úvod a afirmace",
       "chapters": [
+        {
+          "id": "p",
+          "title": "Předmluva",
+          "question": "Jak jste se tady ocitli?",
+          "status": "koncept",
+          "summary": "Sarkastické uvedení: knížka si našla vás. Otázky, které vás sem dostaly, co tu není, v co autor věří (síla myšlenky ovlivní hodně — dobrým i špatným směrem) a historka o sousedovi a sáních.",
+          "claims": [],
+          "sources": []
+        },
         {
           "id": "0",
           "title": "Úvod: proč tahle kniha vzniká",
