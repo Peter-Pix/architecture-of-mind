@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "node scripts/test-synchrony.mjs && node scripts/smoke.mjs",
-    "sample": "node scripts/build-sample.mjs"
+    "sample": "node scripts/build-sample.mjs",
+    "pdf": "node scripts/build-sample.mjs && node scripts/build-pdf.mjs",
+    "book": "npm run content && npm run sample && npm run pdf"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

@@ -82,7 +82,11 @@ h2 { font-size: 14pt; margin: 1.6em 0 .3em; }
 h3 { font-size: 11.5pt; font-style: italic; font-weight: normal; color: #555; margin: 0 0 1.2em; }
 p { margin: 0 0 .85em; }
 blockquote { margin: .8em 0; padding-left: 1em; border-left: 2px solid #bbb; font-style: italic; }
-hr { border: 0; border-top: 1px solid #ddd; margin: 2.4em 0; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 2.4em 0; page-break-after: always; }
+h1 { page-break-before: always; }
+h1:first-of-type { page-break-before: avoid; }
+p { orphans: 3; widows: 3; }
+h2, h3 { page-break-after: avoid; }
 strong { font-weight: 700; }
 `;
 writeFileSync(

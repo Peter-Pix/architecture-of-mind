@@ -10,7 +10,7 @@ Rozdíl je praktický: 24 otevření nevyděsí nikoho. Tři dotažené kapitoly
 
 ## Standard kapitoly (šablona, podle které se píše všechno)
 
-Každá kapitola má 1 000–1 600 slov (v redakci se rozšíří o konkrétní příklady) a tuhle kostru. Ne jako formalitu — jako pojistku, že čtenář něco odnese.
+Každá kapitola má 1 800–2 200 slov a tuhle kostru. Ne jako formalitu — jako pojistku, že čtenář něco odnese.
 
 1. **Otevření** (~250 slov) — konkrétní scéna nebo věta, která drhne. Žádné „v této kapitole se podíváme".
 2. **Proč to tak je** (~350) — mechanismus. Ne citát, ne moudro. Vysvětlení, které obstojí, i když čtenář nevěří.
@@ -32,6 +32,8 @@ Pravidla, která platí pro všechny kapitoly:
 Tenhle soubor. Šablona kapitoly, pravidla, obsah sample packu.
 
 ### Fáze 1 — Tři kapitoly do konce (2 h)
+
+Cílový rozsah celé knihy: **50+ tisíc slov** (24 kapitol × ~2 000 + úvod a doslov).
 Vybráno podle toho, co má smysl poslat jako vzorek — ne podle čísel:
 
 | Kapitola | Proč zrovna tahle |
@@ -63,8 +65,8 @@ Pořadí dávek: část 2 → část 3 → část 4 → část 5 → část 6 �
 Ne hned, ale bude to potřeba:
 
 1. **Osobní materiál** — historky k místům označeným v `poznamky-pro-petra.md`. Stačí pár vět nahlas, přepíšu je.
-2. **Rozhodnutí o rozsahu** — 24 kapitol je 60–70 tisíc slov. To je standardní kniha. Kratší verze (16 kapitol, 40 tisíc) je taky možná a prodává se snáz.
-3. **Komu to jde** — nakladatel, self-publish, nebo jen PDF pro klienty. Podle toho se dělá sazba, obálka a text na zadní stranu.
+2. 
+2. **Distribuce** — rozhodnuto: PDF pro klienty, případně self-publish. Podle toho se dělá sazba, obálka a text na zadní stranu.
 
 ## Jak poznám, že je fáze hotová
 

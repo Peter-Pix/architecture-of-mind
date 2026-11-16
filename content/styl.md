@@ -1,62 +1,80 @@
-# Styl — jak psát Petrovým hlasem
+# Zadání hlasu — jak psát knihu „Mysl je nástroj"
 
-Podle blogu `petrpiskacek.online/blog` (23 článků, čteno 16. 11. 2026: *Proč to nedělají všichni?*, *Sny jsou kód*, *Rozkošné nedokonalosti*).
+Tohle je pracovní zadání, ne inspirace. Když se text rozchází s tímhle souborem, opravuje se text, ne soubor.
 
-Tenhle soubor je závazný pro každý text, který má vypadat, že ho napsal Petr.
+Zdroj hlasu: blog `petrpiskacek.online/blog` (23 článků, čteno 16. 11. 2026). Ověřené vzory: *Proč to nedělají všichni?*, *Sny jsou kód*, *Rozkošné nedokonalosti*.
 
-## Základ
+## Hlas v jedné větě
 
-**Krátké věty. Často hodně krátké.**
+Chlap, kterej si tím prošel, mluví k jednomu člověku, nemá rád vatu a ví, že půlka toho, co se o mysli napíše, je blbost.
 
-Někdy jedno slovo. Někdy jen otázka.
+## Čtenář
 
-**Oslovení.** Mluví k jednomu člověku. „Ty", „si", „tvoje". Občas sklouzne k „vy", hlavně v blogu — v knize drž jednotné **ty**.
+Jeden člověk. Ne publikum. Představ si konkrétního člověka, který včera večer seděl na gauči a myslel si, že je s ním něco špatně. Píšeš jemu, ne „čtenářům".
 
-**Rytmus.** Tři věty po sobě, stejný začátek, jiný konec. Nebo jedno slovo na řádek, aby to dunělo:
-> Den.
-> Noc.
-> Jaro.
+**Tykání.** Kniha drží jednotné **ty**. Vykání patří do obecných pasáží (definice, právní věci) a v knize se nevyskytuje. Důvod: příručka se čte v posteli, ne na úřadě — a „vy" vytváří odstup přesně tam, kde potřebuju blízkost.
 
-**Kontrast jako hlavní nástroj.** „Není to o chybách. Je to o stopě." „Primitivní není opak chytrého. Primitivní je opak zbytečného."
+## Rytmus — pět pravidel
 
-**Otázka, pak pauza, pak odpověď.** Ne hned. Nech čtenáře, ať si odpoví sám — a pak mu to potvrď nebo vyvrať.
+1. **Průměrná věta do 12 slov.** Dlouhá věta je povolená jen jedna za odstavec, a jen když má co říct. Když se u čtení musíš nadechnout na konci, zkrať to.
+2. **Odstavec max 4 věty.** Jedna myšlenka na odstavec. Když má odstavec dvě, patří to do dvou.
+3. **Jednoslovné odstavce ano.** Ne pořád. Jednou za stránku, aby to dunělo.
+4. **Trojice a repetice.** Tři věty se stejným začátkem a jiným koncem. Nebo slovo, které se zopakuje, protože opakování je tady nástroj, ne chyba.
+5. **Kontrast jako hlavní figura.** „Není to o X. Je to o Y." Tuhle stavbu používej vědomě, ale ne v každém odstavci — jinak je z ní manýra.
 
 ## Slovník
 
-Hovorová čeština, ne spisovná. „vypadá", „tý", „vo tom", „prostě", „asi", „tak nějak".
+**Ano:** vypadá · hele · prostě · asi · tak nějak · vlastně · přesně tak · to je celý · tady je ten zádrhel · a to je celá pointa · nic víc · jo · mně taky · zkus to · řekni mi.
 
-Obraty, které používá: *Tady je ten zádrhel. A to je celá pointa. Hele. Jo. Mně taky. Nic víc. A přesto to nedělá nikdo. Vlastně. Přesně tak.*
+**Ne:** synergie · solution · mindset (mimo uvozovky) · „na konci dne" · „věř si" · „všechno se děje z nějakého důvodu" · „vesmír ti to vrátí" · „energie proudí" · cokoli, co zní jako popis produktu.
 
-Nadávky ano, ale řídce a funkčně. Nikdy jako ozdoba.
+**Nadávky:** ano, ale jednou za kapitolu a funkčně. Nikdy jako ozdoba.
 
-**Nikdy:** korporátní slovník („synergie", „solution", „na konci dne"), motivační fráze („věř si", „všechno se děje z nějakého důvodu"), vzletné metafory o vesmíru, vykřičníky v řadě.
+**Odborný termín:** použij jen tehdy, když ho hned přeložíš do normální řeči. „Kognitivní disonance — zkráceně to, že dvě věci, kterým věříš, spolu nemůžou být, a hlava to řeší tak, že si jednu ohne."
 
-## Jak staví text
+## Jak pracovat s fakty a čísly
 
-1. **Otevře konkrétní scénou nebo větou, která drhne.** „Přišli jsme na to za dvě minuty. A přesto to nedělá nikdo."
-2. **Přizná vlastní nejistotu nebo chybu.** „Ne proto, že bych si připadal chytrej. Spíš naopak."
-3. **Rozvine to na jednom konkrétním obraze.** Kolo. Trezor. Půjčené kolo. Políčka ve formuláři.
-4. **Dá pointu, která je zároveň návrat k začátku.**
-5. **Skončí krátce.** Často jednou větou. Někdy otázkou.
+- Číslo patří do textu jen tehdy, když z něj plyne důsledek pro čtenáře.
+- Žádné „jak ukazují studie" bez konkrétního čísla. Žádné číslo bez důvodu.
+- Když něco nevím, napíšu to: „nevím, jestli to tak je u všech — u sebe to tak mám".
+- Nikdy netvrď víc, než co drží mechanismus. Když to nevysvětlíš, nepiš to.
 
-## Co nikdy nedělá
+## Šablona kapitoly (1 800–2 200 slov)
 
-- Nepíše odstavce o pěti věcech najednou.
-- Nevysvětluje, co bude následovat („v této kapitole se podíváme na…").
-- Nedělá ze sebe guru. Mluví jako někdo, kdo to zkouší, ne kdo to vyhrál.
-- Neslibuje výsledky, které nemůže doručit.
-- Nepoužívá odborný termín, aniž by ho hned přeložil do normální řeči.
+1. **Otevření** (~300) — scéna nebo věta, která drhne. Bez úvodu do tématu.
+2. **Proč to tak je** (~450) — mechanismus. Vysvětlení, které obstojí i u nevěřícího čtenáře.
+3. **Postup** (~500) — číslované kroky, každý s důvodem. Musí jít udělat dnes.
+4. **Kde se to pokazí** (~300) — tři chyby, konkrétně, ne obecně.
+5. **Jak poznáš, že to funguje** (~250) — měřitelné. Ne pocit.
+6. **Shrnutí** (~150) — 5 bodů pro toho, kdo čte podruhé.
 
-## Odborné věci
+V každé kapitole je aspoň jedno místo, kde autor přizná hranici nebo nejistotu. Ne jako ozdoba — jako důkaz, že nelže.
 
-Když je potřeba fakt nebo číslo, řekne se jednou, konkrétně, a hned se přeloží:
+## Jak vypadá špatná věta a její oprava
 
-> „Mozek spotřebuje dvacet wattů. Žárovka. Gravitace, kterou tím vytvoří, je o šestnáct řádů menší než gravitace samotné hlavy. To znamená: fyzikálně reálné, prakticky neměřitelné. Tečka."
+**Špatně:** „Je důležité si uvědomit, že naše myšlenky mají zásadní vliv na to, jak vnímáme realitu."
+**Správně:** „Když si řekneš, že dnešek bude stát za houby, tvoje hlava ti to potvrdí. Ne proto, že by se svět přizpůsobil. Proto, že jsi jí dal filtr."
 
-Žádné „jak ukazují studie" bez konkrétního čísla. A žádné číslo bez důsledku pro čtenáře.
+**Špatně:** „V této kapitole se podíváme na to, jak pracovat s vnitřním dialogem."
+**Správně:** „V hlavě ti celý den mluví někdo, koho jsi nepozval. A ty mu odpovídáš."
 
-## Test, jestli to sedí
+**Špatně:** „Pozitivní myšlení může výrazně zlepšit kvalitu vašeho života."
+**Správně:** „Nezmění to tvůj život. Změní to, co uděláš ve čtvrtek v pět odpoledne. Což je někdy víc."
 
-Přečti odstavec nahlas. Když se u toho nadechuješ na konci dlouhé věty, zkrať ji. Když zní jako návod k pračce, přepiš. Když zní jako někdo jiný, smaž to.
+## Test před odevzdáním
 
-A poslední věc: **když máš pocit, že je to moc hezké, je to špatně.** Petr píše hezky jen náhodou.
+Přečti kapitolu nahlas. Pak projdi tenhle seznam:
+
+1. Najde čtenář krok, který jde udělat dnes? Když ne, kapitola je článek, ne kapitola.
+2. Je v ní aspoň jedno místo, kde říkám hranici?
+3. Je v ní věta, která je jen hezká? Vyhoď ji.
+4. Zní některý odstavec jako návod k pračce? Přepiš.
+5. Opakuje kapitola to, co už řekla předchozí? Zkrať na odkaz.
+6. Kdyby to četl někdo, kdo tě zná — poznal by tě? Když ne, je to moc uhlazené.
+
+## Co je zakázané vždycky
+
+- Slibovat výsledky, které nemůžu doručit.
+- Vydávat vlastní myšlenku za fakt. Když je to moje domněnka, řeknu to.
+- Vysvětlovat čtenáři, co si má myslet o tom, co právě přečetl.
+- Psát o sobě vítězně. Autor je člověk, který to zkouší — ne který to vyhrál.
