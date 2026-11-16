@@ -71,3 +71,18 @@ Ne hned, ale bude to potřeba:
 ## Jak poznám, že je fáze hotová
 
 Ne „vypadá to dobře". Ale: kapitola má všech šest částí, jde z ní udělat krok, přečte se nahlas bez zadrhnutí, a našel jsem v ní aspoň jedno místo, kde říkám hranici.
+
+---
+
+## Stav 16. 11. 2026 — kostra je hotová
+
+28 kapitol + úvod + afirmace = **26 560 slov** v rukopisu. Skeleton, ne finální text: kapitoly z části 5–7 jsou psané narychlo (~400–700 slov), části 1–4 jsou plné (~900–1 300).
+
+**Do 50 tisíc chybí ~23 500 slov.** Dvě cesty:
+
+| Cesta | Co to znamená | Výsledek |
+|---|---|---|
+| **Redakce kapitol** (doporučeno) | každá kapitola + ~800 slov: případ z praxe, tři námitky, dialog, „kde se to pokazí" konkrétněji | 28 × 1 800 ≈ 50 000 |
+| Nové kapitoly | +20 kapitol po ~1 200 slovech | 48 kapitol, řídká struktura |
+
+**Další kolo = redakce po částech**: projít 7 kapitol, u každé doplnit případ + námitky, zkontrolovat hlas podle `styl.md`, přegenerovat PDF. Sedm kol × ~2 h.

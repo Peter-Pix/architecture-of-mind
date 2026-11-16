@@ -942,7 +942,7 @@
     {
       "id": "N",
       "title": "Mysl je nástroj — pracovní verze",
-      "subtitle": "Otevření a plné kapitoly (části 1–4, 15 z 32)",
+      "subtitle": "Plné kapitoly (části 1–7, 28 kapitol)",
       "chapters": [
         {
           "id": "k1",
@@ -1076,6 +1076,123 @@
           "question": "Co na tom možná je?",
           "status": "koncept",
           "summary": "Petrova zkušenost se zpětným vzorcem. Tři mechanismy bez magie (pozornost, chování, výklad), past rekonstrukce a deník dominantních myšlenek jako test i cvičení.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k16",
+          "title": "Cvičení před zrcadlem",
+          "question": "Patnáct minut, které lidé nedělají",
+          "status": "koncept",
+          "summary": "Komunikace jako jediný kanál z vnitřního světa. Sedm věcí, které zrcadlo odhalí, patnáctiminutový postup a přiznaná hranice: studií je málo.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k17",
+          "title": "Hlas a artikulace",
+          "question": "Jak zníš, když ti na tom záleží",
+          "status": "koncept",
+          "summary": "Tempo, klesání na konci, pauza, hlas z hrudi, artikulace. Pět minut denně, jedna věc na týden.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k18",
+          "title": "Co tělo řekne dřív",
+          "question": "Neverbální složka se nedá sehrát",
+          "status": "koncept",
+          "summary": "Tři signály, čtyři kroky a pravidlo: nečti z toho diagnózy, kontext rozhoduje.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k19",
+          "title": "Těžké rozhovory",
+          "question": "Čtyři věty, které musíš říct",
+          "status": "koncept",
+          "summary": "Příprava v šesti krocích: jedna věta, tři důvody, plán B, desetkrát nahlas, den a hodina.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k20",
+          "title": "Pozornost a telefon",
+          "question": "Bez pozornosti nefunguje nic",
+          "status": "koncept",
+          "summary": "Telefon trénuje přepínání, kniha potřebuje soustředění. Tři pravidla a jedno měření.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k21",
+          "title": "Spánek a energie",
+          "question": "Technika na vyčerpaném mozku nefunguje",
+          "status": "koncept",
+          "summary": "Spánek ovlivňuje přesně ty tři věci, které kniha potřebuje: pozornost, emoce, rozhodování.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k22",
+          "title": "Tělo jako první nástroj",
+          "question": "Dech, pohyb, pozice",
+          "status": "koncept",
+          "summary": "Tělo se uklidňuje tělem. Dvě minuty před náročnou věcí.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k23",
+          "title": "Peníze a sebehodnota",
+          "question": "Nejčastější místo, kde se to rozsype",
+          "status": "koncept",
+          "summary": "Hodnota práce, hodnota člověka, strach z odmítnutí. A test: když ti nikdo neřekne ne, máš cenu nízko.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k24",
+          "title": "Když to partner dělá jinak",
+          "question": "Proč to doma tak často skončí",
+          "status": "koncept",
+          "summary": "Nemluv o tom, dokud se nezeptají. Neměň druhého. Měj to svoje místo.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k25",
+          "title": "Selhání a návrat",
+          "question": "Co dělat po dvou týdnech vynechání",
+          "status": "koncept",
+          "summary": "Vynechání není selhání. Počítej návraty, ne dny v řadě.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k26",
+          "title": "Rituál versus závislost na rituálu",
+          "question": "Kdy se z pomůcky stane pověra",
+          "status": "koncept",
+          "summary": "Tři znaky problému a jak udržet rituál krátký a volný.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k27",
+          "title": "Co jsme tím chtěli říct",
+          "question": "Závěr, který není shrnutím",
+          "status": "koncept",
+          "summary": "Rozklad, trénink, hranice. Proč jsou cvičení jediná část, která se přenese do života.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k28",
+          "title": "Rok poté",
+          "question": "Co zůstane, když se to přestane dělat",
+          "status": "koncept",
+          "summary": "Doslov. Tři otázky po roce a poslední stránka.",
           "claims": [],
           "sources": []
         }
