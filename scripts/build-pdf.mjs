@@ -6,8 +6,7 @@ import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const html = join(root, "sample", "mysl-je-nastroj-sample.html");
-const pdf = join(root, "sample", "mysl-je-nastroj-sample.pdf");
+const NAMES = process.argv[2] ? [process.argv[2]] : ["mysl-je-nastroj-sample", "vysvetleni-sample"];
 
 const CHROME = [
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -18,22 +17,26 @@ if (!CHROME) {
   console.error("Chrome nenalezen — PDF se generuje jen přes Chrome headless.");
   process.exit(1);
 }
-if (!existsSync(html)) {
-  console.error("Chybí sample/mysl-je-nastroj-sample.html — spusť `npm run sample`.");
-  process.exit(1);
+for (const name of NAMES) {
+  if (!existsSync(join(root, "sample", `${name}.html`))) {
+    console.error(`Chybí sample/${name}.html — spusť \`npm run sample\`.`);
+    process.exit(1);
+  }
 }
 mkdirSync(join(root, "sample"), { recursive: true });
 
-execFileSync(
-  CHROME,
-  [
-    "--headless=new",
-    "--disable-gpu",
-    "--no-pdf-header-footer",
-    "--no-sandbox",
-    `--print-to-pdf=${pdf}`,
-    `file://${html}`,
-  ],
-  { stdio: "inherit", timeout: 120_000 }
-);
-console.log(`✓ sample/mysl-je-nastroj-sample.pdf`);
+for (const name of NAMES) {
+  execFileSync(
+    CHROME,
+    [
+      "--headless=new",
+      "--disable-gpu",
+      "--no-pdf-header-footer",
+      "--no-sandbox",
+      `--print-to-pdf=${join(root, "sample", `${name}.pdf`)}`,
+      `file://${join(root, "sample", `${name}.html`)}`,
+    ],
+    { stdio: "inherit", timeout: 120_000 }
+  );
+  console.log(`✓ sample/${name}.pdf`);
+}

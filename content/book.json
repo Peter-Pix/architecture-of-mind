@@ -267,13 +267,11 @@
         {
           "id": "3.3",
           "title": "Srdce, HRV a koherence",
-          "question": "Je pole srdce skutečně anténa, nebo jen dobře marketingovaná fyziologie?",
-          "status": "planovano",
-          "summary": "HeartMath: fyziologická koherence ano, dálkový emoční přenos ne. Ukázková kapitola rozlišení A od D.",
+          "question": "Srdce jako nejrychlejší ukazatel zátěže. Co je HRV, co je respirační arytmie, kde končí fyziologie a začíná marketing koherence.",
+          "status": "koncept",
+          "summary": "Srdce jako nejrychlejší ukazatel zátěže. Co je HRV, co je respirační arytmie, kde končí fyziologie a začíná marketing koherence.",
           "claims": [
-            "c09",
-            "c16",
-            "c39"
+            "c60"
           ],
           "sources": [
             "s02",
@@ -284,11 +282,11 @@
         {
           "id": "3.4",
           "title": "Placebo a nocebo",
-          "question": "Kdy očekávání léčí a kdy zabíjí?",
-          "status": "planovano",
-          "summary": "Mechanismy očekávání na bolest, stres a imunitu. Nejsilnější most mezi „myšlenkou“ a „tělem“.",
+          "question": "Placebo bez zázraků: tři vrstvy mechanismu, jasná hranice u objektivních outcomes, open-label placebo.",
+          "status": "koncept",
+          "summary": "Placebo bez zázraků: tři vrstvy mechanismu, jasná hranice u objektivních outcomes, open-label placebo.",
           "claims": [
-            "c05"
+            "c57"
           ],
           "sources": [
             "s03"
@@ -415,12 +413,11 @@
         {
           "id": "5.1",
           "title": "Paměť není videozáznam",
-          "question": "Proč si tu samou vzpomínku pamatuju jinak než před deseti lety?",
-          "status": "planovano",
-          "summary": "Rekonstrukce, ne přehrávání. Co to znamená pro identitu a pro práci s minulostí.",
+          "question": "Paměť jako rekonstrukce: misinformace, jistota versus přesnost, proč si pamatuješ shody.",
+          "status": "koncept",
+          "summary": "Paměť jako rekonstrukce: misinformace, jistota versus přesnost, proč si pamatuješ shody.",
           "claims": [
-            "c07",
-            "c18"
+            "c58"
           ],
           "sources": [
             "s05"
@@ -539,11 +536,11 @@
         {
           "id": "6.3",
           "title": "Emoční nákaza",
-          "question": "Je moje nálada jen moje?",
-          "status": "planovano",
-          "summary": "Mimikry, synchronizace, hlas. Nejsilnější doložený článek celého řetězce sociální rezonance.",
+          "question": "Tři kroky přenosu nálady bez pole: čtení, automatické napodobení, zpětná smyčka těla. Kde je to silnější a jak to nezneužít.",
+          "status": "koncept",
+          "summary": "Tři kroky přenosu nálady bez pole: čtení, automatické napodobení, zpětná smyčka těla. Kde je to silnější a jak to nezneužít.",
           "claims": [
-            "c03"
+            "c53"
           ],
           "sources": [
             "s06",
@@ -787,11 +784,11 @@
         {
           "id": "9.1",
           "title": "Energie, hmota, informace",
-          "question": "Co vlastně znamená, že je něco „energie“?",
-          "status": "planovano",
-          "summary": "Terminologická očista. Proč „vibrace“ v ezoterickém smyslu není totéž co frekvence ve fyzice.",
+          "question": "Rozklad slova energie na tři různá použití — fyzikální veličina, pocit kapacity, ezoterické tvrzení. Proč se to nedá míchat.",
+          "status": "koncept",
+          "summary": "Rozklad slova energie na tři různá použití — fyzikální veličina, pocit kapacity, ezoterické tvrzení. Proč se to nedá míchat.",
           "claims": [
-            "c31"
+            "c62"
           ],
           "sources": [
             "s02"
@@ -800,10 +797,13 @@
         {
           "id": "9.2",
           "title": "Co kvantová mechanika skutečně říká",
-          "question": "Co je superpozice a co rozhodně není?",
-          "status": "planovano",
-          "summary": "Minimum nutné pro čtenáře bez fyziky. Bez „kvantové“ dekorace.",
-          "claims": [],
+          "question": "Kvantová mechanika bez rovnic: superpozice, interference, měření, provázanost. A tři věci, které z toho neplynou.",
+          "status": "koncept",
+          "summary": "Kvantová mechanika bez rovnic: superpozice, interference, měření, provázanost. A tři věci, které z toho neplynou.",
+          "claims": [
+            "c59",
+            "c61"
+          ],
           "sources": [
             "s02",
             "s17",

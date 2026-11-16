@@ -1021,6 +1021,101 @@
         "hranice"
       ],
       "sources": []
+    },
+    {
+      "id": "c57",
+      "grade": "B",
+      "part": "III",
+      "statement": "Placebo má reálný efekt hlavně tam, kde je výsledkem pocit (bolest, únava, nevolnost), a slabý nebo žádný tam, kde se měří objektivní ukazatel.",
+      "evidence": "Metaanalytické přehledy placeba (Hróbjartsson a Gøtzsche a navazující práce) opakovaně nacházejí malý až žádný efekt u binárních a objektivních outcomes, kdežto u pacientem hlášených kontinuálních outcomes (zejména bolest) se efekt objevuje. Open-label placebo (Kaptchuk a kol.) ukazuje efekt i při přiznaném placebu, menší než u klasického.",
+      "counter": "Rozdělení na subjektivní a objektivní je hrubé — některé objektivní ukazatele jsou citlivé na stres a očekávání. A velikost efektu placeba v některých oblastech (deprese) je předmětem sporu.",
+      "practice": "V knize jako hranice: rituál a očekávání ano, ale nikdy jako náhrada mechanicky účinné léčby.",
+      "test": "—",
+      "tags": [
+        "placebo",
+        "ocekavani",
+        "hranice"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c58",
+      "grade": "A",
+      "part": "V",
+      "statement": "Paměť je rekonstrukční: vzpomínka se při každém vybavení znovu skládá a je ovlivnitelná informacemi po události. Jistota vzpomínky nekoreluje spolehlivě s její přesností.",
+      "evidence": "Rozsáhlá linie výzkumu od Loftus (misinformační efekt) po výzkum flashbulb memories: živost a jistota vzpomínky nekorelují s přesností, detailů ubývá a do vzpomínky se dostávají vsunuté informace. Patří k nejlépe replikovaným zjištěním v kognitivní psychologii.",
+      "counter": "Rekonstrukce není výmysl — jádro vzpomínky bývá stabilní, zvlášť u emocionálně silných událostí. Větu o nespolehlivé paměti lze zneužít ke znevěrohodnění svědectví i k popření vlastní historie.",
+      "practice": "Zapisovat čerstvé, nevěřit si u zásadních věcí, neshody ve výpovědích číst jako dvě rekonstrukce.",
+      "test": "e7 (deník) v porovnání se zpětným převyprávěním po 30 dnech.",
+      "tags": [
+        "pamet",
+        "rekonstrukce",
+        "jistota"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c59",
+      "grade": "A",
+      "part": "IX",
+      "statement": "V kvantové mechanice měření neznamená zásah vědomí, ale jakoukoli interakci s měřicím zařízením nebo prostředím. Žádný experiment neukázal, že by stav systému určovalo vědomí pozorovatele.",
+      "evidence": "Kodaňská praxe i teorie decoherence: interakce se stupni volnosti prostředí potlačí interferenci bez jakéhokoli pozorovatele. Experimenty jsou konzistentní napříč laboratořemi; výklad, že vědomí hroutí vlnovou funkci, je menšinová interpretace bez experimentální podpory.",
+      "counter": "Interpretační problém měření je skutečně nevyřešený a vážní fyzikové ho berou vážně. Z toho, že nevíme, co se při měření děje, ale neplyne, že to dělá vědomí.",
+      "practice": "V knize jako hranice: kvantovou mechaniku nepoužívat jako metaforu pro mysl.",
+      "test": "—",
+      "tags": [
+        "kvantova-mechanika",
+        "mereni",
+        "hranice"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c60",
+      "grade": "B",
+      "part": "III",
+      "statement": "Variabilita srdeční frekvence (HRV) odráží pružnost autonomní regulace a schopnost přizpůsobit se zátěži; absolutní hodnoty ale nejsou srovnatelné mezi lidmi ani mezi přístroji.",
+      "evidence": "HRV je standardní fyziologický ukazatel; respirační sinusová arytmie je dobře popsaný mechanismus a pomalé dýchání kolem šesti nádechů za minutu amplitudu HRV zvyšuje. Zároveň je HRV silně závislá na věku, kondici, poloze, dýchání a kvalitě měření.",
+      "counter": "Značná část nabídky na trhu (srdeční koherence, heart-brain sync) přidává k fyziologii tvrzení o energetickém poli bez podpory. A vyšší HRV není totéž co zdraví.",
+      "practice": "V knize: srovnávat jen svoje číslo s vlastním číslem za stejných podmínek; pomalé dýchání jako nástroj, ne jako spiritualita.",
+      "test": "e8: 14 dní ranní HRV ve stejné poloze, jednou týdně dvě minuty pomalého dýchání; vlastní trend, ne cizí normy.",
+      "tags": [
+        "hrv",
+        "fyziologie",
+        "mereni"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c61",
+      "grade": "A",
+      "part": "IX",
+      "statement": "Kvantová provázanost se nedá použít k přenosu informace rychleji než světlo.",
+      "evidence": "No-signaling theorem: statistika lokálních měření u provázaného páru nemůže být ovlivněna volbou měření na druhém konci; korelace se projeví až po porovnání výsledků běžným kanálem. Je to důsledek formalismu a je experimentálně potvrzený.",
+      "counter": "Neznamená to, že provázanost je jen korelace — Bellovy testy vylučují lokální skryté proměnné. Provázanost je reálná, jen se přes ni nedá poslat zpráva.",
+      "practice": "V knize jako příklad: divné neznamená použitelné na cokoli, co si přeju.",
+      "test": "—",
+      "tags": [
+        "kvantova-mechanika",
+        "provazanost"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c62",
+      "grade": "A",
+      "part": "IX",
+      "statement": "Ve fyzice je energie vlastnost — zachovávající se veličina s jednotkou — ne substance. Věta všechno je energie není fyzikální tvrzení.",
+      "evidence": "Definice energie jako zachovávající se veličiny spojené s časovou symetrií (Noetherová); energie se přeměňuje, v uzavřeném systému se nedá vyrobit ani zničit. Žádná fyzikální teorie nepracuje s energií jako s hmotou.",
+      "counter": "Běžná řeč používá energii pro pocit kapacity a je to legitimní použití. Problém vzniká až ve chvíli, kdy se z pocitu udělá fyzikální tvrzení.",
+      "practice": "V knize: mluvit o informaci a stavu, ne o energii, jakmile jde o tvrzení o světě.",
+      "test": "—",
+      "tags": [
+        "energie",
+        "fyzika",
+        "pojmy"
+      ],
+      "sources": []
     }
   ]
 }
