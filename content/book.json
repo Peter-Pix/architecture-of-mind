@@ -1,9 +1,9 @@
 {
-  "title": "The Architecture of Mind",
-  "subtitle": "Od vnitřní myšlenky ke společně utvářené realitě",
-  "workingTitle": "Architektura mysli",
-  "thesis": "To, čemu dlouhodobě věnuješ pozornost, co emocionálně prožíváš a čemu věříš, ovlivňuje to, jak vnímáš svět, jak se rozhoduješ a jakou budoucnost svým jednáním vytváříš. Realita se neohýbá jedinou myšlenkou — ohýbá se opakovanou interakcí mezi vnitřním nastavením, jednáním, lidmi a prostředím.",
-  "method": "Každé tvrzení má přiřazenou evidenci A–E. Nic není pravda jen proto, že to říká slavný autor. Hypotézy zůstávají označené jako hypotézy, i když znějí krásně.",
+  "title": "Mysl je nástroj",
+  "subtitle": "Životní příručka pro práci s vlastní hlavou",
+  "workingTitle": "Mysl je nástroj",
+  "thesis": "S vlastní hlavou se dá pracovat jako s nástrojem: slovo (autosugesce), obraz (vizualizace) a zápis (důkaz), použité ve dvou minutách denně — po probuzení a před spaním. Nezmění to svět. Změní to, čeho si v něm všimneš, co si dovolíš a co uděláš.",
+  "method": "Žádná technika tu není proto, že je hezká. Každá má vysvětlení, proč funguje, a hranici, kde přestává platit. Kde nevím, řeknu to.",
   "parts": [
     {
       "id": "0",
@@ -936,6 +936,67 @@
             "s18",
             "s05"
           ]
+        }
+      ]
+    },
+    {
+      "id": "N",
+      "title": "Mysl je nástroj — pracovní verze",
+      "subtitle": "Otevření kapitol (6 z 24)",
+      "chapters": [
+        {
+          "id": "k1",
+          "title": "Hlava je nástroj, ne osud",
+          "question": "Co když hlava není to, co máš, ale to, s čím pracuješ?",
+          "status": "koncept",
+          "summary": "Proti větě „nemám na to hlavu“: hlava filtruje, vysvětluje a opakuje — tři mechanismy, které jdou použít oběma směry.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k2",
+          "title": "Myšlenka má podobu",
+          "question": "Co se stane, když po té cestě začneš chodit úmyslně?",
+          "status": "koncept",
+          "summary": "Myšlenka jako hmotný proces (20 W, dráha, opakování), ne obláček — a proč kvůli tomu nemusíme mluvit o magii.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k3",
+          "title": "Jak funguje autosugesce",
+          "question": "Jak je možné, že ti sugesce funguje celý život proti tobě?",
+          "status": "koncept",
+          "summary": "Opakování, emoce, identita. Sugesce nemění fakta, mění pozornost — a není to výmluva.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k4",
+          "title": "Co dokáže a co ne",
+          "question": "Když nástroj umí jen část reality, jak ho použít na tu část, na které záleží?",
+          "status": "koncept",
+          "summary": "Čestný seznam: neumí nemoc, loterii, druhé lidi ani práci za tebe. Umí rozhodnutí, pozornost, dobu hroutění, odvahu a vztah k minulosti.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k5",
+          "title": "První minuta po probuzení",
+          "question": "Když jedna věta po probuzení rozhodne, čeho si ten den všimneš — proč ji necháváš na náhodě?",
+          "status": "koncept",
+          "summary": "Ráno je jediná chvíle, kdy si určuješ, co do hlavy pustíš první. Minuta, ne hodina. První týden se nestane nic.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k6",
+          "title": "Poslední minuta před spaním",
+          "question": "Jak odejít spát tak, aby ses ráno nevzbudil s cizí náladou?",
+          "status": "koncept",
+          "summary": "V noci je hlava unavená a bere nejhorší verzi. Pět vět před spaním a telefon na stole.",
+          "claims": [],
+          "sources": []
         }
       ]
     }
