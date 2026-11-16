@@ -128,3 +128,10 @@ Dvě praktické části, které z projektu dělají pracoviště, ne jen čítan
 
 Testy: `npm test` spouští `scripts/test-synchrony.mjs` (statistika, generátor, CSV) a `scripts/smoke.mjs`
 (SSR render všech rout).
+
+## Koncepce a styl
+
+- `content/koncepce.md` — o čem kniha je, pro koho, co slibuje a co ne. Nová kostra (6 částí, 24 kapitol)
+  a seznam materiálu, který patří do druhé knihy (fyzika myšlenky, kvantum, psi, Reality Rendering).
+- `content/styl.md` — závazný průvodce Petrovým hlasem, odvozený z blogu `petrpiskacek.online/blog`.
+- `content/chapters/00-uvod.md` a `00-afirmace.md` — úvod a sada afirmací, první texty v tomto hlase.

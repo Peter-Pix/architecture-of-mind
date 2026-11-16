@@ -6,6 +6,43 @@
   "method": "Každé tvrzení má přiřazenou evidenci A–E. Nic není pravda jen proto, že to říká slavný autor. Hypotézy zůstávají označené jako hypotézy, i když znějí krásně.",
   "parts": [
     {
+      "id": "0",
+      "title": "Než začneme",
+      "subtitle": "Úvod a afirmace",
+      "chapters": [
+        {
+          "id": "0",
+          "title": "Úvod: proč tahle kniha vzniká",
+          "question": "Proč vzniká kniha o práci s vlastní hlavou — a co od ní čekat?",
+          "status": "koncept",
+          "summary": "Osobní důvod: procházení vlastního života a zjištění, že u vzpomínek zůstává emoce, ne obsah. Co kniha je (příručka se třemi nástroji: slovo, obraz, zápis) a co není (kouzlo, vesmír, pozitivní myšlení bez činů). Proč to celé stojí na dvou minutách denně.",
+          "claims": [
+            "c14",
+            "c18"
+          ],
+          "sources": [
+            "s10",
+            "s12",
+            "s17"
+          ]
+        },
+        {
+          "id": "0.1",
+          "title": "Afirmace na ráno a na noc",
+          "question": "Jaké konkrétní věty si říkat, aby to mělo důsledek?",
+          "status": "koncept",
+          "summary": "Deset vět na ráno a na noc, každá s vysvětlením proč. Tři pravidla použití (nahlas, s obrazem, bez mechaniky). Jedna páteřní věta pro celý den. Jak si afirmace přepsat do vlastního jazyka a co dělat, když přestanou fungovat.",
+          "claims": [
+            "c38",
+            "c37"
+          ],
+          "sources": [
+            "s18"
+          ]
+        }
+      ]
+    },
+    {
       "id": "I",
       "title": "Co je realita?",
       "subtitle": "Od filozofie k moderní vědě",
