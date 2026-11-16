@@ -153,6 +153,24 @@
         "95% interval spolehlivosti pro 25 %: ±8,5 p. b. při n = 100, ±6,0 při n = 200, ±4,2 při n = 400.",
         "Zakázáno: průběžné vyhodnocování a předčasné ukončení podle výsledků. Analýza až po dosažení 400 pokusů."
       ]
+    },
+    {
+      "id": "e7",
+      "title": "Deník dominantních myšlenek",
+      "duration": "4 týdny (min. 21 dní)",
+      "status": "navrzeno",
+      "hypothesis": "h16",
+      "setup": "3× denně (ráno, odpoledne, večer) zapsat: dominantní myšlenka jednou větou, síla emoce 0–10, predikce konkrétní události do 7 dnů zapsaná PŘED událostí. Večer: stala se predikce? ano / ne / částečně + proč. Týdenní součet.",
+      "measures": [
+        "Počet predikcí celkem",
+        "Podíl shod / částečných / neshod",
+        "Průměrná intenzita emoce u shod vs. neshod",
+        "Počet případů, kdy myšlenka vedla k pozorovatelné změně chování"
+      ],
+      "confounds": "Zkreslení zpětného pohledu (proto predikce předem), tendence zapisovat jen výrazné události, posouvající se kritérium „stalo se“, vliv samotného psaní na chování. Bez predikce zapsané předem deník jako test neplatí.",
+      "fail_if": "Podíl shod není vyšší než u náhodných predikcí stejné konkrétnosti, nebo je v deníku méně než 30 predikcí zapsaných předem.",
+      "ethics": "Deník zůstává u autora. Nezapisovat citlivé údaje o druhých lidech jménem. Výsledek se nesmí použít k obviňování sebe ani druhých.",
+      "sources": []
     }
   ]
 }

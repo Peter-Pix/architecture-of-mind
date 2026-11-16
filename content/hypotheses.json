@@ -272,6 +272,20 @@
         "s17",
         "s18"
       ]
+    },
+    {
+      "id": "h16",
+      "name": "Dominantní myšlenky jako pravděpodobnost",
+      "status": "k testování",
+      "confidence": 0.35,
+      "statement": "Dominantní myšlenkové a emoční vzorce předcházejí událostem častěji, než odpovídá náhodě — a to prostřednictvím pozornosti, chování a výkladu, ne přímým působením na vnější svět.",
+      "mechanism": "Dominantní myšlenka + emoce → selektivní pozornost → volba chování → reakce okolí → potvrzení nebo vyvrácení původní myšlenky.",
+      "supports": [
+        "c44"
+      ],
+      "falsifies": "Když prospektivní deník se 30+ predikcemi zapsanými předem neukáže podíl shod vyšší než u náhodných predikcí stejné konkrétnosti, hypotéza v této podobě neobstojí.",
+      "note": "Vlastní myšlenka autora. Zpětný pohled ji nedokazuje — proto se vede jako hypotéza a testuje se deníkem dominantních myšlenek.",
+      "sources": []
     }
   ]
 }

@@ -812,6 +812,22 @@
         "s17",
         "s18"
       ]
+    },
+    {
+      "id": "c44",
+      "grade": "D",
+      "part": "IV",
+      "statement": "Víra, že se něco stane, zvyšuje pravděpodobnost, že pro to člověk něco udělá — a tím i pravděpodobnost výsledku.",
+      "evidence": "Vliv očekávání na vytrvalost a volbu chování je opakovaně popsaný; v praxi to odpovídá tomu, že „jako by“ mění chování, ne svět.",
+      "counter": "Efekt je snadno zaměnitelný s pozornostním a interpretačním zkreslením a v retrospektivě se zdá větší, než je. Nelze z něj odvodit, že myšlenka působí na vnější události přímo.",
+      "practice": "V knize mluvit o pravděpodobnosti a chování, nikdy o zákonu či přitahování.",
+      "test": "e7",
+      "tags": [
+        "ocekavani",
+        "pravdepodobnost",
+        "chovani"
+      ],
+      "sources": []
     }
   ]
 }

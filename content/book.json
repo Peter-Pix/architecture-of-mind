@@ -942,7 +942,7 @@
     {
       "id": "N",
       "title": "Mysl je nástroj — pracovní verze",
-      "subtitle": "Otevření a plné kapitoly (části 1–3, 10 z 24)",
+      "subtitle": "Otevření a plné kapitoly (části 1–4, 15 z 32)",
       "chapters": [
         {
           "id": "k1",
@@ -1031,6 +1031,51 @@
           "question": "Kdy je to lež a kdy zpráva sobě?",
           "status": "koncept",
           "summary": "Tři kritéria (ovlivnitelnost, ověřitelnost, neškodnost), šedá zóna nemoc/závislost/vztahy/peníze, test lži a pravidlo: věta o procesu, ne o výsledku.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k11",
+          "title": "Proč mozek nerozezná přípravu od zkoušky",
+          "question": "Co mentální nácvik opravdu dělá?",
+          "status": "koncept",
+          "summary": "Představa trénuje rozhodování, ne svaly. Snižuje nejistotu — a ta blokuje výkon víc než chybějící dovednost. Pět kroků + past: představa triumfu bere energii.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k12",
+          "title": "Vizualizace, která pomáhá",
+          "question": "Proces, překážka, plán?",
+          "status": "koncept",
+          "summary": "Tři věty místo afirmací: chci to / stojí mi v tom tohle / když to přijde, udělám tohle. Šest kroků, tři námitky, měření podle použitého plánu.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k13",
+          "title": "Nácvik proher",
+          "question": "Nejhorší realistický scénář?",
+          "status": "koncept",
+          "summary": "Strach není z neúspěchu, ale z toho, že nevíš, co bude potom. Čtyři kroky: scénář, první den, kritérium pro konec, co si necháš.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k14",
+          "title": "Scénář dne",
+          "question": "Tři věty místo ranní paniky?",
+          "status": "koncept",
+          "summary": "Ranní scénář se složí dřív, než se probudíš. Věta o dnešku, if-then věta, jedna věc navíc a fyzická kotva — dvě minuty před telefonem.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "k15",
+          "title": "Pravděpodobnost, ne přitažlivost",
+          "question": "Co na tom možná je?",
+          "status": "koncept",
+          "summary": "Petrova zkušenost se zpětným vzorcem. Tři mechanismy bez magie (pozornost, chování, výklad), past rekonstrukce a deník dominantních myšlenek jako test i cvičení.",
           "claims": [],
           "sources": []
         }

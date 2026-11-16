@@ -111,5 +111,8 @@ Zadání je 50+ tisíc. Stávajících 24 kapitol při hustotě, kterou drží t
 | Selhání a návrat | část 6 | co dělat po dvou týdnech vynechání |
 | Rituál versus závislost na rituálu | část 2 | kdy se z pomůcky stane pověra |
 | Rok poté | doslov | co z toho zůstane, když se to přestane dělat |
+| Pravděpodobnost, ne přitažlivost | část 4 | jádro sporu o přitahování — Petrův vstup, vede se jako hypotéza h16 |
 
-32 × ~1 500 = 48 000 + úvod, afirmace a doslov ≈ 52 000 slov.
+**33 kapitol × ~1 500 = 50 000 + úvod, afirmace a doslov ≈ 53 000 slov.**
+
+Stav k 16. 11. 2026: napsáno 15 kapitol (části 1–4), 44 127 slov v databázi.
