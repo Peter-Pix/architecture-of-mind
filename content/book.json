@@ -33,7 +33,9 @@
           "claims": [],
           "sources": [
             "s07",
-            "s09"
+            "s09",
+            "s17",
+            "s18"
           ]
         },
         {
@@ -73,6 +75,20 @@
           "claims": [],
           "sources": [
             "s02"
+          ]
+        },
+        {
+          "id": "1.6",
+          "title": "Reality Rendering Hypothesis",
+          "question": "Je realita hotová struktura, do které se jen díváme — nebo se vykresluje za pochodu?",
+          "status": "planovano",
+          "summary": "Blokový vesmír vs. mnohasvětová interpretace vs. výběr větve vědomím — tři tvrzení, která se v popularizaci slévají. Vlastní hypotéza: realita jako informační struktura s omezeným přístupem pozorovatele. Kde to přestává být fyzika a začíná metafyzika.",
+          "claims": [
+            "c42"
+          ],
+          "sources": [
+            "s17",
+            "s18"
           ]
         }
       ]
@@ -247,6 +263,21 @@
             "s02",
             "s10"
           ]
+        },
+        {
+          "id": "3.6",
+          "title": "Má myšlenka hmotnost?",
+          "question": "Kde končí fyzikální realizace myšlenky a začíná metafora?",
+          "status": "planovano",
+          "summary": "Energie mozku 20 W → 2,2 × 10⁻¹⁶ kg → gravitační příspěvek 10⁻²⁵ m/s², o šestnáct řádů slabší než gravitace hlavy. První tři kroky úvahy o hmotnosti myšlenky platí, čtvrtý (přitahování událostí) je kategorická chyba. Kapitola o tom, jak velikost rozhoduje o tom, co je fakt a co poezie.",
+          "claims": [
+            "c31",
+            "c41"
+          ],
+          "sources": [
+            "s17",
+            "s18"
+          ]
         }
       ]
     },
@@ -403,6 +434,21 @@
           "sources": [
             "s05",
             "s09"
+          ]
+        },
+        {
+          "id": "5.6",
+          "title": "Šest vrstev času",
+          "question": "K čemu je člověku minulost, přítomnost a tři horizonty budoucnosti?",
+          "status": "planovano",
+          "summary": "Minulost jako rekonstrukce a zdroj informací, přítomnost jako prostor jednání, blízká budoucnost jako simulace, střední jako strategie, vzdálená jako identita a směr. Model, který jde praktikovat — a testovat: platí, že vzdálenější horizont je ovlivnitelnější?",
+          "claims": [
+            "c07",
+            "c18"
+          ],
+          "sources": [
+            "s17",
+            "s18"
           ]
         }
       ]
@@ -613,7 +659,8 @@
             "c21"
           ],
           "sources": [
-            "s09"
+            "s09",
+            "s17"
           ]
         },
         {
@@ -712,7 +759,9 @@
           "summary": "Minimum nutné pro čtenáře bez fyziky. Bez „kvantové“ dekorace.",
           "claims": [],
           "sources": [
-            "s02"
+            "s02",
+            "s17",
+            "s18"
           ]
         },
         {
@@ -740,7 +789,9 @@
           ],
           "sources": [
             "s02",
-            "s07"
+            "s07",
+            "s17",
+            "s18"
           ]
         },
         {
@@ -832,6 +883,21 @@
           "sources": [
             "s03",
             "s10"
+          ]
+        },
+        {
+          "id": "10.6",
+          "title": "Mind Architecture — čtyři moduly",
+          "question": "Jak z téorie udělat systém, který jde praktikovat a měřit?",
+          "status": "planovano",
+          "summary": "Reprogramming the Past (změna emočního vztahu ke vzpomínce), Present State Control (stav a pozornost), Future Simulation (včetně překážek a proher), Reality Engineering (chování, prostředí, vztahy). Každý modul s výchozím stavem, měřením a opakováním — experimentální deník jako důkaz, že to není jen teorie.",
+          "claims": [
+            "c14",
+            "c17"
+          ],
+          "sources": [
+            "s18",
+            "s05"
           ]
         }
       ]

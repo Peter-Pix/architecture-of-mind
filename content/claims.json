@@ -560,16 +560,19 @@
       "grade": "E",
       "part": "IX",
       "statement": "Myšlenka má vlastní hmotnost a gravitaci, která přitahuje odpovídající události.",
-      "evidence": "Myšlenka je fyzický proces (energie, elektrické a chemické změny) — to je doložené. Samostatná hmotnost myšlenky a gravitační přitažlivost událostí doložena není.",
-      "counter": "Gravitační účinek běžné změny mozkové aktivity je prakticky zanedbatelný. Záměna „měřitelné“ a „má hmotnost jako objekt“.",
-      "practice": "Nepoužívat fyzikální slovník jako metaforu s nárokem na pravdu.",
+      "evidence": "Částečně vychází z reálné fyziky: neuronální aktivita spotřebovává energii a energie má hmotnostní ekvivalent podle E = mc².",
+      "counter": "Výpočet to zabíjí: 20 W spotřeby mozku odpovídá zhruba 2,2 × 10⁻¹⁶ kg. Gravitace tohoto přírůstku ve 30 cm od hlavy je 1,7 × 10⁻²⁵ m/s² — o šestnáct řádů slabší než gravitace samotné hlavy (1,0 × 10⁻⁹ m/s²) a ta je hluboko pod prahem měřitelnosti. Přitahování událostí navíc není fyzikální tvrzení, ale kategorická chyba: událost není hmota, kterou by šlo přitáhnout.",
+      "practice": "Používat jako učební příklad, kde se z poctivé fyziky stane poezie. První tři kroky úvahy platí, čtvrtý ne.",
       "test": "—",
       "tags": [
+        "gravitace",
+        "hmotnost",
         "fyzika",
-        "metafora",
         "chyba"
       ],
       "sources": [
+        "s17",
+        "s18",
         "s02"
       ]
     },
@@ -748,6 +751,66 @@
       "sources": [
         "s13",
         "s14"
+      ]
+    },
+    {
+      "id": "c41",
+      "grade": "A",
+      "part": "III",
+      "statement": "Mozek spotřebuje kolem 20 W; hmotnostní ekvivalent této energie je řádově 10⁻¹⁶ kg, takže gravitační příspěvek duševní aktivity je fyzikálně reálný, ale o mnoho řádů menší než gravitace těla samotného.",
+      "evidence": "E = mc² a obecná relativita: zdrojem gravitace je energie, ne jen klidová hmotnost. 20 J odpovídá 2,2 × 10⁻¹⁶ kg; ve 30 cm od hlavy jde o zrychlení 1,7 × 10⁻²⁵ m/s².",
+      "counter": "Výpočet je řádový a v obecné relativitě není gravitační pole energie lokálně jednoznačně definovatelné, takže „hmotnost myšlenky“ je jen přibližná metafora pro energii. Klidová hmotnost hlavy (1,4 kg) dává 1,0 × 10⁻⁹ m/s², tedy stále devět řádů pod běžnou měřitelností.",
+      "practice": "Používat jako most: „ano, má to fyzikální realizaci“ — a hned dodat, jak velkou. Velikost je ta část, kterou ezoterika vynechává.",
+      "test": "—",
+      "tags": [
+        "fyzika",
+        "energie",
+        "gravitace",
+        "meritko"
+      ],
+      "sources": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "id": "c42",
+      "grade": "B",
+      "part": "I",
+      "statement": "Blokový vesmír (eternalismus) a existence všech alternativních budoucností jsou dvě různé hypotézy — první je respektovaná pozice ve fyzice času, druhá vyžaduje navíc mnohasvětovou interpretaci.",
+      "evidence": "V obecné relativitě je čas často modelován jako čtvrtý rozměr čtyřrozměrného časoprostoru; minulost i budoucnost jsou v něm součástí geometrie, ne něčím, co postupně vzniká.",
+      "counter": "Ani blokový vesmír, ani mnohasvětová interpretace nedovolují pozorovateli vybrat větev myšlenkou. Záměna těchto tří tvrzení je nejčastější chyba v popularizaci kvantové mechaniky.",
+      "practice": "V textu rozlišovat: (1) čas jako rozměr, (2) mnoho větví, (3) výběr větve vědomím. Třetí nemá oporu.",
+      "test": "—",
+      "tags": [
+        "cas",
+        "eternalismus",
+        "kvantum",
+        "filosofie"
+      ],
+      "sources": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "id": "c43",
+      "grade": "C",
+      "part": "VIII",
+      "statement": "Vědomá mysl je hlavní evoluční výhoda člověka, která mu umožnila ovlivňovat realitu ve větším rozsahu než jiným druhům.",
+      "evidence": "Lidská schopnost abstrakce, symbolického jazyka a plánování je mimořádná a kumulativní kulturní přenos z ní dělá nástroj, který se v generacích zesiluje.",
+      "counter": "Vědomí, učení a plánování najdeme i u jiných druhů; rozhodující výhodou je spíš kumulativní kultura a spolupráce ve velkém měřítku než vědomí samo. Připisovat všechno „mysli“ je stejná chyba jako připisovat všechno genům.",
+      "practice": "V knize mluvit o kombinaci: abstrakce + jazyk + sdílení + spolupráce. Ne o jedné zázračné vlastnosti.",
+      "test": "—",
+      "tags": [
+        "evoluce",
+        "vedomi",
+        "kultura",
+        "spoluprace"
+      ],
+      "sources": [
+        "s17",
+        "s18"
       ]
     }
   ]

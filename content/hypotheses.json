@@ -236,6 +236,42 @@
         "s13",
         "s16"
       ]
+    },
+    {
+      "id": "h14",
+      "name": "Sub-realita v kvantech",
+      "status": "otevrena",
+      "confidence": 0.2,
+      "statement": "Subjektivní realita se aktualizuje v krátkých okamžicích jako nejpravděpodobnější následující stav, a čím vzdálenější budoucnost člověk modeluje, tím větší má prostor ji ovlivnit.",
+      "mechanism": "Aktuální stav → predikce → pozornost a jednání → aktualizace stavu. Čím dál horizont, tím víc kroků a tím větší vliv jednání (a tím menší přesnost predikce).",
+      "supports": [
+        "c01",
+        "c06",
+        "c14"
+      ],
+      "falsifies": "Pokud v e3 vyjde vliv na vzdálenou budoucnost menší nebo stejný jako na blízkou (při stejné míře úsilí), nebo pokud model nepřinese žádnou predikci nad rámec pozornosti a plánování, je to jen poetický popis.",
+      "note": "Nejlepší část téhle hypotézy je testovatelná: vzdálenost horizontu vs. ochota jednat. Nejhorší část („realita se vyskytuje kvantově“) je metafora — kvantová mechanika s rozhodováním nemá nic společného.",
+      "sources": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "id": "h15",
+      "name": "Reality Rendering",
+      "status": "otevrena",
+      "confidence": 0.1,
+      "statement": "Realita je informační struktura s kompletní historií; pozorovatel se v ní pohybuje z omezené perspektivy a „vykresluje“ si jen část, ke které má přístup.",
+      "mechanism": "Omezený přístup k informacím → model světa → akce → nová informace. Vykreslování je metafora pro percepci a pozornost, ne pro fyzikální proces.",
+      "supports": [
+        "c42"
+      ],
+      "falsifies": "Hypotéza je slabo testovatelná a to je její hlavní problém. Vyvrátit ji lze jen nepřímo: pokud se ukáže, že každé tvrzení, které z ní plyne, je vysvětlitelné bez ní (pozornost, predikce, paměť), je to metafyzika, ne model.",
+      "note": "Držet jako filosofické jádro knihy, ale nikdy ji nevydávat za fyziku. Blokový vesmír je legitimní pozice; „všechny možnosti už existují a vědomí je vybírá“ už není.",
+      "sources": [
+        "s17",
+        "s18"
+      ]
     }
   ]
 }
