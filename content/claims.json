@@ -828,6 +828,166 @@
         "chovani"
       ],
       "sources": []
+    },
+    {
+      "id": "c45",
+      "grade": "B",
+      "part": "N",
+      "statement": "Reakce druhého člověka je z větší části dána jeho vlastním stavem a povahou než tím, co jsem právě udělal já. Poměr 60/40 je pomůcka, ne měření.",
+      "evidence": "Preregistrovaná experience-sampling studie (Horstmann et al., 2021, J Pers Soc Psychol, PMID 32940516) ukazuje, že chování v konkrétním okamžiku předpovídá osobnost, vnímání situace i momentální afekt — situační a stavové složky nesou podstatnou část rozptylu.",
+      "counter": "Konkrétní číslo 60/40 žádná studie neuvádí; je to heuristika. A v praxi se dá zneužít jako výmluva („to není mnou“), která brání vidět vlastní podíl.",
+      "practice": "Používat jako větu, která snižuje sebeobviňování, ne jako fakt. V textu vždy dodat, že číslo je vymyšlené.",
+      "test": "e8: 30 interakcí, u kterých předem odhadnu podíl svého vlivu, po nich odhad druhého — rozdíl ukáže, jak silně podceňuji jeho stav.",
+      "tags": [
+        "socialni",
+        "atribuce",
+        "sebeobvinovani"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c46",
+      "grade": "D",
+      "part": "N",
+      "statement": "Když druhému pojmenuji jeho emoci, samo to jeho emoci reguluje.",
+      "evidence": "Výsledky jsou rozporné: Nook et al. (2021, PMID 36043172) zjistili, že pojmenování emoce naopak snižovalo účinek reappraisal i mindful acceptance; přehled Ariely et al. (2026, Affect Sci, PMID 42311801) uvádí kontradiktorické výsledky a nejasný mechanismus.",
+      "counter": "Pojmenování může druhého zablokovat v tom, jak by si věc zpracoval sám, a v některých situacích působí jako štítek, proti kterému se začne bránit.",
+      "practice": "Nepoužívat jako univerzální techniku. Rozlišovat: přesycený člověk potřebuje být viděn, člověk v problému potřebuje řešení.",
+      "test": "e8: u deseti rozhovorů střídat „vidím, že tě to štve“ vs. mlčení a měřit, kdy druhý sám pokračuje.",
+      "tags": [
+        "emoce",
+        "affect-labeling",
+        "komunikace"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c47",
+      "grade": "B",
+      "part": "N",
+      "statement": "Dát druhému najevo, že vidím jeho stav, a nechat mu ho, vytváří větší pocit respektu než snaha ho uklidnit nebo mu poradit.",
+      "evidence": "Perceived partner responsiveness (pocit, že mě druhý chápe, oceňuje a zajímá se) je opakovaně nejsilnější prediktor kvality vztahu (aktivní linie výzkumu, desítky studií; např. PMID 39498244, 37302209). Autonomní podpora je v self-determination theory jedna ze základních podmínek vnitřní motivace.",
+      "counter": "Nepleť si to s pasivitou: u akutního ohrožení je nečinnost špatná. Efekt je středně silný a měřený hlavně dotazníky, ne chováním.",
+      "practice": "V knize jako hlavní nástroj pro situaci, kdy druhý „vybuchuje víc, než by měl“ — dvě věty a mlčení.",
+      "test": "e8: 10 situací, kdy jen řeknu „vidím to, nechávám ti to“ a nic dalšího; zapisovat, co se stalo do 10 minut.",
+      "tags": [
+        "respekt",
+        "autonomie",
+        "komunikace"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c48",
+      "grade": "A",
+      "part": "N",
+      "statement": "Být pochopený druhým je základní lidská potřeba, ne přepych.",
+      "evidence": "Belongingness hypothesis (Baumeister & Leary) a potřeba relatedness v self-determination theory; obojí patří k nejlépe replikovaným rámcům v sociální psychologii.",
+      "counter": "Síla potřeby se mezi lidmi liší a kulturách liší; „být pochopený“ může být u někoho až za potřebou autonomie.",
+      "practice": "V textu jako důvod, proč vyslechnutí funguje častěji než rada.",
+      "test": "—",
+      "tags": [
+        "potreby",
+        "socialni"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c49",
+      "grade": "E",
+      "part": "N",
+      "statement": "Napodobení stavu druhého („pace“) mi umožní ho pak vést („lead“) a ovlivnit jeho realitu.",
+      "evidence": "Pacing a leading je technika z neurolingvistického programování. Systematický přehled (Sturt et al., 2012, Br J Gen Pract, PMID 23211179) hodnotí důkazy jako nedostatečné a kvalitu studií slabou. Krok „napodobím → povedu“ není doložený; část replikací efektu napodobování nevyšla.",
+      "counter": "Efekt může být reálný jen jako důsledek společného stavu (oba jsme měli blbý den), ne jako technika ovládání. A jako návod na ovládání je eticky nepřijatelný.",
+      "practice": "Termín v knize nepoužívat. Nahradit popisem: společný stav vytváří sympatie — nic víc z toho netvrdit.",
+      "test": "—",
+      "tags": [
+        "nlp",
+        "ovlivnovani",
+        "etika"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c50",
+      "grade": "B",
+      "part": "N",
+      "statement": "Dlouho udržovaná destruktivní představa zvyšuje pravděpodobnost, že se člověk zachová právě tím způsobem, kterého se nejvíc bojí.",
+      "evidence": "Mechanismus odpovídá ironickým procesům mentální kontroly a sebe-naplňujícímu se proroctví; aplikovaná evidence u výkonu je v c51. U vztahů jde o souhru očekávání, pozornosti a chování.",
+      "counter": "Retrospektivní pohled tento efekt systematicky nadhodnocuje — člověk si pamatuje shody a zapomíná neshody. Kauzalita je nejistá, protože očekávání a chování se nedají snadno oddělit.",
+      "practice": "V knize jako mechanismus (pozornost → chování → reakce okolí), nikdy jako zákon přitahování.",
+      "test": "e7 (deník dominantních myšlenek) v prospektivní podobě.",
+      "tags": [
+        "ocekavani",
+        "ironicke-procesy",
+        "vztahy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c51",
+      "grade": "B",
+      "part": "N",
+      "statement": "Když je pozornost vázaná na to, co se nesmí stát, zvyšuje se počet chyb právě v tom okamžiku.",
+      "evidence": "Gorgulu, Cooke & Woodman (2019, J Sport Exerc Psychol, PMID 31027456): pět experimentů, úzkost zvyšovala počet ironických chyb a záleželo na instrukci. Liu et al. (2019, PMID 31464468): instrukce „vyhni se“ versus „tref“ mění chování při puttování. Bartura et al. (2024, PMID 38736188): biatlonisté, kontrola negativních myšlenek pod zátěží vede k chybám.",
+      "counter": "Efekt je nejrobustnější u rychlých motorických úloh pod tlakem; u komplexních rozhodnutí nemusí platit. Publikační zkreslení v malých sportovních vzorcích je pravděpodobné.",
+      "practice": "V knize může být tvrdý: tohle doložené je. Ale mluvit o vázání pozornosti, ne o „pozitivním myšlení“.",
+      "test": "e8: hod na cíl vs. „netref vedle“ — měřit chyby.",
+      "tags": [
+        "vykon",
+        "pozornost",
+        "ironicke-procesy",
+        "sport"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c52",
+      "grade": "B",
+      "part": "N",
+      "statement": "Představa procesu (jak to udělám) a předem připravený plán „když X, tak Y“ zvyšují pravděpodobnost, že to člověk skutečně udělá — silněji než představa výsledku.",
+      "evidence": "Implementation intentions (Gollwitzer) mají širokou meta-analytickou podporu; procesní imagery vítězí nad výsledkovou v přehledech sportovní psychologie. Metaanalýzy jsem dnes needitoval vlastním dotazem, proto B a ne A.",
+      "counter": "Plán snižuje, ale nenahrazuje dovednost. U některých úloh (kreativita, improvizace) přílišná proceduralizace škodí.",
+      "practice": "V k12 držet rozdíl proces vs. výsledek a nezaměňovat to s „mysli pozitivně“.",
+      "test": "e8: 14 dní, IF–THEN plán pro jednu konkrétní činnost vs. obecné předsevzetí.",
+      "tags": [
+        "planovani",
+        "implementacni-zamery",
+        "vykon"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c53",
+      "grade": "B",
+      "part": "N",
+      "statement": "Nadšení v projevu se přenáší: lidé se zajímají o věc víc, když o ní druhý mluví s opravdovým zaujetím.",
+      "evidence": "Emoční nákaza je opakovaně popsaná v dyádách i skupinách; v pedagogickém výzkumu je „teacher enthusiasm“ spojený s vyšším zájmem studentů, efekt střední velikosti.",
+      "counter": "Efekt slábne s opakováním a u nedůvěryhodného zdroje se obrací; nadšení bez obsahu působí po chvíli jako herectví. A „naplánované“ nadšení nefunguje.",
+      "practice": "V k16 a k17 jako argument, že projev nejde sehrát — dá se jen mít, a to je dobrá zpráva.",
+      "test": "e8: 5 lidí, kterým vysvětlím stejnou věc jednou neutrálně a jednou s tím, co mě na ní fakt bere.",
+      "tags": [
+        "nadseni",
+        "emocni-nakaza",
+        "komunikace"
+      ],
+      "sources": []
+    },
+    {
+      "id": "c54",
+      "grade": "C",
+      "part": "N",
+      "statement": "Vědomým užíváním komunikačních nástrojů lze v druhém člověku vyvolat i utlumit emoci (rozesmát, dojmout, rozhodit, stabilizovat).",
+      "evidence": "Indukce emocí vyprávěním, hudbou a obrazem je v laboratoři dobře zavedená a měřitelná. Že to jde dělat záměrně v rozhovoru a spolehlivě, doložené není.",
+      "counter": "Většina „technik“ selhává u lidí, kteří je prohlédnou, a záměrné vyvolání negativní emoce bez souhlasu je manipulace, ne komunikace.",
+      "practice": "V knize popsat nástroje a hned k nim etickou hranici: bez souhlasu je to manipulace, ať to zní jakkoliv.",
+      "test": "e8: 3 rozhovory s vědomým záměrem změnit emoci druhého; po každém zapsat, co se skutečně změnilo.",
+      "tags": [
+        "emoce",
+        "ovlivnovani",
+        "etika"
+      ],
+      "sources": []
     }
   ]
 }

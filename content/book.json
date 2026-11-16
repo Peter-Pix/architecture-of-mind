@@ -1049,7 +1049,9 @@
           "question": "Co mentální nácvik opravdu dělá?",
           "status": "koncept",
           "summary": "Představa trénuje rozhodování, ne svaly. Snižuje nejistotu — a ta blokuje výkon víc než chybějící dovednost. Pět kroků + past: představa triumfu bere energii.",
-          "claims": [],
+          "claims": [
+            "c51"
+          ],
           "sources": []
         },
         {
@@ -1058,7 +1060,9 @@
           "question": "Proces, překážka, plán?",
           "status": "koncept",
           "summary": "Tři věty místo afirmací: chci to / stojí mi v tom tohle / když to přijde, udělám tohle. Šest kroků, tři námitky, měření podle použitého plánu.",
-          "claims": [],
+          "claims": [
+            "c52"
+          ],
           "sources": []
         },
         {
@@ -1067,7 +1071,10 @@
           "question": "Nejhorší realistický scénář?",
           "status": "koncept",
           "summary": "Strach není z neúspěchu, ale z toho, že nevíš, co bude potom. Čtyři kroky: scénář, první den, kritérium pro konec, co si necháš.",
-          "claims": [],
+          "claims": [
+            "c50",
+            "c51"
+          ],
           "sources": []
         },
         {
@@ -1085,7 +1092,9 @@
           "question": "Co na tom možná je?",
           "status": "koncept",
           "summary": "Petrova zkušenost se zpětným vzorcem. Tři mechanismy bez magie (pozornost, chování, výklad), past rekonstrukce a deník dominantních myšlenek jako test i cvičení.",
-          "claims": [],
+          "claims": [
+            "c50"
+          ],
           "sources": []
         },
         {
@@ -1094,7 +1103,9 @@
           "question": "Patnáct minut, které lidé nedělají",
           "status": "koncept",
           "summary": "Komunikace jako jediný kanál z vnitřního světa. Sedm věcí, které zrcadlo odhalí, patnáctiminutový postup a přiznaná hranice: studií je málo.",
-          "claims": [],
+          "claims": [
+            "c53"
+          ],
           "sources": []
         },
         {
@@ -1103,7 +1114,9 @@
           "question": "Jak zníš, když ti na tom záleží",
           "status": "koncept",
           "summary": "Tempo, klesání na konci, pauza, hlas z hrudi, artikulace. Pět minut denně, jedna věc na týden.",
-          "claims": [],
+          "claims": [
+            "c53"
+          ],
           "sources": []
         },
         {
@@ -1121,7 +1134,14 @@
           "question": "Čtyři věty, které musíš říct",
           "status": "koncept",
           "summary": "Příprava v šesti krocích: jedna věta, tři důvody, plán B, desetkrát nahlas, den a hodina.",
-          "claims": [],
+          "claims": [
+            "c45",
+            "c46",
+            "c47",
+            "c48",
+            "c49",
+            "c54"
+          ],
           "sources": []
         },
         {
@@ -1184,7 +1204,9 @@
           "question": "Kdy se z pomůcky stane pověra",
           "status": "koncept",
           "summary": "Tři znaky problému a jak udržet rituál krátký a volný.",
-          "claims": [],
+          "claims": [
+            "c54"
+          ],
           "sources": []
         },
         {

@@ -286,6 +286,21 @@
       "falsifies": "Když prospektivní deník se 30+ predikcemi zapsanými předem neukáže podíl shod vyšší než u náhodných predikcí stejné konkrétnosti, hypotéza v této podobě neobstojí.",
       "note": "Vlastní myšlenka autora. Zpětný pohled ji nedokazuje — proto se vede jako hypotéza a testuje se deníkem dominantních myšlenek.",
       "sources": []
+    },
+    {
+      "id": "h17",
+      "name": "Respekt místo rady",
+      "status": "k testování",
+      "confidence": 0.5,
+      "statement": "Když člověku v rozhození dám najevo, že jeho stav vidím, a nic dalšího nenabídnu, cítí se respektovaný víc, než když mu nabídnu řešení nebo ho uklidňuji.",
+      "mechanism": "Dání najevo vjemu → pocit být viděn (responzivita) → pokles potřeby bránit se → prostor pro vlastní zpracování. Alternativa: řešení snižuje nejistotu rychleji a je vnímané jako kompetentnější.",
+      "supports": [
+        "c47",
+        "c48"
+      ],
+      "falsifies": "Když v deseti situacích druhá strana po „vidím to, nechávám ti to“ častěji eskaluje nebo si stěžuje na nezájem než po nabídnutí řešení, hypotéza v této podobě neplatí.",
+      "note": "Vychází z Petrovy praxe (odpovědi 16. 11. 2026). V knize jako hypotéza, ne jako návod.",
+      "sources": []
     }
   ]
 }
