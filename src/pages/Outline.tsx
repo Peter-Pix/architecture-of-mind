@@ -9,7 +9,7 @@ export function Outline() {
     <div className="page">
       <div className="eyebrow">Osnova</div>
       <h1 className="title">
-        Deset částí, {stats.chapters} kapitol
+        {stats.parts} částí, {stats.chapters} kapitol
       </h1>
       <p className="lede">
         Každá kapitola má otázku, na kterou odpovídá. Kapitola bez otázky je článek do

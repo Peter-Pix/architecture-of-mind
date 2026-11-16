@@ -3,7 +3,7 @@
 //   1) mysl-je-nastroj-sample: titulní strana, obsah, předmluva, úvod, afirmace, 3 kapitoly
 //   2) vysvetleni-sample: vysvětlovací části (rychlá a stručná vysvětlení složitých věcí)
 // Čte přímo content/ — nikdy needituj výstup, edituj zdroj.
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
@@ -30,33 +30,31 @@ const read = (p) => readFileSync(join(root, p), "utf8");
 
 const book = JSON.parse(read("content/book.json"));
 
-const files = {
-  p: "content/chapters/00-predmluva.md",
-  "0": "content/chapters/00-uvod.md",
-  "0.1": "content/chapters/00-afirmace.md",
-  k1: "content/chapters/k1-hlava-je-nastroj.md",
-  k4: "content/chapters/k4-co-dokaze-a-co-ne.md",
-  k5: "content/chapters/k5-prvni-minuta.md",
-  k16: "content/chapters/k16-cviceni-pred-zrcadlem.md",
-  "3.3": "content/chapters/33-srdce-hrv-koherence.md",
-  "3.4": "content/chapters/34-placebo-nocebo.md",
-  "5.1": "content/chapters/51-pamet-neni-videozaznam.md",
-  "6.3": "content/chapters/63-emocni-nakaza.md",
-  "9.1": "content/chapters/91-energie-hmota-informace.md",
-  "9.2": "content/chapters/92-kvantova-mechanika.md",
-};
+// Mapa id → soubor se čte z frontmatteru, ne ručně. Při změně osnovy
+// se sample nerozbije na přejmenovaném souboru.
+const files = {};
+for (const f of readdirSync(join(root, "content", "chapters"))) {
+  if (!f.endsWith(".md")) continue;
+  const raw = readFileSync(join(root, "content", "chapters", f), "utf8");
+  const idm = raw.match(/^id:\s*"?([^"\n]+)"?/m);
+  if (idm) files[idm[1].trim()] = `content/chapters/${f}`;
+}
 
 const SETS = [
   {
     name: "mysl-je-nastroj-sample",
-    ids: ["p", "0", "0.1", "k1", "k4", "k16"],
-    intro: "*Ukázka z rukopisu — předmluva, úvod, afirmace a tři kapitoly*",
-    footer: () => ` Plná kniha: 7 částí, ${book.parts.find((x) => x.id === "N").chapters.length} kapitol.`,
+    ids: ["p", "u", "c1", "c4", "c5", "c14"],
+    intro: "*Ukázka z rukopisu — předmluva, úvod a čtyři kapitoly*",
+    footer: () => {
+      const parts = book.parts.filter((x) => /^[1-6]$/.test(x.id));
+      const chapters = parts.reduce((n, x) => n + x.chapters.length, 0);
+      return ` Plná kniha: ${parts.length} částí, ${chapters} kapitol.`;
+    },
   },
   {
     name: "vysvetleni-sample",
-    ids: ["9.1", "3.3", "3.4", "5.1", "6.3", "9.2"],
-    intro: "*Vysvětlovací části — složité věci rychle, stručně a bez mystiky*",
+    ids: ["d2", "d1", "d3"],
+    intro: "*Dodatky — pro toho, kdo chce vědět, kde je hranice*",
     footer: () => " Vzniklo bez Petra; k přečtení a přepsání.",
   },
 ];

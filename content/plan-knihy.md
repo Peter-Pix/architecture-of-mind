@@ -1,6 +1,9 @@
 # Plán: jak tu knihu udělat profesionálně
 
-Stav: 16. 11. 2026. Platí pro „Mysl je nástroj“ (6 částí, 24 kapitol).
+Stav: 16. 11. 2026. Platí pro „Mysl je nástroj“ (6 částí, 20 kapitol + 3 dodatky).
+Rozhodnutí o struktuře a plán doplnění: `content/plan-restruktura-2026-11-16.md`.
+Osnova se 16. 11. předělala z devadesáti kapitol na dvacet pět textů — tenhle plán
+platí dál, jen se podle něj píše do nových id (`c1`–`c20`, `d1`–`d3`).
 
 ## Cíl, který tím sledujeme
 

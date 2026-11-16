@@ -10,7 +10,7 @@
     {
       "id": "c01",
       "grade": "A",
-      "part": "IV",
+      "part": "3",
       "statement": "Mentální simulace zlepšuje přípravu na výkon a mění chování.",
       "evidence": "Meta-analýza 123 efektů u 5 685 účastníků: pozitivní efekt na změnu chování (Hedges g = 0,49). Meta-analýza 86 studií u 3 593 sportovců (2025): imagery zlepšuje výkon, kombinace s dalšími psychologickými metodami je lepší než imagery samotná.",
       "counter": "Efekt silně závisí na typu představované činnosti, délce a kvalitě provedení. Samotná vizualizace bez fyzického tréninku nenahradí dovednost.",
@@ -25,12 +25,13 @@
         "s03",
         "s05",
         "s09"
-      ]
+      ],
+      "chapter": "c9"
     },
     {
       "id": "c02",
       "grade": "A",
-      "part": "II",
+      "part": "3",
       "statement": "Představování objektu aktivuje značnou část stejných nervových mechanismů jako jeho skutečné vnímání.",
       "evidence": "fMRI studie (2004) prokázala překryv aktivace při vizuálním vnímání a představování objektů; přehled v Trends in Cognitive Sciences (2019) popisuje podobnost nervových reprezentací.",
       "counter": "Aktivace není identická. Překryv neznamená, že představa je „totéž jako“ vjem – a neříká nic o vlivu na vnější svět.",
@@ -44,12 +45,13 @@
       "sources": [
         "s03",
         "s05"
-      ]
+      ],
+      "chapter": "c9"
     },
     {
       "id": "c03",
       "grade": "A",
-      "part": "VI",
+      "part": "5",
       "statement": "Emoce se přenášejí mezi lidmi – emoční nákaza je doložený jev.",
       "evidence": "Přehled v Annual Review of Psychology (2022): emoční projevy ovlivňují emoce, myšlení i chování pozorovatelů napříč osobním kontaktem, pracovními vztahy i zákaznickým servisem. Prochazka & Kret (2017): spontánní mimikry a jejich role v přenosu emocí.",
       "counter": "Přenos není automatický – záleží na vztahu, kontextu, osobnosti a aktuálním rozpoložení. Přehled z 2025 (277 publikací) upozorňuje na metodické mezery v celé oblasti.",
@@ -63,12 +65,13 @@
       "sources": [
         "s06",
         "s07"
-      ]
+      ],
+      "chapter": "c18"
     },
     {
       "id": "c04",
       "grade": "A",
-      "part": "VI",
+      "part": "4",
       "statement": "Emoce se šíří i digitálně, bez neverbální komunikace.",
       "evidence": "PNAS (2014): experiment na 689 003 uživatelích Facebooku – úprava emočního zabarvení news feedu ovlivnila emoční zabarvení následných příspěvků.",
       "counter": "Velký vzorek, ale slabé efekty a specifické prostředí jedné platformy. Etická kontroverze ohledně manipulace bez souhlasu.",
@@ -81,12 +84,13 @@
       ],
       "sources": [
         "s07"
-      ]
+      ],
+      "chapter": "c15"
     },
     {
       "id": "c05",
       "grade": "A",
-      "part": "III",
+      "part": "1",
       "statement": "Očekávání (placebo a nocebo) mění fyziologické procesy.",
       "evidence": "Výzkum placebo/nocebo popisuje nervové a biochemické mechanismy, kterými očekávání ovlivňují bolest, stres a další tělesné procesy.",
       "counter": "Placebo neuzdraví struktuře poškozenou tkáň. Efekty jsou nejsilnější u subjektivně vnímaných stavů (bolest, únava, nálada).",
@@ -99,12 +103,13 @@
       ],
       "sources": [
         "s03"
-      ]
+      ],
+      "chapter": "c4"
     },
     {
       "id": "c06",
       "grade": "A",
-      "part": "VI",
+      "part": "1",
       "statement": "Očekávání jednoho člověka může ovlivnit chování druhého a vytvořit výsledek, který původní očekávání připomíná.",
       "evidence": "Výzkum sebe-naplňujících proroctví popisuje zpětnou vazbu: očekávání → chování → reakce druhého → potvrzení očekávání.",
       "counter": "Účinky nejsou neomezené a nefungují pokaždé. Nelze pozitivním přístupem přinutit někoho, aby tě měl rád.",
@@ -117,12 +122,13 @@
       ],
       "sources": [
         "s07"
-      ]
+      ],
+      "chapter": "c4"
     },
     {
       "id": "c07",
       "grade": "A",
-      "part": "V",
+      "part": "3",
       "statement": "Vzpomínání je rekonstrukce a vzpomínání budoucnosti sdílí mechanismy s představováním budoucnosti.",
       "evidence": "Hypotéza konstruktivní epizodické simulace (Schacter, Addisová): mozek používá uložené zkušenosti k sestavování možných budoucností; vzpomínání i představa budoucnosti aktivují překrývající se sítě.",
       "counter": "Sdílené mechanismy neznamenají, že vzpomínku lze libovolně přepsat. Riziko falešných detailů a záměny pozdější interpretace za původní zážitek.",
@@ -135,12 +141,13 @@
       ],
       "sources": [
         "s05"
-      ]
+      ],
+      "chapter": "c13"
     },
     {
       "id": "c08",
       "grade": "A",
-      "part": "III",
+      "part": "7",
       "statement": "Voda reaguje na fyzikální prostředí – teplotu, tlak, elektrická a magnetická pole, rozpuštěné látky, mechanické vibrace.",
       "evidence": "Standardní fyzikální chemie. Vodíkové vazby se neustále přeskupují; to ovlivňuje biologické procesy.",
       "counter": "Žádný z těchto efektů nevyžaduje ani nenaznačuje vliv lidské emoce.",
@@ -152,12 +159,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "d1"
     },
     {
       "id": "c09",
       "grade": "A",
-      "part": "III",
+      "part": "5",
       "statement": "Lidské tělo produkuje měřitelné elektrické a magnetické signály.",
       "evidence": "EEG (mozek), EKG (srdce), magnetokardiografie (magnetická aktivita srdce). Standardní fyziologie.",
       "counter": "Existence pole neznamená, že přenáší emoce na dálku. Síla pole s rostoucí vzdáleností rychle klesá.",
@@ -171,12 +179,13 @@
       "sources": [
         "s02",
         "s07"
-      ]
+      ],
+      "chapter": "c18"
     },
     {
       "id": "c10",
       "grade": "A",
-      "part": "VII",
+      "part": "1",
       "statement": "Lidská mysl převádí abstraktní koncept do fyzické reality přes návrh, prototyp, výrobu a práci.",
       "evidence": "Historie techniky: auto, dům, rádio, software i atomová bomba začínaly konceptem a prošly prototypováním.",
       "counter": "Myšlenka sama nestačí – potřebuje materiál, energii, čas, technologii a lidskou práci. Příroda tvořila realitu dávno před vědomím.",
@@ -191,12 +200,13 @@
         "s06",
         "s08",
         "s09"
-      ]
+      ],
+      "chapter": "c2"
     },
     {
       "id": "c11",
       "grade": "A",
-      "part": "IV",
+      "part": "1",
       "statement": "V pokeru existuje měřitelná přetrvávající složka dovednosti a velikost stacku po prvním dni silně souvisí s dosažením finálového stolu.",
       "evidence": "Analýza elitních turnajů (CHANCE 2008) našla přetrvávající složku dovednosti; analýza 17 852 turnajových vstupů našla výraznou souvislost mezi stackem po dni 1 a pravděpodobností finálového stolu.",
       "counter": "Korelace stacku a finálového stolu je z velké části důsledek předchozího výkonu, ne důkaz „přitažení“ výsledku.",
@@ -209,12 +219,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "c1"
     },
     {
       "id": "c12",
       "grade": "B",
-      "part": "VI",
+      "part": "4",
       "statement": "Neverbální signály nejsou univerzální slovník; význam závisí na kontextu a kombinaci signálů.",
       "evidence": "Four Misconceptions About Nonverbal Communication (2023) upozorňuje na přehnané interpretace typu „zkřížené ruce = obrana“; Hall a kol. (Annual Review of Psychology 2019) popisuje, jak jsou signály vysílány a interpretovány.",
       "counter": "To neznamená, že neverbálka nic neříká – jen že ji nelze číst jako slovníček.",
@@ -226,12 +237,13 @@
       ],
       "sources": [
         "s07"
-      ]
+      ],
+      "chapter": "c15"
     },
     {
       "id": "c13",
       "grade": "B",
-      "part": "VIII",
+      "part": "7",
       "statement": "Stejné objevy přicházejí nezávisle na sobě v podobné době (multiple discovery).",
       "evidence": "Robert K. Merton popsal tisíce případů; novější analýza v evoluční medicíně označila 19 z 22 posuzovaných případů za nezávislé objevy.",
       "counter": "Vysvětlení je materiální: společný fond znalostí, technologie a společenská potřeba. Není to důkaz sdíleného vědomí.",
@@ -243,12 +255,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "d1"
     },
     {
       "id": "c14",
       "grade": "B",
-      "part": "IV",
+      "part": "3",
       "statement": "Kombinace představy cíle s plánem na překážky (mental contrasting + implementation intentions) zlepšuje dosahování cílů.",
       "evidence": "Meta-analýza MCII: 21 studií, 15 907 účastníků, malý až střední efekt (g = 0,336).",
       "counter": "Autoři sami upozorňují na možné publikační zkreslení. Efekt je menší než u imagery samotné.",
@@ -262,12 +275,13 @@
       "sources": [
         "s03",
         "s09"
-      ]
+      ],
+      "chapter": "c10"
     },
     {
       "id": "c15",
       "grade": "B",
-      "part": "IV",
+      "part": "3",
       "statement": "Samotné pozitivní fantazírování o budoucnosti může snižovat úsilí.",
       "evidence": "Výzkum Gabriele Oettingenové: prožití úspěchu v představě může snížit motivaci vykonat práci, která k němu vede. Lepší je mentální kontrastování.",
       "counter": "Platí pro pasivní fantazírování bez plánu; nejde o argument proti vizualizaci jako takové.",
@@ -280,12 +294,13 @@
       "sources": [
         "s09",
         "s03"
-      ]
+      ],
+      "chapter": "c9"
     },
     {
       "id": "c16",
       "grade": "B",
-      "part": "III",
+      "part": "5",
       "statement": "Fyziologická koherence srdce–mozek je reálná; přenos emocí elektromagnetickým polem těla na dálku doložen není.",
       "evidence": "HeartMath popisuje měřitelné vztahy mezi srdečním rytmem, dýcháním, autonomním systémem a mozkovou aktivitou. Samotné materiály HeartMath připouštějí, že důkazy pro „energetickou“ cestu jsou slabší než pro nervovou, biochemickou a mechanickou.",
       "counter": "Směšování fyziologie a metafyziky v marketingu HeartMath je přesně ten typ posunu, který kniha musí pojmenovat.",
@@ -299,12 +314,13 @@
       "sources": [
         "s02",
         "s07"
-      ]
+      ],
+      "chapter": "c18"
     },
     {
       "id": "c17",
       "grade": "B",
-      "part": "V",
+      "part": "7",
       "statement": "Aktivovaná emocionální vzpomínka může být za určitých podmínek aktualizována novou zkušeností (memory reconsolidation).",
       "evidence": "Přehled Bruce Eckerové a kol. o reconsolidaci emocionální paměti v psychoterapii popisuje model aktivace → nová zkušenost → nové emoční spojení → integrace → nové chování.",
       "counter": "Ne každé vybavení vzpomínky vyvolá reconsolidaci. Mechanismus terapeutické změny je stále předmětem výzkumu; model je zjednodušený.",
@@ -317,12 +333,13 @@
       ],
       "sources": [
         "s05"
-      ]
+      ],
+      "chapter": "d1"
     },
     {
       "id": "c18",
       "grade": "B",
-      "part": "V",
+      "part": "2",
       "statement": "Současný emoční stav ovlivňuje, které části minulosti si vybavíš a jak je interpretuješ.",
       "evidence": "Přehledy výzkumu autobiografické paměti (2024, Nature Reviews Psychology; PMC 2024) popisují, jak se emocionální vzpomínky v průběhu života proměňují a jak narativní zpracování vytváří význam.",
       "counter": "Efekt nálady na vybavování je spolehlivý, ale velikost efektu je střední – nevysvětlí celou paměť.",
@@ -335,12 +352,13 @@
       ],
       "sources": [
         "s05"
-      ]
+      ],
+      "chapter": "c8"
     },
     {
       "id": "c19",
       "grade": "B",
-      "part": "VIII",
+      "part": "2",
       "statement": "Skupiny vykazují obecný faktor kolektivní inteligence, který není jen průměrem individualit.",
       "evidence": "PNAS (2021): 1 356 skupin, 5 279 lidí. Výkon skupiny nejvíc souvisel s kvalitou spolupráce, následovaly individuální schopnosti a složení.",
       "counter": "Laboratorní úlohy, ne dlouhodobé reálné týmy. „Faktor c“ je statistická konstrukce, ne entita.",
@@ -353,12 +371,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "c8"
     },
     {
       "id": "c20",
       "grade": "B",
-      "part": "VIII",
+      "part": "5",
       "statement": "Pauza od problému zlepšuje jeho řešení (inkubační efekt).",
       "evidence": "Meta-analytická studie (2009) našla pozitivní efekt inkubace, především u úloh vyžadujících divergentní myšlení.",
       "counter": "Efekt je závislý na délce a typu pauzy a na předchozím úsilí; není univerzální.",
@@ -370,12 +389,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "c17"
     },
     {
       "id": "c21",
       "grade": "B",
-      "part": "VIII",
+      "part": "5",
       "statement": "Společenské normy vznikají, přetrvávají a mění se prostřednictvím sociálních sítí, skupinového učení a předávání zkušeností.",
       "evidence": "Výzkum normové dynamiky (2024) popisuje emergence a změny norem v sítích a skupinách.",
       "counter": "Modely normové dynamiky jsou citlivé na parametry; predikce konkrétní změny je slabá.",
@@ -388,12 +408,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "c17"
     },
     {
       "id": "c22",
       "grade": "B",
-      "part": "VI",
+      "part": "5",
       "statement": "Kongruence mezi vnitřním stavem a projevem je čitelná a ovlivňuje důvěryhodnost interakce.",
       "evidence": "Výzkum neverbální komunikace a emoční nákazy: pozorovatelé reagují na celkový projev, ne jen na obsah slov; mimikry a synchronizace jsou spontánní.",
       "counter": "„Čitelnost“ je omezená a tréninkem i kulturou modifikovaná. Úsudky o kongruenci jsou náchylné k chybám.",
@@ -407,12 +428,13 @@
       "sources": [
         "s06",
         "s07"
-      ]
+      ],
+      "chapter": "c17"
     },
     {
       "id": "c23",
       "grade": "B",
-      "part": "VII",
+      "part": "1",
       "statement": "Ovlivňování pravděpodobnosti výsledku není totéž jako ovládání výsledku.",
       "evidence": "Sebe-naplňující proroctví a sociální vliv mají doložené meze; pozitivní přístup nemůže vynutit reakci druhého člověka.",
       "counter": "Hranice nejsou přesně změřené – neexistuje kalibrovaný model „kolik přidá“ konkrétní nastavení.",
@@ -426,12 +448,13 @@
       "sources": [
         "s07",
         "s09"
-      ]
+      ],
+      "chapter": "c4"
     },
     {
       "id": "c24",
       "grade": "C",
-      "part": "III",
+      "part": "3",
       "statement": "Existuje publikovaná pilotní dvojitě zaslepená studie, která zaznamenala rozdíl v estetickém hodnocení fotografií vodních krystalů vystavených pozitivnímu záměru.",
       "evidence": "Pilotní studie (2006, PubMed) hodnotila estetickou přitažlivost fotografií krystalů.",
       "counter": "Pilotní, hodnotí estetiku fotografií, ne molekulární strukturu. Nereprodukováno nezávisle. Neprokazuje vliv myšlenky na vodu.",
@@ -444,12 +467,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "c13"
     },
     {
       "id": "c25",
       "grade": "C",
-      "part": "VIII",
+      "part": "5",
       "statement": "Mezi lidmi při interakci vzniká synchronizace mozkové aktivity (inter-brain synchrony).",
       "evidence": "Studie hyperscanningu nacházejí synchronizaci při komunikaci, spolupráci a koordinaci pohybů.",
       "counter": "Synchronizace neznamená společný mozek. Může vznikat ze společných podnětů nebo pohybových artefaktů; metodologické přehledy to výslovně upozorňují.",
@@ -462,12 +486,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "c17"
     },
     {
       "id": "c26",
       "grade": "A",
-      "part": "IX",
+      "part": "7",
       "statement": "Michio Kushi byl propagátor makrobiotiky a východních přístupů ke zdraví, nikoli experimentální fyzik, který by prokázal ovládání energie vědomím.",
       "evidence": "Biografická fakta: 1926–2014, propagátor makrobiotiky. Video mu připisuje konkrétní vědecké objevy, pro které se nenašel odpovídající primární výzkum.",
       "counter": "–",
@@ -480,12 +505,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "d2"
     },
     {
       "id": "c27",
       "grade": "E",
-      "part": "IX",
+      "part": "2",
       "statement": "Kushi prokázal, že vědomí organizuje okolní realitu a jeho výzkum byl potlačen.",
       "evidence": "Tvrzení z videa. V dohledaných podkladech chybí primární výzkum i doklad o potlačení.",
       "counter": "Tvrzení o potlačování samo není důkazem objevu – je to rétorická figura, která má vysvětlit absenci důkazů.",
@@ -498,12 +524,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "c8"
     },
     {
       "id": "c28",
       "grade": "D",
-      "part": "VIII",
+      "part": "3",
       "statement": "Síť generátorů náhodných čísel reaguje na globální události (Global Consciousness Project).",
       "evidence": "Zastánci publikovali statistické odchylky interpretované jako souvislost s kolektivní pozorností.",
       "counter": "Kritická analýza 17 let dat a téměř 500 událostí dospěla k závěru, že výsledky hypotézu nepodporují a mohou mít jiné vysvětlení (účastníci, způsob vyhodnocení).",
@@ -516,12 +543,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "c13"
     },
     {
       "id": "c29",
       "grade": "D",
-      "part": "IX",
+      "part": "5",
       "statement": "Vědomí může přímo ovlivňovat kvantové stavy mimo tělo a tím „přitahovat“ budoucí realitu.",
       "evidence": "Žádný spolehlivě reprodukovaný experiment. Bellovy testy takový závěr neumožňují.",
       "counter": "Nevyřčeno – ale absence důkazů po desetiletích snažení je sama informace. Alternativní model (pozornost → rozhodnutí → jednání) vysvětluje pozorované efekty bez nové fyziky.",
@@ -535,12 +563,13 @@
       "sources": [
         "s02",
         "s09"
-      ]
+      ],
+      "chapter": "c17"
     },
     {
       "id": "c30",
       "grade": "D",
-      "part": "VIII",
+      "part": "7",
       "statement": "Existuje kolektivní nevědomí s archetypálními strukturami společnými lidstvu.",
       "evidence": "Jungova teorie; univerzální motivy se objevují napříč kulturami. Moderní pokusy propojit archetypy s evoluční psychologií a kognitivními mechanismy.",
       "counter": "Existence transpersonálního kolektivního nevědomí nebyla prokázána; teoretické základy jsou předmětem kritiky. Univerzální vzorce lze vysvětlit sdílenou zkušeností.",
@@ -553,12 +582,13 @@
       ],
       "sources": [
         "s09"
-      ]
+      ],
+      "chapter": "d1"
     },
     {
       "id": "c31",
       "grade": "E",
-      "part": "IX",
+      "part": "5",
       "statement": "Myšlenka má vlastní hmotnost a gravitaci, která přitahuje odpovídající události.",
       "evidence": "Částečně vychází z reálné fyziky: neuronální aktivita spotřebovává energii a energie má hmotnostní ekvivalent podle E = mc².",
       "counter": "Výpočet to zabíjí: 20 W spotřeby mozku odpovídá zhruba 2,2 × 10⁻¹⁶ kg. Gravitace tohoto přírůstku ve 30 cm od hlavy je 1,7 × 10⁻²⁵ m/s² – o šestnáct řádů slabší než gravitace samotné hlavy (1,0 × 10⁻⁹ m/s²) a ta je hluboko pod prahem měřitelnosti. Přitahování událostí navíc není fyzikální tvrzení, ale kategorická chyba: událost není hmota, kterou by šlo přitáhnout.",
@@ -574,12 +604,13 @@
         "s17",
         "s18",
         "s02"
-      ]
+      ],
+      "chapter": "c18"
     },
     {
       "id": "c32",
       "grade": "E",
-      "part": "III",
+      "part": "5",
       "statement": "Lidská emoce dokáže na dálku měnit molekulární strukturu vody.",
       "evidence": "Žádný spolehlivě reprodukovaný důkaz.",
       "counter": "Voda reaguje na fyzikální prostředí, ne na význam slov. Emoto efekt nebyl nezávisle replikován.",
@@ -592,12 +623,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "c17"
     },
     {
       "id": "c33",
       "grade": "E",
-      "part": "IX",
+      "part": "7",
       "statement": "Meridiány jsou měřitelné elektromagnetické dráhy prokázané moderními přístroji.",
       "evidence": "Tvrzení z videa o Kushiho výzkumu; bez primárního zdroje.",
       "counter": "Žádná anatomická struktura odpovídající meridiánům nebyla prokázána.",
@@ -610,12 +642,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "d1"
     },
     {
       "id": "c34",
       "grade": "E",
-      "part": "IX",
+      "part": "7",
       "statement": "Bellovy experimenty dokazují, že vědomí pozorovatele vytváří realitu.",
       "evidence": "Aspect, Dalibard a Roger (1982): porušení Bellových nerovností o pět směrodatných odchylek, soulad s kvantovou mechanikou.",
       "counter": "Dokazuje se nemožnost určitých teorií lokálního realismu, ne vliv vědomí. „Pozorovatel“ je měřicí zařízení.",
@@ -628,12 +661,13 @@
       ],
       "sources": [
         "s02"
-      ]
+      ],
+      "chapter": "d2"
     },
     {
       "id": "c35",
       "grade": "E",
-      "part": "IX",
+      "part": "7",
       "statement": "Kvantová mechanika vyžaduje ke kolapsu vlnové funkce lidské vědomí.",
       "evidence": "Nikolić a kol. (2011), „Quantum Mechanics Needs No Consciousness“, argumentuje proti této nutnosti.",
       "counter": "Kolaps je popsán interakcí s měřicím zařízením a prostředím (dekoherence), ne vědomým pozorovatelem.",
@@ -647,12 +681,13 @@
       "sources": [
         "s02",
         "s07"
-      ]
+      ],
+      "chapter": "d3"
     },
     {
       "id": "c36",
       "grade": "D",
-      "part": "VI",
+      "part": "1",
       "statement": "Více než 100 pokusů s fyzickými kartami (4 barvy, náhoda 25 %) vedlo u dvojice blízkých přátel k úspěšnosti kolem 50 %, zatímco s jinými partnery se úspěšnost blížila 25 %.",
       "evidence": "Svědectví autora s doplněnou metodikou (s16): během pokusů se zapisovalo, série měla přes 100 pokusů, role se střídaly, úspěšnost ~50 %. Při ideální nezávislosti má 50 a více z 100 pokusů pravděpodobnost 6,6 × 10⁻⁸ (1 : 15 milionům).",
       "counter": "Tři vážné vady: (1) stejná místnost a vizuální kontakt – nevědomá vodítka (dech, oči, svaly, manipulace s kartou) nejsou vyloučena; (2) míchání po sériích bez vracení – pokusy nejsou nezávislé a znalost předchozích karet mění pravděpodobnost další; (3) zápisy se nedochovaly – nelze ověřit počet pokusů, pořadí ani selektivitu zapisování. Ani jedno není obvinění z podvodu; každé z toho ale stačí na to, aby výsledek nebyl důkazem.",
@@ -671,12 +706,13 @@
         "s14",
         "s15",
         "s16"
-      ]
+      ],
+      "chapter": "c4"
     },
     {
       "id": "c37",
       "grade": "B",
-      "part": "II",
+      "part": "1",
       "statement": "Změna formulace vlastního prožitku mění jeho emoční dopad a následné chování – přerámování funguje i tehdy, když se na faktech nic nemění.",
       "evidence": "Kognitivní reappraisal a affect labeling patří k nejlépe prozkoumaným regulacím emocí (Gross; Lieberman). Placebo a nocebo ukazují totéž z druhé strany: očekávání mění fyziologii.",
       "counter": "NLP jako celek nemá silnou experimentální podporu a jeho vysvětlení („přeprogramování mozku“) je metafora. Účinnost jde na vrub pozornosti, přerámování a očekávání – ne celému NLP systému.",
@@ -691,12 +727,13 @@
       "sources": [
         "s11",
         "s03"
-      ]
+      ],
+      "chapter": "c4"
     },
     {
       "id": "c38",
       "grade": "B",
-      "part": "III",
+      "part": "3",
       "statement": "Emoce jsou rychlé hodnotící reakce (instinktivní myšlenky) a ve spojení se silnou myšlenkou fungují jako nejsilnější hybná síla jednání.",
       "evidence": "Appraisal teorie: emoce vzniká jako rychlé zhodnocení relevance podnětu (přiblížit / utéct / zkoumat). Emoční vzrušení zvyšuje ochotu jednat a upevňuje paměťovou stopu.",
       "counter": "Ne každá emoce je „myšlenka“ – část je tělesná reakce bez kognitivního obsahu. A silná emoce bez myšlenky vede k impulzivitě, ne k výkonu. „Myšlenka + emoce = hybná síla“ je zjednodušení: rozhoduje směr a schopnost odložit odměnu.",
@@ -711,12 +748,13 @@
       "sources": [
         "s12",
         "s03"
-      ]
+      ],
+      "chapter": "c13"
     },
     {
       "id": "c39",
       "grade": "B",
-      "part": "III",
+      "part": "5",
       "statement": "Srdce i mozek produkují měřitelná elektromagnetická pole; magnetické pole srdce je řádově silnější než mozkové a je běžně snímáno magnetokardiografií.",
       "evidence": "EKG, EEG a MEG jsou standardní měřicí metody. Magnetické pole srdce je o několik řádů silnější než pole mozkové a měří se rutinně.",
       "counter": "Existence pole ≠ přenos informace. Signál je v okolí těla hluboko pod prahem, který by druhý člověk rozlišil od šumu; žádná studie neprokázala, že by tato pole nesla rozlišitelnou informaci mezi lidmi.",
@@ -731,12 +769,13 @@
       "sources": [
         "s10",
         "s02"
-      ]
+      ],
+      "chapter": "c18"
     },
     {
       "id": "c40",
       "grade": "B",
-      "part": "VI",
+      "part": "4",
       "statement": "Anomální přenos informace bez známých smyslových kanálů nebyl v kontrolovaných a předem registrovaných studiích spolehlivě replikován.",
       "evidence": "Transparent Psi Project: 37 836 pokusů, úspěšnost 49,89 % proti očekávaným 50 %. Preregistrované studie v parapsychologii vykazují méně pozitivních výsledků než studie bez preregistrace.",
       "counter": "Absence průkazu není průkaz absence: ganzfeldové meta-analýzy hlásí malý efekt (řádově 0,08) a část výzkumníků ho považuje za reálný. Velké preregistrované studie jsou ale silnější důkaz než soubor malých studií.",
@@ -751,12 +790,13 @@
       "sources": [
         "s13",
         "s14"
-      ]
+      ],
+      "chapter": "c15"
     },
     {
       "id": "c41",
       "grade": "A",
-      "part": "III",
+      "part": "7",
       "statement": "Mozek spotřebuje kolem 20 W; hmotnostní ekvivalent této energie je řádově 10⁻¹⁶ kg, takže gravitační příspěvek duševní aktivity je fyzikálně reálný, ale o mnoho řádů menší než gravitace těla samotného.",
       "evidence": "E = mc² a obecná relativita: zdrojem gravitace je energie, ne jen klidová hmotnost. 20 J odpovídá 2,2 × 10⁻¹⁶ kg; ve 30 cm od hlavy jde o zrychlení 1,7 × 10⁻²⁵ m/s².",
       "counter": "Výpočet je řádový a v obecné relativitě není gravitační pole energie lokálně jednoznačně definovatelné, takže „hmotnost myšlenky“ je jen přibližná metafora pro energii. Klidová hmotnost hlavy (1,4 kg) dává 1,0 × 10⁻⁹ m/s², tedy stále devět řádů pod běžnou měřitelností.",
@@ -771,12 +811,13 @@
       "sources": [
         "s17",
         "s18"
-      ]
+      ],
+      "chapter": "d2"
     },
     {
       "id": "c42",
       "grade": "B",
-      "part": "I",
+      "part": "3",
       "statement": "Blokový vesmír (eternalismus) a existence všech alternativních budoucností jsou dvě různé hypotézy – první je respektovaná pozice ve fyzice času, druhá vyžaduje navíc mnohasvětovou interpretaci.",
       "evidence": "V obecné relativitě je čas často modelován jako čtvrtý rozměr čtyřrozměrného časoprostoru; minulost i budoucnost jsou v něm součástí geometrie, ne něčím, co postupně vzniká.",
       "counter": "Ani blokový vesmír, ani mnohasvětová interpretace nedovolují pozorovateli vybrat větev myšlenkou. Záměna těchto tří tvrzení je nejčastější chyba v popularizaci kvantové mechaniky.",
@@ -791,12 +832,13 @@
       "sources": [
         "s17",
         "s18"
-      ]
+      ],
+      "chapter": "c9"
     },
     {
       "id": "c43",
       "grade": "C",
-      "part": "VIII",
+      "part": "6",
       "statement": "Vědomá mysl je hlavní evoluční výhoda člověka, která mu umožnila ovlivňovat realitu ve větším rozsahu než jiným druhům.",
       "evidence": "Lidská schopnost abstrakce, symbolického jazyka a plánování je mimořádná a kumulativní kulturní přenos z ní dělá nástroj, který se v generacích zesiluje.",
       "counter": "Vědomí, učení a plánování najdeme i u jiných druhů; rozhodující výhodou je spíš kumulativní kultura a spolupráce ve velkém měřítku než vědomí samo. Připisovat všechno „mysli“ je stejná chyba jako připisovat všechno genům.",
@@ -811,12 +853,13 @@
       "sources": [
         "s17",
         "s18"
-      ]
+      ],
+      "chapter": "c20"
     },
     {
       "id": "c44",
       "grade": "D",
-      "part": "IV",
+      "part": "3",
       "statement": "Víra, že se něco stane, zvyšuje pravděpodobnost, že pro to člověk něco udělá – a tím i pravděpodobnost výsledku.",
       "evidence": "Vliv očekávání na vytrvalost a volbu chování je opakovaně popsaný; v praxi to odpovídá tomu, že „jako by“ mění chování, ne svět.",
       "counter": "Efekt je snadno zaměnitelný s pozornostním a interpretačním zkreslením a v retrospektivě se zdá větší, než je. Nelze z něj odvodit, že myšlenka působí na vnější události přímo.",
@@ -827,12 +870,13 @@
         "pravdepodobnost",
         "chovani"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c13"
     },
     {
       "id": "c45",
       "grade": "B",
-      "part": "N",
+      "part": "1",
       "statement": "Reakce druhého člověka je z větší části dána jeho vlastním stavem a povahou než tím, co jsem právě udělal já. Poměr 60/40 je pomůcka, ne měření.",
       "evidence": "Preregistrovaná experience-sampling studie (Horstmann et al., 2021, J Pers Soc Psychol, PMID 32940516) ukazuje, že chování v konkrétním okamžiku předpovídá osobnost, vnímání situace i momentální afekt – situační a stavové složky nesou podstatnou část rozptylu.",
       "counter": "Konkrétní číslo 60/40 žádná studie neuvádí; je to heuristika. A v praxi se dá zneužít jako výmluva („to není mnou“), která brání vidět vlastní podíl.",
@@ -843,12 +887,13 @@
         "atribuce",
         "sebeobvinovani"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c4"
     },
     {
       "id": "c46",
       "grade": "D",
-      "part": "N",
+      "part": "4",
       "statement": "Když druhému pojmenuji jeho emoci, samo to jeho emoci reguluje.",
       "evidence": "Výsledky jsou rozporné: Nook et al. (2021, PMID 36043172) zjistili, že pojmenování emoce naopak snižovalo účinek reappraisal i mindful acceptance; přehled Ariely et al. (2026, Affect Sci, PMID 42311801) uvádí kontradiktorické výsledky a nejasný mechanismus.",
       "counter": "Pojmenování může druhého zablokovat v tom, jak by si věc zpracoval sám, a v některých situacích působí jako štítek, proti kterému se začne bránit.",
@@ -859,12 +904,13 @@
         "affect-labeling",
         "komunikace"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c15"
     },
     {
       "id": "c47",
       "grade": "B",
-      "part": "N",
+      "part": "4",
       "statement": "Dát druhému najevo, že vidím jeho stav, a nechat mu ho, vytváří větší pocit respektu než snaha ho uklidnit nebo mu poradit.",
       "evidence": "Perceived partner responsiveness (pocit, že mě druhý chápe, oceňuje a zajímá se) je opakovaně nejsilnější prediktor kvality vztahu (aktivní linie výzkumu, desítky studií; např. PMID 39498244, 37302209). Autonomní podpora je v self-determination theory jedna ze základních podmínek vnitřní motivace.",
       "counter": "Nepleť si to s pasivitou: u akutního ohrožení je nečinnost špatná. Efekt je středně silný a měřený hlavně dotazníky, ne chováním.",
@@ -875,12 +921,13 @@
         "autonomie",
         "komunikace"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c15"
     },
     {
       "id": "c48",
       "grade": "A",
-      "part": "N",
+      "part": "4",
       "statement": "Být pochopený druhým je základní lidská potřeba, ne přepych.",
       "evidence": "Belongingness hypothesis (Baumeister & Leary) a potřeba relatedness v self-determination theory; obojí patří k nejlépe replikovaným rámcům v sociální psychologii.",
       "counter": "Síla potřeby se mezi lidmi liší a kulturách liší; „být pochopený“ může být u někoho až za potřebou autonomie.",
@@ -890,12 +937,13 @@
         "potreby",
         "socialni"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c15"
     },
     {
       "id": "c49",
       "grade": "E",
-      "part": "N",
+      "part": "5",
       "statement": "Napodobení stavu druhého („pace“) mi umožní ho pak vést („lead“) a ovlivnit jeho realitu.",
       "evidence": "Pacing a leading je technika z neurolingvistického programování. Systematický přehled (Sturt et al., 2012, Br J Gen Pract, PMID 23211179) hodnotí důkazy jako nedostatečné a kvalitu studií slabou. Krok „napodobím → povedu“ není doložený; část replikací efektu napodobování nevyšla.",
       "counter": "Efekt může být reálný jen jako důsledek společného stavu (oba jsme měli blbý den), ne jako technika ovládání. A jako návod na ovládání je eticky nepřijatelný.",
@@ -906,12 +954,13 @@
         "ovlivnovani",
         "etika"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c17"
     },
     {
       "id": "c50",
       "grade": "B",
-      "part": "N",
+      "part": "5",
       "statement": "Dlouho udržovaná destruktivní představa zvyšuje pravděpodobnost, že se člověk zachová právě tím způsobem, kterého se nejvíc bojí.",
       "evidence": "Mechanismus odpovídá ironickým procesům mentální kontroly a sebe-naplňujícímu se proroctví; aplikovaná evidence u výkonu je v c51. U vztahů jde o souhru očekávání, pozornosti a chování.",
       "counter": "Retrospektivní pohled tento efekt systematicky nadhodnocuje – člověk si pamatuje shody a zapomíná neshody. Kauzalita je nejistá, protože očekávání a chování se nedají snadno oddělit.",
@@ -922,12 +971,13 @@
         "ironicke-procesy",
         "vztahy"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c17"
     },
     {
       "id": "c51",
       "grade": "B",
-      "part": "N",
+      "part": "5",
       "statement": "Když je pozornost vázaná na to, co se nesmí stát, zvyšuje se počet chyb právě v tom okamžiku.",
       "evidence": "Gorgulu, Cooke & Woodman (2019, J Sport Exerc Psychol, PMID 31027456): pět experimentů, úzkost zvyšovala počet ironických chyb a záleželo na instrukci. Liu et al. (2019, PMID 31464468): instrukce „vyhni se“ versus „tref“ mění chování při puttování. Bartura et al. (2024, PMID 38736188): biatlonisté, kontrola negativních myšlenek pod zátěží vede k chybám.",
       "counter": "Efekt je nejrobustnější u rychlých motorických úloh pod tlakem; u komplexních rozhodnutí nemusí platit. Publikační zkreslení v malých sportovních vzorcích je pravděpodobné.",
@@ -939,12 +989,13 @@
         "ironicke-procesy",
         "sport"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c17"
     },
     {
       "id": "c52",
       "grade": "B",
-      "part": "N",
+      "part": "3",
       "statement": "Představa procesu (jak to udělám) a předem připravený plán „když X, tak Y“ zvyšují pravděpodobnost, že to člověk skutečně udělá – silněji než představa výsledku.",
       "evidence": "Implementation intentions (Gollwitzer) mají širokou meta-analytickou podporu; procesní imagery vítězí nad výsledkovou v přehledech sportovní psychologie. Metaanalýzy jsem dnes needitoval vlastním dotazem, proto B a ne A.",
       "counter": "Plán snižuje, ale nenahrazuje dovednost. U některých úloh (kreativita, improvizace) přílišná proceduralizace škodí.",
@@ -955,12 +1006,13 @@
         "implementacni-zamery",
         "vykon"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c10"
     },
     {
       "id": "c53",
       "grade": "B",
-      "part": "N",
+      "part": "4",
       "statement": "Nadšení v projevu se přenáší: lidé se zajímají o věc víc, když o ní druhý mluví s opravdovým zaujetím.",
       "evidence": "Emoční nákaza je opakovaně popsaná v dyádách i skupinách; v pedagogickém výzkumu je „teacher enthusiasm“ spojený s vyšším zájmem studentů, efekt střední velikosti.",
       "counter": "Efekt slábne s opakováním a u nedůvěryhodného zdroje se obrací; nadšení bez obsahu působí po chvíli jako herectví. A „naplánované“ nadšení nefunguje.",
@@ -971,12 +1023,13 @@
         "emocni-nakaza",
         "komunikace"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c14"
     },
     {
       "id": "c54",
       "grade": "C",
-      "part": "N",
+      "part": "4",
       "statement": "Vědomým užíváním komunikačních nástrojů lze v druhém člověku vyvolat i utlumit emoci (rozesmát, dojmout, rozhodit, stabilizovat).",
       "evidence": "Indukce emocí vyprávěním, hudbou a obrazem je v laboratoři dobře zavedená a měřitelná. Že to jde dělat záměrně v rozhovoru a spolehlivě, doložené není.",
       "counter": "Většina „technik“ selhává u lidí, kteří je prohlédnou, a záměrné vyvolání negativní emoce bez souhlasu je manipulace, ne komunikace.",
@@ -987,12 +1040,13 @@
         "ovlivnovani",
         "etika"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c14"
     },
     {
       "id": "c55",
       "grade": "E",
-      "part": "N",
+      "part": "7",
       "statement": "Lidské myšlenky a stavy vytvářejí „energii“ či „vibraci“, kterou lze z člověka vycítit a která působí na druhé nezávisle na slovech a viditelném chování.",
       "evidence": "Pro přenos stavu existují doložené cesty: emoční nákaza, fyziologická synchronie (efekty malé a metodicky křehké) a čtení neverbálních vodítek. Pro samotné „pole či vibrace“ mechanismus znám není; nejsilnější experiment v této rodině tvrzení (STEP, modlitba na dálku, PMID 16569567) vyšel nulově a u skupiny, která o modlitbě věděla, s více komplikacemi. Nejblíž je metaanalýza presentimentu (Mossbridge et al., 2012, PMID 23109927) – malý efekt, sporné replikace.",
       "counter": "Vše, co se pozoruje, se dá vysvětlit čtením jemných vodítek, přenosem afektu a paměťovým zkreslením. Tvrzení v této podobě není testovatelné, takže ho nelze ani vyvrátit – a to je jeho hlavní slabina.",
@@ -1004,12 +1058,13 @@
         "hranice",
         "socialni"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "d2"
     },
     {
       "id": "c56",
       "grade": "A",
-      "part": "N",
+      "part": "7",
       "statement": "Tvrzení, které žádné možné pozorování nevyvrátí, se nedá ani potvrdit, ani se z něj nedá nic odvodit pro praxi.",
       "evidence": "Základ metodologie vědy od Poppera: falzifikovatelnost jako kritérium empirického tvrzení. Není to empirický nález, ale definice toho, co znamená empirické tvrzení – proto A a ne experiment.",
       "counter": "V běžném životě je většina nosných přesvědčení nevyvratitelná (láska, věrnost, smysl) a přesto užitečná. Falzifikovatelnost je podmínka poznatku, ne podmínka života.",
@@ -1020,12 +1075,13 @@
         "falzifikace",
         "hranice"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "d1"
     },
     {
       "id": "c57",
       "grade": "B",
-      "part": "III",
+      "part": "1",
       "statement": "Placebo má reálný efekt hlavně tam, kde je výsledkem pocit (bolest, únava, nevolnost), a slabý nebo žádný tam, kde se měří objektivní ukazatel.",
       "evidence": "Metaanalytické přehledy placeba (Hróbjartsson a Gøtzsche a navazující práce) opakovaně nacházejí malý až žádný efekt u binárních a objektivních outcomes, kdežto u pacientem hlášených kontinuálních outcomes (zejména bolest) se efekt objevuje. Open-label placebo (Kaptchuk a kol.) ukazuje efekt i při přiznaném placebu, menší než u klasického.",
       "counter": "Rozdělení na subjektivní a objektivní je hrubé – některé objektivní ukazatele jsou citlivé na stres a očekávání. A velikost efektu placeba v některých oblastech (deprese) je předmětem sporu.",
@@ -1036,12 +1092,13 @@
         "ocekavani",
         "hranice"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c4"
     },
     {
       "id": "c58",
       "grade": "A",
-      "part": "V",
+      "part": "2",
       "statement": "Paměť je rekonstrukční: vzpomínka se při každém vybavení znovu skládá a je ovlivnitelná informacemi po události. Jistota vzpomínky nekoreluje spolehlivě s její přesností.",
       "evidence": "Rozsáhlá linie výzkumu od Loftus (misinformační efekt) po výzkum flashbulb memories: živost a jistota vzpomínky nekorelují s přesností, detailů ubývá a do vzpomínky se dostávají vsunuté informace. Patří k nejlépe replikovaným zjištěním v kognitivní psychologii.",
       "counter": "Rekonstrukce není výmysl – jádro vzpomínky bývá stabilní, zvlášť u emocionálně silných událostí. Větu o nespolehlivé paměti lze zneužít ke znevěrohodnění svědectví i k popření vlastní historie.",
@@ -1052,12 +1109,13 @@
         "rekonstrukce",
         "jistota"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c8"
     },
     {
       "id": "c59",
       "grade": "A",
-      "part": "IX",
+      "part": "7",
       "statement": "V kvantové mechanice měření neznamená zásah vědomí, ale jakoukoli interakci s měřicím zařízením nebo prostředím. Žádný experiment neukázal, že by stav systému určovalo vědomí pozorovatele.",
       "evidence": "Kodaňská praxe i teorie decoherence: interakce se stupni volnosti prostředí potlačí interferenci bez jakéhokoli pozorovatele. Experimenty jsou konzistentní napříč laboratořemi; výklad, že vědomí hroutí vlnovou funkci, je menšinová interpretace bez experimentální podpory.",
       "counter": "Interpretační problém měření je skutečně nevyřešený a vážní fyzikové ho berou vážně. Z toho, že nevíme, co se při měření děje, ale neplyne, že to dělá vědomí.",
@@ -1068,12 +1126,13 @@
         "mereni",
         "hranice"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "d2"
     },
     {
       "id": "c60",
       "grade": "B",
-      "part": "III",
+      "part": "5",
       "statement": "Variabilita srdeční frekvence (HRV) odráží pružnost autonomní regulace a schopnost přizpůsobit se zátěži; absolutní hodnoty ale nejsou srovnatelné mezi lidmi ani mezi přístroji.",
       "evidence": "HRV je standardní fyziologický ukazatel; respirační sinusová arytmie je dobře popsaný mechanismus a pomalé dýchání kolem šesti nádechů za minutu amplitudu HRV zvyšuje. Zároveň je HRV silně závislá na věku, kondici, poloze, dýchání a kvalitě měření.",
       "counter": "Značná část nabídky na trhu (srdeční koherence, heart-brain sync) přidává k fyziologii tvrzení o energetickém poli bez podpory. A vyšší HRV není totéž co zdraví.",
@@ -1084,12 +1143,13 @@
         "fyziologie",
         "mereni"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "c18"
     },
     {
       "id": "c61",
       "grade": "A",
-      "part": "IX",
+      "part": "7",
       "statement": "Kvantová provázanost se nedá použít k přenosu informace rychleji než světlo.",
       "evidence": "No-signaling theorem: statistika lokálních měření u provázaného páru nemůže být ovlivněna volbou měření na druhém konci; korelace se projeví až po porovnání výsledků běžným kanálem. Je to důsledek formalismu a je experimentálně potvrzený.",
       "counter": "Neznamená to, že provázanost je jen korelace – Bellovy testy vylučují lokální skryté proměnné. Provázanost je reálná, jen se přes ni nedá poslat zpráva.",
@@ -1099,12 +1159,13 @@
         "kvantova-mechanika",
         "provazanost"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "d2"
     },
     {
       "id": "c62",
       "grade": "A",
-      "part": "IX",
+      "part": "7",
       "statement": "Ve fyzice je energie vlastnost – zachovávající se veličina s jednotkou – ne substance. Věta všechno je energie není fyzikální tvrzení.",
       "evidence": "Definice energie jako zachovávající se veličiny spojené s časovou symetrií (Noetherová); energie se přeměňuje, v uzavřeném systému se nedá vyrobit ani zničit. Žádná fyzikální teorie nepracuje s energií jako s hmotou.",
       "counter": "Běžná řeč používá energii pro pocit kapacity a je to legitimní použití. Problém vzniká až ve chvíli, kdy se z pocitu udělá fyzikální tvrzení.",
@@ -1115,7 +1176,8 @@
         "fyzika",
         "pojmy"
       ],
-      "sources": []
+      "sources": [],
+      "chapter": "d2"
     }
   ]
 }

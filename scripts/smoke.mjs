@@ -1,9 +1,14 @@
 #!/usr/bin/env node
 /**
  * smoke.mjs — vyrenderuje každou routu přes React SSR a zkontroluje obsah.
- * Chytá runtime chyby, které typecheck nevidí. Nespouští efekt y ani fetch.
+ * Chytá runtime chyby, které typecheck nevidí. Nespouští efekty ani fetch.
+ *
+ * Routy kapitol se generují z content.json — žádný ručně udržovaný seznam.
+ * Když se osnova předělá, test se přizpůsobí sám; ručně se doplňují jen
+ * konkrétní fráze u kapitol, kde chceme ověřit, že se vykreslilo tělo.
  */
 import { createServer } from "vite";
+import { readFileSync } from "node:fs";
 import React from "react";
 import { renderToString } from "react-dom/server";
 
@@ -19,44 +24,43 @@ const stubWindow = {
 globalThis.window = stubWindow;
 globalThis.document = { getElementById: () => null, addEventListener() {} };
 
+const content = JSON.parse(readFileSync(new URL("../src/generated/content.json", import.meta.url), "utf8"));
+const allChapters = content.book.parts.flatMap((p) => p.chapters);
+
+// Tělo kapitoly musí obsahovat aspoň jednu větu, která je jen v něm.
+const BODY_NEEDLES = {
+  p: ["soused přes pole"],
+  u: ["perpetuum mobile"],
+  c1: ["nemám na to ruku"],
+  c4: ["open-label placebo"],
+  c5: ["Telefon zůstane na stole"],
+  c6: ["Hlas z osmé třídy"],
+  c7: ["ty jsi vždycky byl nemehlo"],
+  c8: ["Jistota totiž mluví"],
+  c9: ["představa trénuje rozhodování, ne svaly"],
+  c11: ["Nácvik proher"],
+  c13: ["souvislost, ne zákon"],
+  c14: ["Tři a půl hodiny"],
+  c15: ["automatické napodobování"],
+  c17: ["gorila"],
+  c18: ["respirační sinusová arytmie"],
+  c19: ["dvacet tisíc"],
+  c20: ["Rok poté"],
+  d1: ["co by tě vyvedlo z víry"],
+  d2: ["no-signaling"],
+  d3: ["Musím začít"],
+};
+
 const routes = [
   ["#/", ["The Architecture", "Rozložení důkazů", "Pokrytí osnovy"]],
-  ["#/osnova", ["Deset částí", "Co je realita?", "Sociální rezonance"]],
+  ["#/osnova", ["Osnova", "Nástroj", "Dodatky"]],
   ["#/texty", ["Co je napsané", "Manifest"]],
   ["#/text/manifest", ["Manifest", "Knih o síle myšlenek jsou tuny"]],
-  ["#/text/k1", ["nemám na to ruku", "Přelož diagnózu na dovednost"]],
-  ["#/text/k6", ["Telefon zůstane na stole", "Tři věty, které noc nezachrání"]],
-  ["#/text/k7", ["Hlas z osmé třídy", "Ochránce", "Vnitřní dialog"]],
-  ["#/text/k10", ["Test lži", "Mluvím první, neomlouvám se"]],
-  ["#/text/k14", ["ranní scénář", "tři věty"]],
-  ["#/text/k15", ["deník dominantních myšlenek", "souvislost, ne zákon"]],
-  ["#/experimenty", ["Deník dominantních myšlenek"]],
-  ["#/text/k16", ["Tři a půl hodiny", "zrcadlo"]],
-  ["#/text/k23", ["Když ti nikdo neřekne ne", "dvacet tisíc"]],
-  ["#/text/k27", ["Mysl je nástroj, který se dá trénovat"]],
-  ["#/text/k28", ["Rok poté"]],
-  ["#/text/k29", ["Šest otázek skeptika", "co by tě vyvedlo z víry"]],
-  ["#/text/3.3", ["Srdce, HRV a koherence", "respirační sinusová arytmie"]],
-  ["#/text/3.4", ["Placebo a nocebo", "open-label placebo"]],
-  ["#/text/5.1", ["Paměť není videozáznam", "Jistota totiž mluví"]],
-  ["#/text/6.3", ["Emoční nákaza", "automatické napodobování"]],
-  ["#/text/9.1", ["Energie, hmota, informace", "účetní veličina"]],
-  ["#/text/9.2", ["Co kvantová mechanika skutečně říká", "no-signaling"]],
-  ["#/text/p", ["soused a sáně", "tak si ty sáně sežer", "Nikdo mu nic neudělal"]],
-  ["#/kapitola/0", ["Úvod: proč tahle kniha vzniká"]],
-  ["#/text/0", ["Začalo to jedním večerem", "perpetuum mobile"]],
-  ["#/text/0.1", ["Afirmace na ráno a na noc", "Musím začít", "Nikdo to za mě neudělá"]],
-  ["#/kapitola/2.2", ["Pozornost jako filtr"]],
-  ["#/text/2.2", ["Pozornost jako filtr", "gorila", "Protiargument"]],
-  ["#/kapitola/3.5", ["Voda, buňky", "Co má kapitola říct"]],
-  ["#/kapitola/8.6", ["Jak bychom kolektivní vědomí testovali"]],
   ["#/zdroje", ["Odkud to všechno je", "Vlastní myšlenky"]],
-  ["#/zdroj/s09", ["Reality Shaping", "Kapitoly, které z toho čerpají"]],
+  ["#/zdroj/s09", ["Reality Shaping", "Zdroj"]],
   ["#/tvrzeni", ["tvrzení, každé se známkou", "Korelace"]],
-  ["#/hypotezy", ["Co si myslíme, že platí", "Social Resonance"]],
-  ["#/experimenty", ["Experimenty", "Social Resonance Test", "121 ze 400", "Fáze B"]],
-  ["#/kapitola/6.7", ["Synchronizace vědomí"]],
-  ["#/hypotezy", ["Synchronizace blízkých lidí"]],
+  ["#/hypotezy", ["Co si myslíme, že platí"]],
+  ["#/experimenty", ["Experimenty", "121 ze 400"]],
   ["#/metodika", ["Jak tenhle projekt funguje", "Známky evidence"]],
   ["#/synchrony", ["Synchrony 001", "hranice"]],
   ["#/synchrony?seed=test1234&n=200&role=sender", ["Odesílatel", "Další karta"]],
@@ -64,6 +68,14 @@ const routes = [
   ["#/denik", ["Co se skutečně stalo", "Reprogramming the Past"]],
   ["#/neexistuje", ["Tahle stránka neexistuje"]],
 ];
+
+// Každá kapitola: outline route musí znát titulek, text route musí mít i tělo.
+for (const ch of allChapters) {
+  const needles = [ch.title];
+  if (BODY_NEEDLES[ch.id]) needles.push(...BODY_NEEDLES[ch.id]);
+  routes.push([`#/kapitola/${ch.id}`, [ch.title]]);
+  routes.push([`#/text/${ch.id}`, needles]);
+}
 
 const vite = await createServer({
   server: { middlewareMode: true },
@@ -93,9 +105,10 @@ try {
       console.log(`✓ ${hash} — ${html.length} znaků`);
     }
   }
+  console.log(`\n${routes.length} rout`);
 } finally {
   await vite.close();
 }
 
-console.log(failed === 0 ? "\nVŠECHNY ROUTY OK" : `\n${failed} ROUT SELHALO`);
+console.log(failed === 0 ? "VŠECHNY ROUTY OK" : `${failed} ROUT SELHALO`);
 process.exit(failed === 0 ? 0 : 1);
