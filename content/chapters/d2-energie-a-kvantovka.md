@@ -123,3 +123,27 @@ A když ti někdo bude vyprávět, že realitu tvoří pozorování, zeptej se n
 ### Co nevím
 
 Nevím, která interpretace kvantové mechaniky je správná. Nikdo to neví. Ale rozdíl mezi „nevím, jak to funguje“ a „proto funguje vědomí“ je celý rozdíl mezi poctivostí a podvodem – a ten rozdíl znám.
+
+## Součet všech myslí
+
+Tohle je myšlenka, která se objevuje pořád, a je hezká. Říká, že realita je výsledkem toho, co si myslí všichni tvorové dohromady – že součet všech vědomí určí, jaký stav světa nastane.
+
+Rozdělím to na tři verze, protože každá stojí na jiném místě a každá se dá ověřit jinak.
+
+**První verze: koordinace.** Když spousta lidí čeká totéž, chovají se tak, že to nastane. Když se všichni domluví, že postaví dům, dům stojí. Ne proto, že se myšlenky spojily, ale protože se spojili lidé, peníze a práce. Tohle je dobře popsané a měřitelné.
+
+**Druhá verze: síť.** V husté síti se očekávání a normy šíří rychleji. Existuje kritické množství, po kterém se věc „najednou“ stane normou. Taky měřitelné, taky bez magie. Rozdíl mezi tím, co je v jedné skupině považované za normální, a tím, co je nemyslitelné, není v myšlenkách, ale v tom, kolik lidí se podle toho chová.
+
+**Třetí verze: pole.** Myšlenky se skládají dohromady mimo jednání a komunikaci a přímo mění fyzikální stav světa. Tady se zastavím. Pro tuhle verzi neexistuje žádný test, který by mohl dopadnout špatně. A tvrzení, které nemůže selhat, není hypotéza. Je to víra.
+
+### Co si o tom myslím já
+
+Myslím si, že je možné, že tam něco je, co dnes neumíme změřit. Nevím to a nedokážu to doložit. Kdybych to tvrdil, dělal bych přesně to, před čím varuju celou knihou – vydával bych pocit za měření.
+
+A protože to nedokážu doložit, nestavím na tom nic, co ti radím dělat. To je celé pravidlo. **Víra můžeš mít. Ale nesmí ti stát v základech praktických rad.**
+
+### Proč to do hlavního textu nepatří
+
+Protože kniha, po které člověk sáhne kvůli tomu, že se mu nedaří mluvit s partnerem, nesmí uprostřed tvrdit, že součet všech vědomí určuje realitu. V tu chvíli přestane věřit i té části, která funguje – a ta část funguje u většiny kapitol.
+
+Zní to jako cenzura. Není to cenzura, je to **rozlišení mezi tím, co umím obhájit, a tím, čemu věřím.** Čtenář má právo vědět, kde je ta čára. Když ji nevidí, přestane číst.

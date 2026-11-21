@@ -44,40 +44,40 @@
     {
       "id": "h3",
       "name": "Social Resonance",
-      "status": "testovana",
+      "status": "platna-v-zuzene-podobe",
       "confidence": 0.75,
-      "statement": "Vnitřní stav člověka se projeví v neverbální komunikaci a mění emoční stav a chování lidí v jeho okolí – a to i bez slov.",
-      "mechanism": "Stav → projev (hlas, výraz, postoj, tempo) → mimikry a interpretace u druhého → jeho stav → jeho chování zpět.",
+      "statement": "Vnitřní stav člověka se projeví v jeho verbální a neverbální komunikaci a mění stav a chování lidí v jeho okolí. Opakováním vzniká smyčka: reakce okolí potvrzuje původní očekávání. Síla tohoto vlivu není dána počtem kontaktů, ale důvěrou, opakováním, pozicí v síti a načasováním. Nepotřebuje k tomu žádný dosud neznámý fyzikální přenos.",
+      "mechanism": "Stav → signál (slova, tón, mimika, postoje) → reakce okolí → nový stav. Smyčka funguje oběma směry: očekávání odmítnutí vyvolá obranné signály, okolí se odtáhne, očekávání se potvrdí. Váha vlivu = dosah × důvěra × intenzita × opakování × pozice v síti × načasování.",
       "supports": [
-        "c03",
-        "c04",
-        "c06",
-        "c12",
-        "c22"
+        "c14",
+        "c15",
+        "c16",
+        "c19"
       ],
-      "falsifies": "Pokud při kontrolovaných interakcích (stejná slova, jiné naladění) nebudou pozorovatelné rozdíly v reakcích druhých, hypotéza padá.",
-      "note": "Nejsilnější doložený článek celého projektu. Nevyžaduje pole ani kvantum.",
+      "falsifies": "Kdyby change vnitřního stavu neměla měřitelný dopad na neverbální projevy, nebo kdyby příjemci tyto projevy systematicky nečetli. Druhá cesta: kdyby se ukázalo, že domnělá smyčka je artefakt výběru prostředí (lidé si vybírají okolí odpovídající jejich očekávání), kauzální tvrzení padá.",
+      "note": "Zúženo 22. 11. 2026: vypadla vrstva „součet všech vědomí mění fyzikální realitu“ (E, přesunuto do dodatku d2 jako pojmenovaná víra). Původní znění slibovalo víc, než šlo doložit – a hlavně víc, než kniha potřebuje.",
       "sources": [
-        "s06",
-        "s07"
+        "s03",
+        "s09",
+        "s12"
       ]
     },
     {
       "id": "h4",
-      "name": "Collective Probability Field",
-      "status": "otevrena",
-      "confidence": 0.2,
-      "statement": "Součet vnitřních nastavení mnoha lidí v určitém prostředí mění pravděpodobnostní rozdělení událostí v tomto prostředí.",
-      "mechanism": "Koncepční zápis P(O) = f(I, B, R, N, C): vnitřní nastavení, chování, reakce ostatních, síť, kontext. Není to kalibrovaná rovnice.",
+      "name": "Očekávání v prostředí (dřív Kolektivní pravděpodobnostní pole)",
+      "status": "castecne-platna",
+      "confidence": 0.4,
+      "statement": "Očekávání mnoha lidí v jednom prostředí mění pravděpodobnost, jaké události v něm nastanou – jak přes koordinované chování, tak přes hustotu a konzistenci signálů v síti. Přímý fyzikální vliv bez jednání a komunikace není prokázán.",
+      "mechanism": "(1) Koordinace: kdo čeká totéž, chová se tak, že to nastane. (2) Síťová hustota: v husté síti se očekávání a normy šíří rychleji, existuje kritické množství. (3) Emergence: z mnoha interakcí vznikne vzorec, který žádný aktér neřídil.",
       "supports": [
-        "c03",
         "c19",
-        "c21"
+        "d2"
       ],
-      "falsifies": "Kontrolovaný test na úrovni skupin s předem definovanou metrikou. Zatím žádný kandidát.",
-      "note": "Zní fyzikálně, ale je to zatím jen metafora pro souhru psychologie a sociologie. Nesmí se v knize vydávat za model.",
+      "falsifies": "Pro vrstvy 1–3: kdyby se v předregistrovaném pokusu ukázalo, že hustota sítě a míra sdíleného očekávání nemají vliv na výsledek při kontrole složení skupiny a dostupných zdrojů. Pro vrstvu 4 (pole): žádný test zatím neexistuje – a tvrzení bez možné falsifikace není hypotéza, je to víra.",
+      "note": "Rozděleno 22. 11. 2026 na tři měřitelné mechanismy a jednu víru. Do hlavního textu jde koordinace a síť (c19), pole zůstává v dodatku d2. Důvod je čtenářský: kapitola o součtu všech vědomí uprostřed praktické knihy shodí důvěryhodnost celku.",
       "sources": [
-        "s09"
+        "s03",
+        "s12"
       ]
     },
     {
@@ -285,7 +285,9 @@
       ],
       "falsifies": "Když prospektivní deník se 30+ predikcemi zapsanými předem neukáže podíl shod vyšší než u náhodných predikcí stejné konkrétnosti, hypotéza v této podobě neobstojí.",
       "note": "Vlastní myšlenka autora. Zpětný pohled ji nedokazuje – proto se vede jako hypotéza a testuje se deníkem dominantních myšlenek.",
-      "sources": []
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "h17",
@@ -300,7 +302,9 @@
       ],
       "falsifies": "Když v deseti situacích druhá strana po „vidím to, nechávám ti to“ častěji eskaluje nebo si stěžuje na nezájem než po nabídnutí řešení, hypotéza v této podobě neplatí.",
       "note": "Vychází z Petrovy praxe (odpovědi 16. 11. 2026). V knize jako hypotéza, ne jako návod.",
-      "sources": []
+      "sources": [
+        "s09"
+      ]
     },
     {
       "id": "h18",
@@ -314,7 +318,9 @@
       ],
       "falsifies": "Když u 20 lidí předem zapsané odhady stavu nesednou častěji než náhodná volba, schopnost „vycítit to z člověka“ v této podobě neexistuje a jde o projekci.",
       "note": "Tohle je testovatelná verze Petrovy víry v „energii z lidí“. Rozdíl proti c55: mluví o čtení vodítek, ne o poli.",
-      "sources": []
+      "sources": [
+        "s09"
+      ]
     }
   ]
 }

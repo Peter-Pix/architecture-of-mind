@@ -870,7 +870,9 @@
         "pravdepodobnost",
         "chovani"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c13"
     },
     {
@@ -887,7 +889,9 @@
         "atribuce",
         "sebeobvinovani"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c4"
     },
     {
@@ -904,7 +908,9 @@
         "affect-labeling",
         "komunikace"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c15"
     },
     {
@@ -921,7 +927,9 @@
         "autonomie",
         "komunikace"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c15"
     },
     {
@@ -937,7 +945,9 @@
         "potreby",
         "socialni"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c15"
     },
     {
@@ -954,7 +964,9 @@
         "ovlivnovani",
         "etika"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c17"
     },
     {
@@ -971,7 +983,9 @@
         "ironicke-procesy",
         "vztahy"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c17"
     },
     {
@@ -989,7 +1003,9 @@
         "ironicke-procesy",
         "sport"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c17"
     },
     {
@@ -1006,7 +1022,9 @@
         "implementacni-zamery",
         "vykon"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c10"
     },
     {
@@ -1023,7 +1041,9 @@
         "emocni-nakaza",
         "komunikace"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c14"
     },
     {
@@ -1040,7 +1060,9 @@
         "ovlivnovani",
         "etika"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c14"
     },
     {
@@ -1058,7 +1080,9 @@
         "hranice",
         "socialni"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "d2"
     },
     {
@@ -1075,7 +1099,9 @@
         "falzifikace",
         "hranice"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "d1"
     },
     {
@@ -1092,7 +1118,9 @@
         "ocekavani",
         "hranice"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c4"
     },
     {
@@ -1109,7 +1137,9 @@
         "rekonstrukce",
         "jistota"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c8"
     },
     {
@@ -1126,7 +1156,9 @@
         "mereni",
         "hranice"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "d2"
     },
     {
@@ -1143,7 +1175,9 @@
         "fyziologie",
         "mereni"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "c18"
     },
     {
@@ -1159,7 +1193,9 @@
         "kvantova-mechanika",
         "provazanost"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "d2"
     },
     {
@@ -1176,8 +1212,94 @@
         "fyzika",
         "pojmy"
       ],
-      "sources": [],
+      "sources": [
+        "s09"
+      ],
       "chapter": "d2"
+    },
+    {
+      "id": "c63",
+      "statement": "Emoční obsah se přenáší mezi lidmi i bez fyzického kontaktu – přes textové sítě – a mění to, co sami publikují.",
+      "grade": "A",
+      "chapter": "c15",
+      "part": "4",
+      "evidence": "Kramer, Guillory & Hancock (PNAS 2014), 689 003 účastníků: snížení pozitivního obsahu ve feedu snížilo pozitivní příspěvky uživatelů, opačně u negativního.",
+      "counter": "Efekt byl malý (zlomky procenta) a studie vyvolala etickou debatu o informovaném souhlasu. Přenesený vliv na náladu se neprokázal jako trvalý ani jako silnější než vliv offline vztahů.",
+      "caveat": "Velikost efektu je malá. Pro knihu je důležitý směr a existence jevu, ne jeho síla.",
+      "sources": [
+        "s03",
+        "s09"
+      ],
+      "tags": [
+        "emoce",
+        "sociální sítě",
+        "přenos"
+      ],
+      "practice": "",
+      "test": ""
+    },
+    {
+      "id": "c64",
+      "statement": "Síla společenského vlivu není dána počtem kontaktů, ale důvěrou, opakováním, pozicí v síti a načasováním.",
+      "grade": "B",
+      "chapter": "c19",
+      "part": "5",
+      "evidence": "Iyengar, Van den Bulte & Valente (2011): pozice v síti a vnímané vůdcovství předpovídají šíření nových produktů silněji než počet kontaktů. Difuze inovací, teorie kritického množství.",
+      "counter": "Většina dat je korelační a z marketingu; generalizace na osobní vztahy není přímočará. „Vnímané vůdcovství“ je sebeposouzení, ne měřený vliv.",
+      "caveat": "Neplatí univerzálně – u některých typů rozhodnutí (zdraví, finance) hraje silnější roli blízké okolí než pozice.",
+      "sources": [
+        "s03",
+        "s12"
+      ],
+      "tags": [
+        "vliv",
+        "síť",
+        "důvěra"
+      ],
+      "practice": "",
+      "test": ""
+    },
+    {
+      "id": "c65",
+      "statement": "Očekávání člověka mění jeho chování tak, že vyvolá reakci okolí, která očekávání potvrdí – a tím vytvoří zdánlivě nezávislý důkaz.",
+      "grade": "B",
+      "chapter": "c15",
+      "part": "4",
+      "evidence": "Sebenaplňující proroctví a potvrzování očekávání: Rosenthal & Jacobson (1968) u učitelů a žáků; rozsáhlá literatura o expectancy confirmation v sociální percepci.",
+      "counter": "V přirozeném prostředí nelze snadno oddělit skutečnou reakci okolí od artefaktu výběru – lidé si vybírají prostředí odpovídající jejich očekávání, takže se smyčka může zdát silnější, než je. Laboratorní efekt sizes jsou menší.",
+      "caveat": "Kauzalita je v terénu obtížně prokazatelná. Pro praxi to nevadí, pro tvrzení o síle ano.",
+      "sources": [
+        "s03",
+        "s09"
+      ],
+      "tags": [
+        "očekávání",
+        "smyčka",
+        "sebenaplňující"
+      ],
+      "practice": "",
+      "test": ""
+    },
+    {
+      "id": "c66",
+      "statement": "Efektivní šíření myšlenky vyžaduje kritické množství nositelů v husté síti; pod ním zaniká i myšlenka, která je správná.",
+      "grade": "B",
+      "chapter": "c19",
+      "part": "5",
+      "evidence": "Teorie difuze inovací (Rogers), model kritického množství (Granovetter 1978), empirické studie o prahu adopce.",
+      "counter": "Kritické množství je silně závislé na struktuře sítě; v hustých komunitách stačí méně lidí, v řídkých se efekt neobjeví. Mnoho úspěšných myšlenek kritické množství nikdy nedosáhlo – šířily se jinou cestou (média, instituce).",
+      "caveat": "Prakticky užitečné jako otázka „kde je moje síť hustá?“, ne jako univerzální zákon.",
+      "sources": [
+        "s03",
+        "s12"
+      ],
+      "tags": [
+        "difuze",
+        "kritické množství",
+        "síť"
+      ],
+      "practice": "",
+      "test": ""
     }
   ]
 }

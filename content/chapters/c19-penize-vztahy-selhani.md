@@ -52,6 +52,44 @@ Když ti nikdo neřekne ne, máš cenu nízko. To je celý test. Ne to, jestli s
 2. Slepují se tři věci: hodnota práce, hodnota člověka, strach z odmítnutí. Rozhoduje druhá a třetí.
 3. Pět kroků: co to přinese, cena bez přídavných jmen, věta bez omluvy, ticho, svoje minimum.
 4. Když ti nikdo neřekne ne, máš cenu nízko.
+5. Vliv není počet lidí, kteří tě slyší. Je to počet lidí, kteří se podle tebe rozhodují – a to se počítá podle důvěry, opakování, pozice a načasování.
+
+## Na koho tvoje slovo doopravdy působí
+
+Tady je věc, kterou si většina lidí plete: **dosahem a vlivem.**
+
+Mít hodně lidí, kteří tě sledují, ale nic podle tebe nedělají, je horší než mít pět lidí, kteří se podle tebe rozhodují. První je publikum. Druhé je vliv.
+
+Zkus si to zapsat. Vezmi papír a napiš **pět lidí, u kterých tvoje slovo váží.** Ne těch, se kterými se nejvíc bavíš. Těch, u kterých se tvoje doporučení promění v jejich rozhodnutí.
+
+A teď k nim napiš, **čím to je.** Ne „máme se rádi“, ale konkrétně:
+
+- **Důvěra.** Kolikrát jsi řekl něco, co pak vyšlo? Důvěra je historie, ne sympatie.
+- **Opakování.** Jak často se potkáváte nebo mluvíte? Bez opakování se vliv nerozjede, ani když máš pravdu.
+- **Pozice.** Jsi pro ně ten, kdo něco ví o téhle věci? Nebo jen kamarád, který má názor?
+- **Načasování.** Řekl jsi to ve chvíli, kdy to mohli použít? Správná věta ve špatný týden je prázdná věta.
+
+Když to uděláš poctivě, objeví se jedna ze dvou věcí. Buď zjistíš, že máš vliv **jinde, než jsi si myslel** – že tě poslouchá někdo, o kom jsi to nevěděl. Nebo že ho máš **míň, než jsi doufal** – a že lidé, které jsi chtěl ovlivnit, tě poslouchají jen zdvořile.
+
+Ani jedno není příjemné. Obě jsou užitečná.
+
+### Proč to není manipulace
+
+Rozdíl je v tom, co s tím děláš.
+
+**Vliv** je, když se tvoje slovo promění v rozhodnutí druhého, protože ti věří.
+
+**Inspirace** je, když někdo díky tobě uvidí možnost, kterou předtím neviděl.
+
+**Manipulace** je, když ovlivňuješ rozhodnutí způsobem, který obchází jeho vlastní zájmy nebo jeho možnost se rozhodnout jinak.
+
+To, že je tvůj záměr podle tebe dobrý, ještě neznamená, že je dobrý pro něj. Tohle je jediné morální pravidlo, které v téhle knize je, a platí i mimo ni: **když potřebuješ, aby to nevěděl, je to manipulace.**
+
+### Co s tím udělat v praxi
+
+Nejde o to mít vliv. Jde o to **vědět, kde ho máš**, a nestavět na tom, kde ho nemáš.
+
+Když chceš něco prosadit u člověka, u kterého nemáš důvěru, nemluv víc. Získej ji – dodrž, co jsi řekl, dvakrát za sebou. Teprve pak má smysl mluvit.
 
 ## Když to partner dělá jinak
 

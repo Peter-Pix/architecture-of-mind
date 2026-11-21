@@ -7,6 +7,8 @@ const statusColor: Record<string, string> = {
   otevrena: "var(--g-c)",
   nedolozene: "var(--g-d)",
   zamitnuta: "var(--g-e)",
+  "platna-v-zuzene-podobe": "var(--g-b)",
+  "castecne-platna": "var(--g-c)",
 };
 
 const statusCs: Record<string, string> = {
@@ -14,6 +16,8 @@ const statusCs: Record<string, string> = {
   otevrena: "otevřená",
   nedolozene: "nedoložená",
   zamitnuta: "zamítnutá",
+  "platna-v-zuzene-podobe": "platná ve zúžené podobě",
+  "castecne-platna": "částečně platná",
 };
 
 export function Hypotheses() {

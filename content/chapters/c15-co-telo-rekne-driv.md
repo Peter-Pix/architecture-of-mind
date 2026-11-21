@@ -110,6 +110,30 @@ A druhá věc: **když potřebuješ, aby tě někdo vyslechl, potřebuješ k tom
 
 **Nálada se nedá poslat. Dá se jen chytit – a ty rozhoduješ, co po tobě ostatní chytí.**
 
+### Signál, který se vrátí
+
+Zatím jsme mluvili o tom, co vyšleš. Ale ten příběh má druhý poločas: co se ti vrátí.
+
+Vejdeš s napětím. Někdo se na tebe podívá kratším pohledem, než čekal. Ty si to přeložíš jako „něco proti mně má“. Odpovíš ostražitěji. On to ucítí a taky přitvrdí. Za dvě minuty jsou dva lidi v konfliktu, který nikdo nezačal.
+
+**Stav → signál → reakce okolí → nový stav.** Čtyři kroky, každý z nich pozorovatelný. Ani jeden nepotřebuje neznámou sílu.
+
+Tohle je nejpraktičtější věc v celé kapitole, protože se dá chytit v přímém přenosu. Když ti někdo odpoví jinak, než jsi čekal, zeptej se: **co jsem vyslal, než jsem promluvil?** Většinou se najde něco – spěch, tón, pohled jinam, povzdech.
+
+U někoho to jde snadno a u někoho ne. Rozdíl není v tom, kdo má silnější „vlnu“. Je v tom, čemu se říká **důvěra a opakování**. Člověk, který s tebou deset let mluví každý den a vždycky dodržel, co řekl, tě ovlivní pohledem. Člověk, kterého vidíš podruhé, potřebuje slova. A i ta někdy nestačí.
+
+To je dobrá zpráva, protože to znamená, že vliv se dá **budovat** – a taky **ztratit**. Není to dar, je to účet.
+
+### Kde se smyčka pokazí
+
+Nejčastější porucha není v tom, že bys vysílal špatně. Je v tom, že **si reakci okolí přeložíš podle starého schématu.**
+
+Někdo se zamračí, protože ho bolí hlava. Ty si to přeložíš jako nesouhlas. Zareaguješ obranou. On nechápe, proč se hádáte. A ty máš nový důkaz, že ti lidi nerozumí.
+
+Tomu se v psychologii říká potvrzování očekávání a je to jeden z nejlíp popsaných mechanismů, jak se lidem daří mít pořád pravdu o tom, že svět je proti nim. Není to magie a není to smůla. Je to smyčka, ve které držíš oba konce.
+
+**Východ:** zeptej se. Ne „proč se mračíš“, ale „něco se stalo?“. Zní to banálně. Funguje to proto, že to přeruší tvůj výklad dřív, než se stihne stát vírou.
+
 ### Co nevím
 
 Nevím, jak velký díl přenosu je napodobování a jak velký je to, že oba reagujeme na stejnou věc v místnosti. V praxi to nejde dobře oddělit. Ať je to tak nebo tak, postup je stejný.
