@@ -217,6 +217,15 @@
           "summary": "Příprava v šesti krocích: jedna věta, tři důvody, plán B, desetkrát nahlas, den a hodina.",
           "claims": [],
           "sources": []
+        },
+        {
+          "id": "c16b",
+          "title": "Naslouchání",
+          "question": "Proč nejlepší komunikátor nemusí nejvíc mluvit?",
+          "status": "koncept",
+          "summary": "Mluvení o sobě je odměna (Tamir a Mitchell), navazující otázky zvyšují sympatie (Huang), posluchač si rozhovor užije víc než mluvčí (Sprecher). Pravidlo 80/20 nemá oporu – smysluplný příspěvek kolem 40 %. Kolektivní inteligence (Woolley), hranice proti manipulaci a patnáctiminutový postup.",
+          "claims": [],
+          "sources": []
         }
       ]
     },

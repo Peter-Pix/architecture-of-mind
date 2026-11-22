@@ -1473,6 +1473,120 @@
         "s12"
       ],
       "chapter": "c08"
+    },
+    {
+      "id": "c76",
+      "grade": "B",
+      "part": "4",
+      "statement": "Sdílení vlastních myšlenek a pocitů aktivuje oblasti mozku spojené s odměnou a lidé jsou za něj ochotni zaplatit část odměny.",
+      "evidence": "Tamir a Mitchell (2012, PNAS): pět experimentů, fMRI i behaviorální část. Sdílení informací o sobě aktivovalo nucleus accumbens a ventrální tegmentální oblast; účastníci se vzdali části peněžní odměny, aby mohli mluvit o sobě. Autoři odhadují, že 30–40 % řeči tvoří sdělování vlastních zážitků.",
+      "counter": "Laboratorní úlohy s krátkými výroky o sobě nejsou totéž co půlhodinový rozhovor. Odhad 30–40 % pochází z dřívějších studií deníčků a je hrubý; v některých kulturách je podíl mluvy o sobě výrazně nižší.",
+      "practice": "V rozhovoru si všimni, kolik prostoru dáváš druhému na to, aby mluvil o sobě. Ne jako technika – jako informace o tom, jak ten rozhovor vypadá.",
+      "test": "Po jednom rozhovoru si zkus vzpomenout, co ti ten člověk řekl o sobě. Když si vybavíš hlavně svoje historky, byl to monolog.",
+      "tags": [
+        "naslouchání",
+        "odměna",
+        "rozhovor"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c16b"
+    },
+    {
+      "id": "c77",
+      "grade": "B",
+      "part": "4",
+      "statement": "Lidé, kteří v rozhovoru kladou více navazujících otázek, jsou hodnoceni jako sympatičtější.",
+      "evidence": "Huang a kol. (2017, JPSP): tři studie na skutečných rozhovorech mezi neznámými lidmi. Vyšší podíl otázek – zejména navazujících – souvisel s vyšším hodnocením sympatií; mechanismem byla vnímaná responsiveness (naslouchání, porozumění, zájem). V seznamovacích rozhovorech souvisel s vyšší pravděpodobností druhé schůzky.",
+      "counter": "Korelace, ne kauzalita: sympatický člověk může dostat víc prostoru a jeho otázky pak působí lépe. Studie navíc měřila krátké rozhovory mezi cizími lidmi s jasným cílem – vztah, ne spolupráci nebo konflikt.",
+      "practice": "Místo otázky, která získá informaci, polož navazující: „co tě na tom baví“, „co je na tom nejtěžší“.",
+      "test": "Nahraj si (se souhlasem) jeden rozhovor a spočítej, kolik tvých otázek navazovalo na to, co druhý právě řekl.",
+      "tags": [
+        "otázky",
+        "sympatie",
+        "rozhovor"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c16b"
+    },
+    {
+      "id": "c78",
+      "grade": "B",
+      "part": "4",
+      "statement": "Člověk, který v rozhovoru naslouchá, si rozhovor užije víc než ten, kdo právě mluví o sobě.",
+      "evidence": "Sprecher a kol. (2012): neznámí účastníci sdíleli osobní informace, poté si vyměnili role. Po první části uváděli posluchači větší sympatie, blízkost a potěšení z rozhovoru než mluvčí; po výměně rolí se rozdíly zmenšily. Navazující výzkum (2013) ukázal, že střídání v osobním sdílení vede k větší blízkosti než jednostranné dlouhé sdílení.",
+      "counter": "Šlo o laboratorní rozhovory s předepsanou strukturou a tématy, mezi lidmi, kteří se vidí poprvé. V dlouhodobých vztazích a v rozhovorech, kde se řeší konflikt, se rozdíl nemusí objevit nebo se může obrátit.",
+      "practice": "Nebraň se sdílení. Naslouchání vytváří prostor pro blízkost, vzájemné sdílení z něj dělá vztah.",
+      "test": "Po rozhovoru si všimni, jestli ses taky něco řekl o sobě. Když ne, příště přidej jednu vlastní věc.",
+      "tags": [
+        "naslouchání",
+        "blízkost",
+        "vztah"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c16b"
+    },
+    {
+      "id": "c79",
+      "grade": "D",
+      "part": "4",
+      "statement": "Pravidlo, že dobrý komunikátor nechá druhého mluvit 80 % času, nemá jako univerzální pravidlo vědeckou oporu.",
+      "evidence": "Přehled Itzchakova a Bodieho (2026) vycházející z analýzy více než 250 000 obchodních rozhovorů: příznivěji vycházely interakce, kde posluchač smysluplně přispíval přibližně 40 % času – šlo o objasňující, reflektivní a rozvíjející reakce.",
+      "counter": "Data pocházejí z obchodního prostředí a nejde o experiment. Poměr 40 % nelze přenést na každý rozhovor – jinde může být optimální poměr jiný a nikdo ho pořádně nezměřil.",
+      "practice": "Nesleduj poměr. Sleduj, jestli tvoje reakce navazují na to, co druhý řekl, nebo na to, co chceš říct ty.",
+      "test": "Zkus jeden rozhovor, kde budeš vědomě přispívat – shrnutí, doplňující otázka, vlastní zkušenost – a porovnej, jaký z toho máš pocit oproti čistému mlčení.",
+      "tags": [
+        "naslouchání",
+        "pravidlo-80-20",
+        "mýtus"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c16b"
+    },
+    {
+      "id": "c80",
+      "grade": "B",
+      "part": "4",
+      "statement": "Pocit, že mě někdo skutečně vyslyšel, zvyšuje ochotu přehodnotit vlastní názor.",
+      "evidence": "Weinsteinová a kol. (2022): přehled, podle kterého kvalitní naslouchání podporuje autonomii a sounáležitost, snižuje obranné reakce a usnadňuje obtížné rozhovory. Navazující přehled (2023) k tomu dodává, že pocit vyslyšení zvyšuje psychologické bezpečí a ochotu k sebereflexi, což vede k méně vyhroceným postojům.",
+      "counter": "Jde o přehledy, ne o jednu velkou experimentální studii; měření „pociťovaného vyslyšení“ je subjektivní a výsledky závisí na tom, kdo hodnotí změnu postoje. Efekt nemusí platit u témat spojených s identitou.",
+      "practice": "Když chceš někoho přesvědčit, zkus ho nejdřív slyšet. Ne jako taktiku – protože bez toho nemáš co přesvědčovat.",
+      "test": "Vzpomeň si na situaci, kdy jsi někoho přesvědčil. Byl to argument, nebo to, že se cítil vyslyšený?",
+      "tags": [
+        "naslouchání",
+        "postoje",
+        "změna"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c16b"
+    },
+    {
+      "id": "c81",
+      "grade": "B",
+      "part": "4",
+      "statement": "Kolektivní inteligence skupiny není vysvětlitelná průměrnou inteligencí jejích členů a souvisí s rovnoměrnějším rozdělením prostoru pro mluvení.",
+      "evidence": "Woolleyová a kol. (2010, Science): dvě studie, 699 lidí, skupiny o dvou až pěti členech. Faktor kolektivní inteligence predikoval výkon v různých úkolech a souvisel se sociální citlivostí a s rovnoměrností v rozdělení času na mluvení. Metaanalýza 150 studií (9 702 týmů) navíc ukázala, že s výkonem souvisí víc kvalita komunikace než její frekvence.",
+      "counter": "Malé skupiny v laboratoři, krátké úkoly. Přenesení na velké organizace a dlouhodobé projekty je extrapolace; rovnoměrnost mluvení může být důsledek jiných faktorů (např. psychologického bezpečí), ne jejich příčina.",
+      "practice": "Ve schůzce si všimni, kdo mluví a kdo ne. Ne abys to vyrovnal – abys věděl, čí informace se ztrácí.",
+      "test": "Na konci příští porady zkus napsat, kdo mluvil nejvíc a jestli jeho podíl odpovídal jeho informacím.",
+      "tags": [
+        "skupina",
+        "kolektivní-inteligence",
+        "komunikace"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c16b"
     }
   ]
 }

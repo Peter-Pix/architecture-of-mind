@@ -121,7 +121,7 @@ Pojmenování dělá jednu věc, kterou žádný argument neumí: **snižuje tep
 
 A jedna věc, která se neobejde: **když to nepomůže do dvou minut, odejdi z místnosti.** Ne jako trest. Jako věta „teď to nemá smysl, vraťme se k tomu za hodinu, protože chci to s tebou vyřešit, ne vyhrát“. Ta věta musí být řečená dřív, než práskneš dveřmi. Když práskneš dveřmi, je to útěk.
 
-## Jak poznáš, že to funguje
+## Jak poznáš, že to funguje## Jak poznáš, že to funguje
 
 Ne podle výsledku. Podle toho, jestli jsi to řekl.
 
