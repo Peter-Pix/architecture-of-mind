@@ -16,6 +16,8 @@ Pak jsem ty stopky ukázal. A zeptal jsem se ho, co právě dělá. Tři a půl 
 
 To není o lenosti. To je mnohem zajímavější: **čím blíž je věc k jádru toho, kým jsme, tím víc se jí bráníme.** Cvičení před zrcadlem není těžké. Je nepříjemné, protože se při něm vidíš.
 
+Zrcadlo má v téhle knize dvě úlohy a je fér je oddělit. Tahle kapitola je o té první: **zrcadlo jako zpětná vazba** – uvidíš, jak doopravdy působíš, místo abys spoléhal na to, jak si svůj projev představuješ. Ta druhá je zajímavější a má vlastní kapitolu: zrcadlo jako nástroj odstupu od vlastního problému.
+
 ## Co to vlastně je
 
 Komunikace není jen přenos informace. Je to projekce vnitřního světa navenek – a to jediné, co z tebe ostatní mají. Tvůj vnitřní svět nevidí. Vidí tvůj obličej, slyší tvůj hlas, cítí tvůj dotek, čtou tvoje věty. To je celý kanál.
@@ -23,48 +25,6 @@ Komunikace není jen přenos informace. Je to projekce vnitřního světa navene
 Když ten kanál šumí, tak to, co máš uvnitř, se k druhému nedostane. A ty pak máš pocit, že tě nikdo nechápe – a máš pravdu, protože to, co jsi vyslal, bylo něco jiného než to, co jsi myslel.
 
 Zrcadlo je jediný nástroj, který ten šum ukáže. Ne vrátí ti zpětnou vazbu od lidí, kteří se bojí říct pravdu. Ne předvede ti tvoji verzi, kterou máš v hlavě. Ukáže ti to, co fakt posíláš.
-
-## Zrcadlo, které mi zachránilo práci
-
-Jednou jsem to zrcadlo nepostavil kvůli tréninku. Postavil jsem ho, protože jsem se nemohl pohnout.
-
-Měl jsem období deprese. Dělal jsem weby – design a nasazování – a na to se musí myslet. Jenže mi hlavou běhaly myšlenky, které myšlení nedovolily. Hodiny a hodiny, dny a dny jsem koukal do zdi. Věděl jsem, že nic nemá cenu, a ta věta nebyla názor. Byla to pozice, ze které se nic nedělá.
-
-Běžný psycholog mi podle mě nepomůže a psychiatr by mi napsal prášky, které to jen oddálí. To není rozsudek nad oběma profesemi – je to popis toho, co jsem si tehdy myslel a co mě vedlo k tomu, že jsem to zkusil sám.
-
-Vzal jsem velké zrcadlo a dal ho na psací stůl. Tak, abych se viděl pořád. Pracovní plocha, počítač, poznámky – a mezi tím mnou a mnou sklo.
-
-A pak jsem udělal jednu věc, která celou tuhle kapitolu drží: **přestal jsem o sobě mluvit jako o sobě.** Začal jsem se ptát toho člověka v zrcadle, jako by to bylo moje alternativní já. Někdo z jiné dimenze, kdo tam sedí a nic nedělá.
-
-Najednou jsem k němu měl jiný vztah. Ne lítost. **Chuť mu poradit.** Viděl jsem, jak tam sedí, v jaké pozici, s jakým výrazem – a věděl jsem, že když tam takhle bude sedět celý den, nebude mít nic hotové a ten jeho smutek se jen prohloubí.
-
-Zeptal jsem se ho, co mu je. Nemluvil.
-
-Zeptal jsem se znovu. Odsekl – takovou tu povrchní odpověď, kterou dá každý v podobné náladě.
-
-Tak jsem se ptal dál, dokud mi neřekl pravdu. A povídali jsme si o tom, že ho tam vidím zklesle, ale že když nezačne něco dělat, nepohne se z místa a bude jen prodlužovat to, co ho bolí.
-
-Pomohlo to. Ne jako zázrak. Jako to, že se člověk dokáže přesvědčit, když na sebe mluví z odstupu.
-
-Byl to jeden z nejintenzivnějších, nejděsivějších a nejvíc fascinujících momentů mého života. Řekl jsem to jen hrstce lidí. A teď to píšu tady, protože to je přesně ta věc, kterou tahle kniha popisuje z druhé strany: **správně zformulovaná myšlenka je první jiskra akce.** Ne že by myšlenka změnila svět. Změnila to, co jsem v tom zrcadle viděl – a to změnilo to, co jsem udělal.
-
-### Proč to funguje, když to funguje
-
-Pramen té terapie byl jednodušší než zrcadlo. **Všichni umíme poradit ostatním. Málokdo umí poradit sám sobě.**
-
-To není náhoda, kterou si vymýšlím, abych to vysvětlil. Je to pozorovatelný rozdíl. Když radíš někomu jinému, použiješ logiku. Nejsi emočně vázaný na to, co se stalo, a proto dokážeš sestavit plán, jak z toho ven. Když jsi to ty, emoce jdou první a logika dostane slovo až ve chvíli, kdy je rozhodnuto.
-
-Proto jsem nebyl já. Bylo to moje alternativní já z jiné dimenze. Ne jako metafora pro efekt – **jako pracovní pozice.** Já jsem mu radil. Jemu to šlo. Mně to nešlo, protože mně v tom bránila lítost, která při pohledu na jiného člověka nepřijde.
-
-A jedna věc, kvůli které to není trik: **ta rada musí být doopravdy rada.** Když si řekneš „co bych poradil sobě“, nefunguje to, protože jsi pořád ty. Když se zeptáš jako na cizího člověka, kterého vidíš sedět na židli, otázka se změní: ne „proč mi to nejde“, ale „co s tím ten člověk má udělat“.
-
-Když jsi uvnitř problému, nemáš odstup. Vidíš ho zevnitř a zevnitř vypadá jako **pravda o světě**. „Nic nemá cenu“ není myšlenka, kterou máš – je to vlastnost vesmíru.
-
-Odstup je jediná věc, která z „pravdy o světě“ udělá zase myšlenku. A zrcadlo ho dává fyzicky: vidíš člověka, ne sebe.
-
-Tomuhle se ve výzkumu regulace emocí říká **sebe-distance** (self-distancing, Ethan Kross a kol.). Když se lidé ptají sami sebe „co bych poradil někomu jinému v téhle situaci?“ nebo mluví o sobě ve druhé osobě, snižuje se jejich emoční reakce a roste schopnost uvažovat. Není to terapie. Je to změna úhlu pohledu, která se dá udělat za třicet vteřin.
-
-A jedna věc, kterou zrcadlo ukázalo a která platí i pro komunikaci: **to, co vysíláš, není to, co máš uvnitř.** Já jsem tam viděl zkleslého člověka. Uvnitř jsem byl v beznaději, ale ta beznaděj nevypadala jako beznaděj – vypadala jako odevzdanost a ta vypadala jako lenost. Kdybych to neviděl, hodnotil bych sám sebe za lenost.
 
 ## Sedm věcí, které zrcadlo odhalí
 
@@ -126,13 +86,9 @@ O rok později povýšení dostal. Ne kvůli jedné větě. Kvůli tomu, že př
 
 **Budeš to dělat u zrcadla v koupelně ve tři ráno.** Dělej to večer, ve stoje, oblečený. Kontext dělá hodně.
 
-**A u té zrcadlové terapie jedna navíc:** budeš se litovat. To je ten rozdíl mezi radou a sebelítostí, a poznáš ho snadno – **rada obsahuje krok, lítost ne.** Když z toho rozhovoru nevyleze nic, co bys udělal, nebyl to rozhovor s alternativním já. Byl jsi to ty a hledal jsi důvod, proč to nejde.
-
 ## Co je na tom slabé
 
 Abych byl poctivý: že trénink před zrcadlem zlepší komunikaci, je zkušenost, ne prokázaný fakt se stupněm A.
-
-A druhá hranice, důležitější: **zrcadlo není léčba deprese.** Mně pomohlo, ale byl to jeden moment v jednom období a měl jsem k němu důvod, který většina lidí nemá – věděl jsem, co dělám, a věděl jsem, proč. Kdyby to nevyšlo do pár dní, šel bych k odborníkovi. To, že jsem to zkusil sám, nebylo rozhodnutí, které bych doporučil každému. Byla to moje situace a moje volba.
 
 Přímých studií na tuhle konkrétní techniku je málo a většina toho, co se cituje, se týká nácviku prezentace a nahrávání sebe sama. Funguje to v praxi, ale nedělejme z toho zákon.
 

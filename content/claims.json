@@ -1363,9 +1363,9 @@
       "id": "c70",
       "grade": "A",
       "part": "4",
-      "statement": "Zaujetí odstupu od vlastní situace (self-distancing) snižuje emoční reakci a zlepšuje schopnost uvažovat.",
-      "evidence": "Kross a kol. (2014, J Exp Psychol Gen, série experimentů): účastníci, kteří o sobě uvažovali ve druhé osobě nebo jako o druhém člověku, vykazovali nižší emoční vzrušení, lepší výkon v zátěžovém úkolu a méně ruminace než ti, kteří užívali první osobu. Přehledové práce (Kross a Ayduk) popisují mechanismus: distancování snižuje zahlcení autobiografickým detailem a umožňuje reinterpretaci.",
-      "counter": "Efekty jsou spolehlivé v laboratoři s krátkým odstupem, ale přenos do každodenního života a dlouhodobé udržení jsou slaběji doložené. U lidí s těžkou depresí samo distancování nestačí a může být vnímáno jako nedostupné.",
+      "statement": "Lidé uvažují o problémech druhých lidí moudřeji než o vlastních (Solomonův paradox) a instrukce zaujmout odstup tento rozdíl smazává.",
+      "evidence": "Grossmann a Kross (2014, Psychological Science): tři experimenty, 693 účastníků. Účastníci uvažovali o cizích problémy s vyšší mírou moudrosti (uznávání hranic vlastního poznání, hledání kompromisu) než o svých vlastních. Když dostali instrukci podívat se na vlastní problém z odstupu (self-distancing), rozdíl mezi oběma podmínkami zmizel.",
+      "counter": "Laboratorní úlohy měří uvažování o hypotetických dilematech, ne změnu chování v reálné krizi. Přenos do každodenního života a dlouhodobé udržení efektu jsou doloženy slaběji; u lidí s těžkou depresí samo distancování nestačí.",
       "practice": "Když jsi v problému, řekni o sobě ve druhé osobě: „co bych poradil člověku, který právě zažívá tohle?“",
       "test": "Týden si u tří situací zapiš, co jsi si řekl v první osobě, a pak co v druhé. Porovnej, které z toho vedlo k nějakému kroku.",
       "tags": [
@@ -1376,7 +1376,7 @@
       "sources": [
         "s12"
       ],
-      "chapter": "c14"
+      "chapter": "c14b"
     },
     {
       "id": "c71",
@@ -1397,6 +1397,25 @@
         "s12"
       ],
       "chapter": "c14"
+    },
+    {
+      "id": "c72",
+      "grade": "C",
+      "part": "4",
+      "statement": "Pohled do zrcadla spojený se soucitným vnitřním dialogem může zmírnit emoční reakci.",
+      "evidence": "Menší experiment (86 účastníků): lidé, kteří při pohledu na sebe opakovali uklidňující věty, které by řekli blízkému příteli, vykazovali příznivější výsledky v uklidnění emocí než srovnávací skupiny.",
+      "counter": "Jedna malá studie, krátkodobé měření a žádná replikace v této podobě. Zrcadlo v ní bylo jen kulisa pro soucitnou vnitřní řeč – nelze z toho oddělit, kolik udělalo zrcadlo a kolik ten dialog.",
+      "practice": "Když se díváš do zrcadla, mluv s sebou jako s člověkem, kterému chceš pomoct. Ne jako s případem, který máš uzavřít.",
+      "test": "Týden si po ranním pohledu do zrcadla zapiš jednu větu, kterou jsi si řekl. Sleduj, jestli je to pokyn, nebo výčitka.",
+      "tags": [
+        "zrcadlo",
+        "soucit",
+        "emoce"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c14b"
     }
   ]
 }
