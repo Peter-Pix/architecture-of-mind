@@ -1472,7 +1472,7 @@
       "sources": [
         "s12"
       ],
-      "chapter": "c08"
+      "chapter": "c8"
     },
     {
       "id": "c76",
@@ -1911,7 +1911,7 @@
       "sources": [
         "s12"
       ],
-      "chapter": "c01"
+      "chapter": "c1"
     },
     {
       "id": "c99",
@@ -1930,7 +1930,7 @@
       "sources": [
         "s12"
       ],
-      "chapter": "c01"
+      "chapter": "c1"
     },
     {
       "id": "c100",
@@ -1949,7 +1949,7 @@
       "sources": [
         "s12"
       ],
-      "chapter": "c01"
+      "chapter": "c1"
     },
     {
       "id": "c101",
@@ -1968,7 +1968,123 @@
       "sources": [
         "s12"
       ],
-      "chapter": "c01"
+      "chapter": "c1"
+    },
+    {
+      "id": "c102",
+      "grade": "B",
+      "part": "1",
+      "statement": "Myšlenka není stav, který přiletí a odletí – je to proces, který spotřebovává zdroje a zanechává po sobě změnu v tom, jak snadno ta samá myšlenka přijde příště.",
+      "evidence": "Metafora „obláček“ je v rozporu s tím, co je o myšlení měřeno. Vybavení vzpomínky je rekonstrukce, ne přehrávka (Bartlett 1932; Loftus 1975 – informace po události mění zapamatované). Mentální námaha je fyziologicky drahá a její dostupnost kolísá (Baumeister a kol. 1998, i když efekt vyčerpání je v replikacích slabší). Opakované vybavení zlepšuje budoucí vybavení – testing effect (Roediger a Karpicke 2006).",
+      "counter": "„Proces, který zanechává změnu“ je popis plasticity, ale ne každá myšlenka po sobě nechává změnu. Většina myšlenek projde bez stopy. Tvrzení je pravdivé pro opakované a emočně nabité myšlenky, ne pro myšlenky obecně – v textu je proto potřeba držet slovo „opakovaně“.",
+      "practice": "Když chceš, aby ti nějaká myšlenka přišla častěji, nečekej, až přijde. Vybav si ji. Každé vybavení je trénink.",
+      "test": "Vzpomeň si na větu, kterou si říkáš poslední rok. Zkus si vzpomenout, kdy přišla poprvé. Pokud si nevzpomeneš, je to známka opakování, ne síly.",
+      "tags": [
+        "mysleni",
+        "plasticita",
+        "pamet"
+      ],
+      "sources": [
+        "s19",
+        "s20"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c103",
+      "grade": "B",
+      "part": "1",
+      "statement": "Opakování v konkrétním kontextu je silnější než intenzita jednoho zážitku, protože návyk se spouští kontextem, ne cílem.",
+      "evidence": "Návyk jako automatická reakce na kontext: Wood a Neal (2007) – rozhoduje stabilní spouštěč, ne motivace. Metaanalýza 88 studií (Lally a kol. 2010) ukázala medián 66 dní k automatizaci, s rozpětím 18–254 dní. Frekvence v konzistentním kontextu předpovídá automatizaci lépe než velikost odměny.",
+      "counter": "Intenzita není zanedbatelná – jeden silný averzivní zážitek dokáže vytvořit fobii za jedno opakování (jednokrokové učení strachem). Tvrzení „pět set malých porazí jeden velký“ platí pro dovednosti a zvyky, ne pro emoční traumata, kde je to obráceně.",
+      "practice": "Když chceš změnit návyk, nezměň odhodlání. Změň místo, čas nebo člověka, se kterým to děláš.",
+      "test": "Vyber si jeden návyk a zkus si vzpomenout, kde se spouští. Když si nedokážeš vybavit místo ani čas, není to návyk – je to rozhodnutí, které děláš pokaždé znovu.",
+      "tags": [
+        "navyk",
+        "kontext",
+        "frekvence"
+      ],
+      "sources": [
+        "s21"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c104",
+      "grade": "C",
+      "part": "1",
+      "statement": "Zákaz („tuhle větu si už neříkej“) je slabší nástroj než náhrada, protože hlava pracuje s obsahem výroku, ne s jeho záporem.",
+      "evidence": "Ironic process theory (Wegner a kol. 1987): snaha potlačit myšlenku zvyšuje její výskyt, hlavně pod kognitivní zátěží. V praxi se proto v terapii pracuje s reformulací a s náhradním chováním, ne se zákazem. Metaanalýza potlačování myšlenek (Wang a kol. 2020) ukazuje, že efekt je menší, než se myslelo – ale směr zůstává.",
+      "counter": "Wegnerův efekt bílého medvěda byl v replikacích slabší a v některých nevyšel. „Hlava neumí negaci“ je navíc zjednodušení – rozumí jí, jen ji nedokáže použít jako instrukci pro automatické chování. Náhrada je lepší hlavně proto, že dává něco k práci, ne proto, že by negace byla nečitelná.",
+      "practice": "Když si chceš něco zakázat, napiš místo zákazu větu, kterou si řekneš v tu chvíli. Konkrétní, v přítomném čase, bez „ne“.",
+      "test": "Zkus si minutu zakazovat myšlenku na kávu. Pak si ji minutu jen všímej. Rozdíl v tom, kolikrát přišla, je odpověď.",
+      "tags": [
+        "potlacovani",
+        "reformulace",
+        "wegner"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c105",
+      "grade": "D",
+      "part": "1",
+      "statement": "Lidské myšlení je opakovatelné natolik, že metafora „kód“ je užitečná – ale jen jako popis pravidelnosti, ne jako popis přepisovatelnosti.",
+      "evidence": "Metafora kódu pochází z NLP (Bandler a Grinder, 70. léta) a NLP jako teorie nebylo potvrzeno: přehledy (Witkowski 2010; Sturt a kol. 2012) nenašly důkazy pro centrální tvrzení o reprezentačních systémech a očních pohybech. Co funguje – práce s vnitřním obrazem, formulací, pozorností – funguje z důvodů, které popisuje kognitivní psychologie, ne NLP.",
+      "counter": "Metafora kódu není teorií, proti které by se dalo testovat – je to jazyk. Její obhajoba není v důkazech, ale v tom, že nutí člověka hledat pravidla tam, kde vidí chaos. Slabina je v tom, že z ní lidé odvozují rychlost přepisu, kterou realita nedodá.",
+      "practice": "Používej metaforu kódu, když hledáš, co se opakuje. Nepoužívej ji, když plánuješ, jak rychle to zmizí.",
+      "test": "Najdi jednu větu, kterou si říkáš, a zkus ji napsat jako pravidlo: „když se stane X, řeknu si Y“. Když to nejde, není to program – je to nálada.",
+      "tags": [
+        "nlp",
+        "metafora",
+        "kritika"
+      ],
+      "sources": [
+        "s11"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c106",
+      "grade": "C",
+      "part": "1",
+      "statement": "Když někomu něco říkáš, předáváš data, která si on dekóduje vlastní knihovnou. Nedorozumění je proto norma, ne chyba komunikace.",
+      "evidence": "Kódování a dekódování v komunikaci je standardní model (Shannon a Weaver 1949 pro technický přenos; v sociální psychologii např. Sperber a Wilson 1986 – komunikace jako inference, ne přenos). Asymetrie je doložená: lidé systematicky přeceňují, jak dobře je druzí pochopili (Keysar a Henly 2002; „illusion of transparency“, Gilovich a kol. 1998).",
+      "counter": "Model „balíčku“ může vést k fatalismu – když je nedorozumění norma, proč se snažit mluvit přesně? Protiargument: míra nedorozumění je ovlivnitelná, ne daná. Empiricky je hlavní příčinou nedorozumění chybějící kontext, ne odlišný dekodér, a kontext se dodat dá.",
+      "practice": "Když ti někdo nerozumí, neopakuj to samé nahlas. Dodej kontext, který jsi vynechal, protože tobě připadal samozřejmý.",
+      "test": "Řekni jednomu člověku něco, co považuješ za jasné, a nech ho to zopakovat vlastními slovy. Rozdíl mezi tím, co jsi řekl, a co slyšel, je tvoje slepé místo.",
+      "tags": [
+        "komunikace",
+        "nedorozumeni",
+        "dekoder"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c107",
+      "grade": "E",
+      "part": "1",
+      "statement": "Když člověk tráví hodně času s druhým, mění se jeho chování – a část té změny je neúmyslná a nepovědomá.",
+      "evidence": "Sociální nákaza je doložená u nálady, stravování, kouření i osamělosti (Christakis a Fowler 2007 – síťový efekt u kouření; Cacioppo a kol. 2009). Přenos je statisticky pozorovatelný na populační úrovni.",
+      "counter": "Uvedené síťové studie byly metodologicky kritizovány (homofilie vs. vliv se nedá snadno oddělit; Cohen-Cole a Fletcher 2008 ukázali, že stejné metody najdou „nákazu“ i u akné a výšky). Přímý vliv jednoho člověka na druhého v přirozeném prostředí je proto slaběji doložený, než se v populárních knihách tvrdí.",
+      "practice": "Když chceš změnit svoje chování, podívej se, s kým trávíš čas. Ne jako moralizování – jako nastavení prostředí.",
+      "test": "Napiš si tři lidi, se kterými jsi mluvil tento týden nejvíc. U každého jednu věc, kterou děláš jako oni. Když nic nenajdeš, pravděpodobně ji nevidíš, protože je to norma.",
+      "tags": [
+        "socialni-vliv",
+        "nakaza",
+        "sit"
+      ],
+      "sources": [
+        "s12",
+        "s07"
+      ],
+      "chapter": "c2"
     }
   ]
 }

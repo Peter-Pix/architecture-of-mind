@@ -14,7 +14,7 @@ Když se řekne „myšlenka“, většina lidí si představí obláček. Něco
 
 Jenže myšlenka není obláček. Myšlenka je práce.
 
-Když si na něco vzpomeneš, tvůj mozek při tom spotřebovává energii. Když se soustředíš, spotřebovává víc. Když se učíš nový pohyb, staví si na to dráhu – a ta dráha tam zůstane.
+Když si na něco vzpomeneš, mozek při tom spotřebovává energii. Když se soustředíš, spotřebovává víc. Když se učíš nový pohyb, staví si na to dráhu – a ta dráha tam zůstane.
 
 Celý mozek jede na zhruba dvacet wattů. To je žárovka.
 
@@ -28,7 +28,7 @@ Kdyby byla myšlenka obláček, nemělo by smysl s ní pracovat. Obláček nemá
 
 Jenže myšlenka **má podobu**. Má místo, kde vzniká. Má cestu, kterou jde. Má rychlost, kterou to zvládne. A hlavně: když ji použiješ stokrát, ta cesta se rozšíří – a příště to půjde samo.
 
-Tomu se v neurovědě říká plasticita. Já tomu říkám vyšlapaná pěšina, protože to je přesnější pro to, co s tím člověk dělá.
+V neurovědě se tomu říká plasticita. Já tomu říkám vyšlapaná pěšina, protože to je přesnější pro to, co s tím člověk dělá.
 
 Když jdeš lesem pořád stejnou cestou, za rok je z ní pěšina. Za deset let silnice. Ne proto, že bys ji plánoval. Proto, že jsi po ní chodil.
 
@@ -48,19 +48,19 @@ To nevidět je důvod, proč na to většina lidí rezignuje. Ne že by to nefun
 
 ## Tři důsledky, které z toho plynou
 
-**Za prvé: nemůžeš se odnaučit. Můžeš se jen přeučit.**
+**Nemůžeš se odnaučit. Můžeš se jen přeučit.**
 
 Mozek nemá tlačítko smazat. Když se přestaneš věnovat staré dráze, zaroste – ale nezmizí. Proto se ta věta, kterou jsi slýchal v deseti, vrátí ve čtyřiceti ve chvíli, kdy jsi unavený a něco se nepovede.
 
 Není to regrese. Je to stará cesta, která je pořád sjízdná. Nic víc.
 
-**Za druhé: rozhoduje frekvence, ne síla.**
+**Rozhoduje frekvence, ne síla.**
 
 Jeden velký zážitek změní méně než pět set malých. Proto lidi, kteří zažili něco obrovského, často skončí tam, kde byli – protože se vrátili do svého denního provozu a ten je táhne silou tisíce opakování.
 
-**Za třetí: forma je důležitější než obsah.**
+**Forma je důležitější než obsah.**
 
-Nejde o to, co si myslíš. Jde o to, jak to říkáš – protože forma rozhoduje o tom, jestli to hlava přijme jako pracovní zadání, nebo jako útok na sebe.
+Nejde o to, co si myslíš. Jde o to, jak to říkáš – protože forma rozhoduje o tom, jestli to hlava vezme jako pracovní zadání, nebo jako útok na sebe.
 
 ## Postup: jak s tím pracovat
 
@@ -68,7 +68,7 @@ Nejde o to, co si myslíš. Jde o to, jak to říkáš – protože forma rozhod
 Ne pět. Jednu. Tu, kterou si o sobě říkáš nejčastěji. Když nevíš, jdi na to nepřímo: co bys řekl nahlas, kdyby se ti něco nepovedlo a nikdo tě neslyšel? To je ta věta.
 
 **2. Najdi spouštěč.**
-Kdy se ta věta objeví? Po chybě. Před telefonem. Ráno. Když se někdo ozve špatným tónem. Větu zná skoro každý. Spouštěč ne. – a proto s ní neumí pracovat. Spouštěč je místo, kde se to rozhoduje.
+Kdy se ta věta objeví? Po chybě. Před telefonem. Ráno. Když se někdo ozve špatným tónem. Větu zná skoro každý. Spouštěč ne. A spouštěč je přesně to místo, kde se to rozhoduje.
 
 **3. Postav konkurenční cestu, ne zeď.**
 Tady se to nejvíc pokazí. „Už si to nebudu říkat“ nefunguje, protože hlava neumí pracovat s negací. Když ti řeknu „nemysli na bílého medvěda“, budeš na něj myslet celý den.
@@ -78,7 +78,7 @@ Místo „jsem na to blbej“ → „ještě jsem to nezkoušel jinak“.
 Místo „nikdy to nevydržím“ → „vydržel jsem to tři dny, takže vím, že to jde“.
 
 **4. Trénuj to tam, kde to potřebuješ.**
-Ne v klidu na gauči. V situaci, kde se ta věta objevuje. Když ji dokážeš nahradit jen v meditaci, v provozu ji nenahradíš. Trénink musí být ve špinavém prostředí.
+Ne v klidu na gauči. V situaci, kde se ta věta objevuje. Když ji nahradíš jen v meditaci, v provozu ji nenahradíš. Trénink musí být ve špinavém prostředí.
 
 **5. Počítej s tím, že to půjde pomalu – a měř to.**
 Nepoznáš to podle toho, že se přestaneš cítit blbě. Poznáš to podle toho, že cesta od spouštěče k reakci bude kratší. Ne že zmizí. Že ji zvládneš dřív.
@@ -101,7 +101,7 @@ To je celé. Žádné velké prozření. Jeden zápis, který se musel aktualizo
 
 ## Kde se to pokazí
 
-**Bojuješ se starou větou místo abys stavěl novou.** Každá minuta strávená tím, že se přesvědčuješ, že stará věta není pravda, je minuta, kdy jsi nedal hlavě nic jiného na práci. Nehádej se s ní. Přejdi.
+**Bojuješ se starou větou, místo abys stavěl novou.** Každá minuta, kdy se přesvědčuješ, že stará věta není pravda, je minuta, kdy jsi nedal hlavě nic jiného na práci. Nehádej se s ní. Přejdi.
 
 **Chceš to hned.** První týden se nestane nic a ty to vzdáš. To není selhání metody. To je to, jak učení vypadá. Změna se neprojeví v pocitu, ale v čase – a ten se měří po měsících.
 
@@ -175,7 +175,7 @@ Rozdíl mezi programem v počítači a programem v hlavě je v tom, kdo ho spou�
 
 Počítačový program spustíš. Program v hlavě se spustí sám – a obvykle dřív, než si všimneš, že běží. Když ti někdo řekne něco, co tě urazí, nevybíráš si reakci. Ta reakce je už vybraná.
 
-Tomu se v knize věnuje kapitola o vnitřním dialogu. Tady stačí jedna věc: **program, který nevidíš, nemůžeš přepsat.** Ne proto, že bys byl slabý. Proto, že přepisovat se dá jen to, co je na obrazovce.
+Tomu se věnuje kapitola o vnitřním dialogu. Tady stačí jedna věc: **program, který nevidíš, nemůžeš přepsat.** Ne proto, že bys byl slabý. Proto, že přepisovat se dá jen to, co je na obrazovce.
 
 Takže první krok není změna. První krok je **vidět ten řádek.**
 
@@ -213,7 +213,7 @@ Z toho plyne něco, co se v komunikaci často přehlíží: **když ti někdo ne
 
 A druhá, méně příjemná část: **když máš kolem sebe člověka, se kterým trávíš hodně času, jeho program se mění.** Ne metaforicky. Tím, co mu říkáš, jak se chováš, co očekáváš. Můžeš mu spustit program, který ho posílí – nebo program, který ho bude držet na místě. Většina z toho se děje bez záměru.
 
-Jak přesně se ten balíček zkreslí cestou a co s tím jde dělat, je v kapitole o enkodéru a dekodéru. Tady jde jen o to, že ta asymetrie existuje a že není chyba – je to norma.
+Jak přesně se ten balíček zkreslí cestou a co s tím jde dělat, je na jiném místě. Tady jde jen o to, že ta asymetrie existuje a že není chyba – je to norma.
 
 Tohle je jediné místo v knížce, kde dávám takhle silnou větu: **nemáš právo programovat lidi, kteří o to nestojí.** Ani dobře, ani z lásky. To, že to jde, není argument pro to, že se to má dělat.
 
@@ -230,6 +230,18 @@ A teď ta věta, kterou jsi možná slyšel: **„Nejsou limity, jsou jen limitu
 Není to pravda. Limity existují a jsou tvrdé: čas, peníze, zdraví, talent, situace. Kdo tuhle větu cituje, většinou neřeší limity zvenku. Řeší limity, které si postavili sami – a to je jiná práce.
 
 Takže to řeknu takhle: **většina limitů, které ti stojí v cestě, je v hlavě. Ne všechny. A rozhodnout, které jsou které, je celá ta práce.**
+
+## Co je na tom slabé
+
+Předchozích pár stránek znělo sebevědomě. Takže teď to, co na tom celém drhne – a co bych měl napsat sám, dřív než mi to řekne někdo jinej.
+
+**Metafora pěšiny je moc pěkná a ne úplně přesná.** Pěšina zarůstá, když po ní nechodíš. Synapse nezarůstá – ta zůstane a jen ztrácí váhu proti konkurenci. Rozdíl je v tom, že pěšina je jedna a spojení jsou tisíce. Mozek není les, kde vede jedna cesta. Je to les, kde se jich vždycky prošlape několik a rozhoduje to, která je zrovna nejrychlejší.
+
+**Nevím, jak velká část změny je z toho, že člověk něco dělá, a kolik z toho, že o tom mluví.** Většina lidí, kteří si přečetli knihu o návycích a začali to zkoušet, zároveň o tom mluvili. Oddělit tyhle dvě věci by šlo jen experimentem, který jsem neudělal. U sebe to mám tak, že mi víc pomohlo mluvit o tom než to dělat – a to je zpráva o mně, ne o metodě.
+
+**A ta největší: celá ta představa je pohodlnější, než by měla být.** „Mám vyšlapanou starou cestu“ je útěcha. Vysvětluje, proč se vracím k věcem, které už nechci dělat. Jenže stejně dobře to může být výmluva, proč si je dál dělám. Kdybych napsal, že se to pozná podle toho, jak silně to cítíš, lhal bych – pocit je to, co tu výmluvu vyrábí.
+
+Prakticky to znamená jediné: **nepoznáš to zevnitř.** Poznáš to podle toho, co jsi udělal, jak dlouho a kolikrát. Zbytek je příběh.
 
 ## Dvě věci, které tomu lidé nevěří
 
