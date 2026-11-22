@@ -1893,6 +1893,82 @@
         "s12"
       ],
       "chapter": "c15"
+    },
+    {
+      "id": "c98",
+      "grade": "C",
+      "part": "1",
+      "statement": "Opakovaná činnost zpevňuje nervovou dráhu, takže stejné jednání je příště pravděpodobnější – i když o tom člověk nerozhoduje vědomě.",
+      "evidence": "Hebbovo učení (1949): synapse, které se aktivují společně, se posilují. Experimentálně doloženo na úrovni buněk i chování; v návycích popsáno jako postupné snižování potřeby vědomé kontroly (Wood a Neal 2007 – návyk jako automatická reakce na kontext).",
+      "counter": "„Dráha je hlubší“ je metafora, ne měření. Hebbovo učení vysvětluje posilování spojení, ale nepředpovídá, že se z toho stane zvyk – rozhoduje kontext a odměna. Plasticita je navíc konkurenční: nové učení staré dráhy oslabuje, ne že by jen přidávalo vrstvy.",
+      "practice": "Když chceš změnit směr, nezačínej velkým rozhodnutím. Změň jednu automatickou reakci, kterou děláš každý den.",
+      "test": "Všimni si jedné věci, kterou děláš, aniž bys o ní přemýšlel – a zkus si vzpomenout, kdy jsi ji dělal poprvé. Čím hůř si vzpomínáš, tím hlubší dráha.",
+      "tags": [
+        "návyk",
+        "plasticita",
+        "hebb"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c01"
+    },
+    {
+      "id": "c99",
+      "grade": "D",
+      "part": "1",
+      "statement": "Metafora „hlava je nástroj“ je pravdivá, ale neúplná: nástroj rozhoduje o zvládnutí toho, co se děje, ne o tom, co se bude dít.",
+      "evidence": "Rozlišení mezi kompetencí a výsledkem je v psychologii standardní (Bandura 1997 – self-efficacy ovlivňuje výkon, ne události; Rotter 1966 – místo kontroly). Metafora nástroje popisuje kompetenci; směr popisuje, kam kompetence míří.",
+      "counter": "Rozlišení je konceptuální, ne experimentální – nikdo nezměřil, že „směr“ je samostatná věc vedle kompetence. V praxi se obojí nedá oddělit: lepší nástroj mění i to, kam se díváš, protože víc věcí vidíš.",
+      "practice": "Když se něco nepovede, ptej se dvakrát: chyběl nástroj, nebo mířil špatným směrem? Většina lidí odpoví na první a druhou otázku nikdy nepoloží.",
+      "test": "Vzpomeň si na věc, kterou jsi dělal dobře a přesto to nedopadlo. To je směr, ne nástroj.",
+      "tags": [
+        "metafora",
+        "kompetence",
+        "směr"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c01"
+    },
+    {
+      "id": "c100",
+      "grade": "C",
+      "part": "1",
+      "statement": "Výkonný nástroj namířený špatným směrem škodí víc než slabý nástroj, protože člověk má větší jistotu, že dělá správnou věc.",
+      "evidence": "Výzkum nadměrné sebedůvěry (Kahneman a Tversky 1979; Dunning a Kruger 1999): vyšší kompetence v jedné oblasti zvyšuje ochotu spoléhat se na vlastní úsudek i v oblastech, kde chybí. V organizačním chování popsáno jako „eskalace závazku“ (Staw 1976) – schopní lidé déle setrvávají u špatné strategie, protože mají víc důvodů věřit, že to zvládnou.",
+      "counter": "Tvrzení „škodí víc“ je srovnání, které se těžko měří – nikdo nenaměřil, že slabý nástroj je bezpečnější. Navíc je to částečně tautologie: kdo má víc kompetence, má víc možností ublížit, ale taky víc možností to napravit.",
+      "practice": "Když se ti něco dlouho daří, jednou za čas zkontroluj směr, ne techniku. Technika se zlepšuje sama, směr ne.",
+      "test": "Zeptej se: kdy jsem naposledy změnil názor na to, kam jdu – ne jak to dělám?",
+      "tags": [
+        "sebedůvěra",
+        "směr",
+        "eskalace"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c01"
+    },
+    {
+      "id": "c101",
+      "grade": "B",
+      "part": "1",
+      "statement": "Výsledek tréninku se hodnotí hůř, protože se zlepšuje i měřidlo: člověk po měsících nevidí posun, protože zároveň roste schopnost rozpoznat chybu.",
+      "evidence": "Metakognice a monitoring učení (Bjork 1994 – desirable difficulties): subjektivní pocit pokroku je slabý prediktor skutečného pokroku; lidé hodnotí učení hůř, když je obtížnější. U dovedností s vnímáním kvality (hudba, psaní) roste současně produkce i schopnost ji posoudit.",
+      "counter": "U konkrétních dovedností to není změřeno tak, že by „měřidlo rostlo stejně rychle jako dovednost“. Je to plausibilní vysvětlení, ne zákon. Alternativa: lidé posun nevidí, protože nemají referenční bod – ne protože se měřidlo posunulo.",
+      "practice": "Neptej se, jak ti to jde. Zeptej se, jestli to, co jsi dělal první týden, poznáš jako špatné.",
+      "test": "Poslechni si nahrávku z prvního týdne. Když ti přijde špatná, posunul ses – i když ti ta dnešní přijde stejně špatná.",
+      "tags": [
+        "učení",
+        "metakognice",
+        "pokrok"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c01"
     }
   ]
 }

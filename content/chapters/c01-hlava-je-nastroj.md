@@ -30,6 +30,28 @@ A protože je to popis osoby, nepopisuje to jen jednu věc. Rozlije se to do vš
 
 Jednou větou: **mluvíme o hlavě, jako by to byl charakter. Je to orgán.**
 
+## Ale nástroj není celá věta
+
+Tady musím být přesný, protože na tomhle stojí celá kniha – a zároveň je to místo, kde by se ta metafora dala zneužít.
+
+Hlava je nástroj. To je pravda, kterou podepíšu. Ale **„je to nástroj“ není to, co tahle kniha tvrdí.** Je to jen první půlka.
+
+Kdyby šlo jen o nástroj, znamenalo by to: nauč se ho ovládat a budeš dobrý. Zlepšuj techniku, mazej chyby, zvyš výkon. A pak by platilo to, co si z toho lidi vezmou, když to slyší poprvé: **kdo to nedokáže, nemá dobrý nástroj.** Což je zase ta diagnóza, jen oblečená do techničtějšího slova.
+
+Druhá půlka je důležitější. Nástroj neurčuje, **kam jedeš.** Rozhoduje o tom, jak dobře zvládneš to, co se děje. Ale ne o tom, co se bude dít.
+
+Vezmi si kolo. Kolo je nástroj. Můžeš mít nejlepší kolo na světě a stejně do toho sloupku narazíš, protože se na něj celou dobu díváš. A můžeš mít kolo z bazaru a dojet, protože se díváš tam, kam chceš jet.
+
+**Rozdíl mezi nástrojem a směrem je celý rozdíl mezi touhle knihou a stovkou jiných.** Nástroj se dá nabrousit. Směr se dá otočit. A to druhé je to, co v rozhodující vteřině rozhoduje, protože nabroušený nástroj, který míří do zdi, ti nepomůže.
+
+Proč na tom trvám? Protože **nástroj má jednu morální past.** Když je hlava nástroj, pak ten, komu se něco nepovede, ten nástroj zanedbal. A to je nefér – protože polovina toho, co se ti v životě stane, s tvým nástrojem nemá co dělat. Druhá polovina ano a o té je tahle kniha.
+
+Takže to říkám rovnou a nikde jinde to nezamlčím: **hlava je nástroj, který neurčuje cíl.** Ne „nástroj, který tě dovede, kam chceš, když ho ovládneš“. Nástroj, který rozhoduje o tom, jakou máš v rozhodující vteřině po ruce variantu. To je všechno. A je to dost.
+
+A ještě jedna věc, kterou bych u té metafory nechal ležet: **nástroj se nedá používat správně nebo špatně.** Dá se s ním umět víc nebo míň. Kladívkem zatlučeš hřebík, zamícháš polívku, podložíš televizi, rozbiješ okno i spravíš židli. Žádné z toho není „správné použití kladívka“ – jen různé míry umění s ním.
+
+A ta míra umění se dá zvednout vždycky. Ne na maximum, tam se dostane jeden člověk na světě. Ale **líp než minulý týden** – to jde skoro pokaždé, skoro každému. To je celý slib téhle knihy a je menší, než se zdá.
+
 ## Tři věci, které hlava dělá pořád
 
 Nemusíš ji nastavovat, aby fungovala. Ona funguje už teď, ať seš kde seš. Jen si ji nikdo nenastavil záměrně.
@@ -45,6 +67,14 @@ A jedna věc, která z toho plyne a která je nepříjemná: **ty tři mechanism
 Proto se o nich nedá mluvit tak, že si je „uvědomíš“ a ony zmizí. Uvědomění je jen začátek – první den z pěti let. Ale bez něj ani ten první den nezačne.
 
 To nejsou schopnosti. To jsou mechanismy: filtr, výklad, smyčka. A každý z nich jde použít dvěma směry, proti sobě nebo pro sebe. Rozhoduje jen to, jestli ho používáš vědomě, nebo jestli se používá sám.
+
+**A tady je ta věc, kvůli které tahle kniha existuje.** Ty tři mechanismy nejsou neutrální. Pokaždé, když filtruješ, něco vypustíš a něco zdůrazníš – a to druhé pak vidíš častěji. Pokaždé, když něco vysvětlíš, vytvoříš příběh – a ten příběh pak ovlivní, co uděláš. Pokaždé, když něco zopakuješ, ta dráha je hlubší – a příště se po ní půjde snáz.
+
+**Takže ty mechanismy tě posouvají. Pořád. Otázka není, jestli. Otázka je, kam.**
+
+Když je necháš být, posouvají tě k tomu, na co jsi zvyklý. A zvyklý jsi na to, co jsi dělal naposledy. Což je na začátku náhoda, uprostřed vzor a na konci osud – ne proto, že by to tak někdo nařídil, ale protože dráha je hlubší než ta, kterou bys musel vykopat vědomě.
+
+Tomu se v týhle knize říká **směr.** A celá kniha je o tom, že se dá otočit. Ne silou. Ne afirmací. Tím, že u každýho z těch tří mechanismů uděláš jedno rozhodnutí navíc, než jsi dělal doteď.
 
 ## Nástroj, který nikdo neviděl
 
@@ -131,10 +161,12 @@ Měření má být konkrétní: kolik věcí z odkládaného seznamu jsem uděla
 ## Shrnutí
 
 1. „Nemám na to hlavu“ je popis osoby, ne stavu. To je hlavní chyba věty.
-2. Hlava není to, co máš. Je to to, s čím pracuješ – a nástroj se dá nabrousit.
-3. Hlava funguje pořád: filtruje, vysvětluje, opakuje. Jde jen o to, jestli to řídíš.
-4. Přelož diagnózu na dovednost. Nic víc. O šancích to neříká nic, o příčině všechno.
-5. Nejbližší cíl není lepší názor na sebe. Nejbližší cíl je jeden fakt, který tvému názoru odporuje.
+2. Hlava není to, co máš. Je to to, s čím pracuješ – a nástroj se dá nabrousit. Ale nabroušený nástroj neurčuje, kam jedeš.
+3. Rozdíl mezi nástrojem a směrem je celý rozdíl mezi touhle knihou a ostatními. Nástroj se brousí. Směr se otáčí.
+4. Hlava funguje pořád: filtruje, vysvětluje, opakuje. A tím tě posouvá – pořád, i když nic neděláš.
+5. Když je necháš být, posouvají tě k tomu, na co jsi zvyklý. Zvyk na začátku vypadá jako náhoda, uprostřed jako vzor a na konci jako osud.
+6. Přelož diagnózu na dovednost. Nic víc. O šancích to neříká nic, o příčině všechno.
+7. Nejbližší cíl není lepší názor na sebe. Nejbližší cíl je jeden fakt, který tvému názoru odporuje.
 
 Teď si vezmi tu svoji větu. Ne tu z knížky. Tu svoji.
 
