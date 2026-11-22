@@ -139,6 +139,46 @@ Praktický odhad, který můžu obhájit: **první znatelný rozdíl po šesti a
 
 A jedna věc, na kterou se zapomíná: nemusí to nikdy zmizet. Cílem není, aby ta věta přestala existovat. Cílem je, aby přestala rozhodovat.
 
+## Myšlenka je kód
+
+Říká se, že myšlenky jsou kód. DNA je kód. Da Vinciho zápisník je kód. Kombinace k trezoru je kód.
+
+Ta metafora funguje, dokud jí rozumíš. A rozbije se ve chvíli, kdy si z ní člověk vezme to hlavní – že se dá přepsat.
+
+### Co na tom sedí
+
+**Kód má pravidla.** Ne náladu. Když se změní jedno písmeno, nezmění se význam o kousek – změní se celek. V jazyce je to stejné: „jsem neschopnej“ a „tohle mi zatím nejde“ nejsou dvě verze téhož pocitu. Jsou to dva různé programy s různým výstupem.
+
+**Kód se dá číst a dá se do něj psát.** To je ta část, která lidi láká. Že nejsme odsouzení k tomu, co nám někdo napsal v dětství.
+
+**Kód běží.** I když se o něj nestaráš. Věta, kterou si o sobě říkáš, se nespustí jen tehdy, když si ji řekneš. Spouští se, když tě někdo kritizuje, když máš mlčet, když jdeš na pohovor. Běží to na pozadí.
+
+**Kód má chyby.** A chyba v kódu není morální selhání. Je to místo, kde něco nedrží.
+
+### Kde ta metafora lže
+
+Tady musím být přesný, protože „myšlenky jsou kód“ je věta, která se v téhle podobě používá jako reklama.
+
+**Kód se dá přepsat najednou. Mysl ne.** Programátor přepíše funkci za dvacet minut. Ty potřebuješ šest až deset týdnů, než se nová dráha vůbec začne spouštět sama. To není metafora, to je biologie.
+
+**Kód nemá emoci. Mysl ano.** Věta, která je logicky špatná, může mít v sobě tolik studu, že ji nepřepíšeš ani po roce přesvědčování. Emoce není bug. Je to podmínka, za které ten kód běží.
+
+**Kód běží deterministicky. Mysl ne.** Když napíšeš program, který sčítá, sečte vždycky stejně. Mozek při každém vybavení vzpomínky skládá jinou verzi. To znamená: nemáš jednu verzi sebe, kterou přepisuješ. Máš verzi, která se při každém spuštění trochu mění.
+
+**A ta nejdůležitější: kód nemá protivníka.** Tvůj mozek má. Když se snažíš přepsat větu „na tohle nemám“, narazíš na systém, který tu větu drží, protože ho v něčem chrání. Ne vždycky to vzdáš kvůli slabé vůli. Někdy je ta stará věta obrana.
+
+### Co si z toho odnést
+
+Metafora kódu je užitečná na jednu věc: **ukazuje, že se to dá měnit.** Ne na to, že to jde rychle. Ne na to, že to jde bez odporu.
+
+Když si zapamatuješ jen půlku – že se to dá přepsat – uděláš si z toho projekt, který po dvou týdnech vzdáš. Když si zapamatuješ i druhou půlku – že to běží, dokud to nezměníš, a že starý program se brání – máš realistický plán.
+
+A teď ta věta, kterou jsi možná slyšel: **„Nejsou limity, jsou jen limitující myšlenky.“**
+
+Není to pravda. Limity existují a jsou tvrdé: čas, peníze, zdraví, talent, situace. Většina lidí, kteří tuhle větu citují, neřeší limity zvenku. Řeší limity, které si postavili sami – a to je jiná práce.
+
+Takže to řeknu takhle: **většina limitů, které ti stojí v cestě, je v hlavě. Ne všechny. A rozhodnout, které jsou které, je celá ta práce.**
+
 ## Dvě věci, které tomu lidé nevěří
 
 **„Takže si mám namlouvat, že mi to jde?“**

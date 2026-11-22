@@ -1587,6 +1587,44 @@
         "s12"
       ],
       "chapter": "c16b"
+    },
+    {
+      "id": "c82",
+      "grade": "B",
+      "part": "1",
+      "statement": "Opakované vybavení vzpomínky ji mění; paměť není záznam, ale pokaždé nové složení z dostupných částí.",
+      "evidence": "Rekonsolidační výzkum (Nader a kol. 2000 a navazující práce): po vybavení se paměťová stopa stává dočasně labilní a musí být znovu uložena; při každém vybavení se může obsah posunout. Metafora „myšlenka je kód, který se přepisuje“ proto sedí víc na paměť než na myšlení.",
+      "counter": "Rekonsolidace se v laboratoři prokazuje hlavně na strachu podaném v jasně ohraničeném experimentu. Přenesení na běžné vzpomínky a na „přepisování“ vlastní identity je extrapolace; řada replikačních pokusů u lidí nedopadla jednoznačně.",
+      "practice": "Neber vzpomínku jako důkaz o sobě. Je to verze, kterou jsi naposledy složil – a ta verze se dá změnit tím, co k ní příště přidáš.",
+      "test": "Vybav si událost, kterou jsi vyprávěl víckrát. Všimni si, že ji nevyprávíš stejně. Rozdíl je ten přepis.",
+      "tags": [
+        "paměť",
+        "rekonstrukce",
+        "metafora-kódu"
+      ],
+      "sources": [
+        "s04"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c83",
+      "grade": "D",
+      "part": "1",
+      "statement": "Věta „nejsou limity, jsou jen limitující myšlenky“ jako obecné tvrzení neobstojí; rozlišovat vnější omezení od vnitřních je součást práce.",
+      "evidence": "Vnější omezení (zdraví, čas, peníze, situace) jsou doložitelná a nezávislá na přesvědčení. Současně existují doložené případy, kdy očekávání a sebehodnocení mění, co člověk zkusí – tedy i výsledek (Bandura, self-efficacy). Rozdíl mezi „nedělám to, protože si to zakazuju“ a „nedělám to, protože to nejde“ je empiricky sledovatelný, ne filozofický.",
+      "counter": "Hranice mezi vnějším a vnitřním omezením není objektivní. Většina lidí, kteří tvrdí, že narazili na vnější limit, narazila na kombinaci obojího – a tvrzení „většina limitů je v hlavě“ může být stejně nepřesné jako to, které odmítá.",
+      "practice": "Ke každému limitu si napiš, co by ho vyvrátilo. Když nic, je to víra. Když ano, je to hypotéza, kterou jde otestovat.",
+      "test": "Vyber si jeden limit, na který si stěžuješ nejčastěji. Zkus najít jednoho člověka, který měl stejný vnější limit a udělal to. Když ho najdeš, tvůj limit je pravděpodobně vnitřní. Když ne, možná je opravdu vnější.",
+      "tags": [
+        "limity",
+        "přesvědčení",
+        "hranice"
+      ],
+      "sources": [
+        "s04"
+      ],
+      "chapter": "c2"
     }
   ]
 }
