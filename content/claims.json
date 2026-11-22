@@ -1416,6 +1416,44 @@
         "s12"
       ],
       "chapter": "c14b"
+    },
+    {
+      "id": "c73",
+      "grade": "B",
+      "part": "7",
+      "statement": "Vědomé vytváření úsměvu zesiluje nebo vyvolává pocity štěstí, ale účinek je malý.",
+      "evidence": "Many Smiles Collaboration (2022, Nature Human Behaviour): 3 878 účastníků z 19 zemí. Podmínka s úsměvem vykazovala vyšší hodnocení štěstí než neutrální podmínka; efekt malý, konzistentní napříč kulturami.",
+      "counter": "Velikost efektu je malá a podíl vysvětleného rozptylu nízký. Studie měřila krátkodobou náladu v laboratoři, ne změnu emočního stavu u lidí v krizi; replikace v přirozeném prostředí chybí.",
+      "practice": "Šedesát vteřin: třicet vteřin tři slova, třicet vteřin široký uvolněný úsměv, na konci jedna otázka – jak se to liší od začátku.",
+      "test": "Změř náladu 0–10 před cvičením a po něm. Zapiš i to, kterou půlku jsi použil.",
+      "tags": [
+        "obličej",
+        "nálada",
+        "experiment"
+      ],
+      "sources": [
+        "s13"
+      ],
+      "chapter": "d3"
+    },
+    {
+      "id": "c74",
+      "grade": "B",
+      "part": "7",
+      "statement": "Výrazně pozitivní sebepotvrzení mohou u lidí s nízkým sebevědomím působit opačně, než se očekává.",
+      "evidence": "Wood, Perunovic a Lee (2009, Psychological Science): účastníci s nízkým sebevědomím, kteří opakovali „I am a lovable person“, vykazovali po cvičení horší náladu a horší sebehodnocení než kontrolní skupina.",
+      "counter": "Jeden experiment na vysokoškolských studentech; replikace jsou smíšené a část literatury efekt nezachytila. Praktický závěr ale drží i tak: věta, které člověk nevěří, není neutrální.",
+      "practice": "Piš afirmace jako pokyn, ne jako nárok na stav. Místo „jsem v pohodě“ používej „v klidu, nádech, výdech“.",
+      "test": "Projdi afirmace, které používáš. U každé se ptej: dá se splnit na povel? Když ne, přepiš ji.",
+      "tags": [
+        "afirmace",
+        "sebevědomí",
+        "past"
+      ],
+      "sources": [
+        "s14"
+      ],
+      "chapter": "d3"
     }
   ]
 }
