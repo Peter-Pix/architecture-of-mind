@@ -39,7 +39,7 @@ začátek, jeden střed a jeden konec.
 | | 10. Vizualizace, která pomáhá | 911 |
 | | 11. Nácvik proher | 841 |
 | | 12. Scénář dne | 833 |
-| | 13. Pravděpodobnost, ne přitažlivost | 1 237 |
+| | 13. Pravděpodobnost, ne síla na dálku | 2 065 |
 | **4 — Lidé** | 14. Zrcadlo a hlas *(dvě kapitoly)* | 1 457 |
 | | 15. Co tělo řekne dřív *(sloučeno: + emoční nákaza)* | 1 108 |
 | | 16. Těžké rozhovory | 677 |
@@ -51,7 +51,8 @@ začátek, jeden střed a jeden konec.
 | | B. Energie a kvantovka: kde je hranice | 1 150 |
 | | C. Afirmace na ráno a na noc | 647 |
 
-Celkem **30 781 slov** textu (bez manifestu, ten zůstává jako samostatný text projektu).
+Celkem **58 037 slov** textu k 22. 11. 2026 (bez manifestu, ten zůstává jako samostatný text projektu).
+Kniha je hotová v hrubé podobě; devět kapitol se ještě dopisuje do pásma 1 800–2 000 slov.
 
 ## Co se stalo s částmi I–X
 
@@ -85,7 +86,6 @@ devět kapitol. Doplnit je znamená **+9 000 slov** a kniha se dostane na
 | 10. Vizualizace, která pomáhá | 911 | 1 800 | protokol: 5 minut, proces, ne výsledek. Včetně chyb, které lidi dělají |
 | 11. Nácvik proher | 841 | 1 700 | jak nacvičit prohru, aniž bys ji přivolal — hranice metody |
 | 12. Scénář dne | 833 | 1 700 | celý den jako scénář: ráno, tři kritické body, večer |
-| 13. Pravděpodobnost, ne přitažlivost | 1 237 | 1 800 | jak se to počítá: co je jedna změna zvyku v pravděpodobnosti |
 | 16. Těžké rozhovory | 677 | 1 600 | struktura rozhovoru (5 kroků) + co dělat, když to jde do kopru |
 
 **Co nedopsat:** dodatky. Ty mají zůstat krátké a husté. Když někdo hledá
