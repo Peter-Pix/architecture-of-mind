@@ -26,17 +26,21 @@ Ani jedno.
 
 To je celé. A je to dost na to, aby to stálo za knihu.
 
-## Kolo a sloupek
+## Hajný a zvedák
 
-Na kole to zná každý, kdo někdy jel po úzké cestě. Před vámi je sloupek. Nechcete do něj narazit. Tak se na něj díváte – a narazíte.
+Jeden vtip zná skoro každý řidič. Chlápek v noci na lesní cestě píchne kolo. Rezervu má, zvedák ne. V dálce svítí hájenka. Jde tam, a už když jde lesem, v hlavě mu to jede: hajný bude naštvaný, že ho budím. Neotevře. Pustí psa. Bude remcat. Nebude chtít hever půjčit, bude za něj chtít peníze, protože vidí, že jsem v úzkých.
 
-Fyzika je jednoduchá: **kam se díváš, tam jedeš.** Ne za to nemůže vesmír, ani podvědomí, ani vibrace. Může za to to, že řídítka jdou tam, kam jde hlava, a hlava jde tam, kam jde zrak.
+Čím je blíž k hájence, tím je naštvanější. Když konečně dojde ke dveřím, je už vzteky bez sebe. Zabouchá na dveře jako smyslů zbavený. Rozsvítí se, otevře se a v nich stojí rozespalý hajný v pyžamu: „Dobrý večer, co se děje, potřebujete něco?“
+
+Chlápek na něj vyštěkne: „Víš co?! Strč si ten svůj posraný hever do prdele!“ Otočí se na podpatku a odkráčí zpátky do lesa.
+
+Ten hajný neudělal nic. Jen spal. Celá ta scéna, celý ten vztek i to posraný hever, se odehrály jen v jedné hlavě – a pak se prodaly ven jako útok. Chlap bojoval s někým, kdo vůbec nebojoval.
 
 A v životě to funguje stejně, jen s delší prodlevou. Člověk, který se tři týdny bojí, že ho opustí partner, mluví jinak. Je ostražitější. Ptá se jinak. A ten druhý to čte – ne vědomě, ale čte. A začne se chovat jako někdo, kdo se chystá odejít. Ne protože je to osud. Protože se změnilo to, jak spolu mluvíte.
 
-**To je mechanismus celé týhle knihy.** Ne energie. Ne vibrace. Pozornost, která mění chování, které mění reakce ostatních, které mění to, co se stane.
+**To je mechanismus celé týhle knihy.** Ne energie. Ne vibrace. Pozornost, která mění chování ve vlastní hlavě, a ta pak mění reakce ostatních. Ti lidé vidí jen to chování. Ten film z tvojí hlavy neznají – a stejně na něj reagují, jako by jim ho někdo promítl na zeď.
 
-A proto je to taková mrcha: **nikdo z toho nevidí příčinu.** Vidíte jen výsledek. A protože jste se na ten sloupek nedívali vědomě, řeknete si, že to byla náhoda. Nebo smůla. Nebo že to tak mělo být.
+A proto je to taková mrcha: **nikdo z toho nevidí příčinu.** Chlápek v lese si vztek vysvětlil jako reakci na hajného. Byla to reakce na jeho vlastní přehrávku. Vy taky v životě odejdete od spousty dialogů s cizím člověkem, se kterým jste vlastně nebojovali. A řeknete si, že jste měli pravdu, že je to blbec.
 
 ## Proč jsem to napsal
 
