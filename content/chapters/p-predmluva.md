@@ -2,84 +2,90 @@
 id: "p"
 title: "Předmluva"
 ---
-## Tři způsoby, jak jste se sem dostali
+## Přesně tohohle jsem se bál
 
-Někdo vám tuhle knihu dal, protože si o vás myslí, že ji potřebujete. Což je ta méně příjemná varianta.
+Jednou v zimě jsem jel na snowboardu. Sjezdovka byla prázdná, sníh tvrdý, viděl jsem dobře. A přesto jsem si v hlavě opakoval jednu větu: **jen do toho stromu ne.**
 
-Nebo jste si ji našli sami, protože jste si posledních pár let v hlavě říkali nějakou variantu věty „takhle to dál nejde“.
+Věděl jsem, že to je blbost. Že se nemám dívat na strom, ale na cestu mezi stromy. Že to všichni říkají. A stejně jsem se díval na strom. A do toho stromu jsem narazil.
 
-A pak je tu třetí možnost, která se lidem nelíbí, ale je nejčastější: knížka si našla vás. Ne vy ji. Byli jste na ni naladění, protože řešíte přesně to, co je v ní.
+Nic se mi nestalo. Ale ta věta ve mně zůstala: **přesně tohohle jsem se bál, a přesně tohle se stalo.**
 
-## Otázky, které vás sem dostaly
+O pár let později jsem si všiml, že to nebyla jediná náhoda. Když se v mém životě něco pokazilo – a někdy to bylo něco, na čem mi opravdu záleželo – tak jsem se zpětně podíval na týdny předtím. A skoro vždycky jsem v hlavě našel stejný obrázek. Ne „co kdyby to vyšlo“. Ale **co když to nevyjde**, dokola, s emocí, která tomu obrázku dodávala váhu.
 
-Proč mě pořád napadají stejné věci, i když nechci?
+Nevím, jestli to ten výsledek způsobilo. Vím, že to přišlo pokaždé znovu. A vím, že to není jen můj případ – že lidi, kteří si stěžují na „smůlu“, mívají v hlavě právě tenhle typ obrázků.
 
-Proč si stihnu zkazit náladu třikrát, než dojdu k prvnímu kafi?
+## Tohle není kniha o tom, že myšlenky fungují
 
-Proč se rozčílím zrovna v tu nejnevhodnější chvíli?
+Když o tom mluvím nahlas, lidi se ptají na jednu ze dvou věcí. Buď jestli věřím na manifestaci, nebo jestli si nemyslím, že je to blbost.
 
-Proč to, čeho jsem se bál, přišlo skoro samo – a to, co jsem si přál, nakonec nesedlo?
+Ani jedno.
 
-Proč mě cizí názor dostane víc než vlastní zkušenost?
+**Nevěřím, že myšlenka sama změní svět.** V dodatku téhle knihy jsou tři věci, které nedokážu obhájit – a napsal jsem je tam proto, že je nedokážu obhájit. Kdybych je zamlčel, celá kniha by stála na nich.
 
-Proč mi to, co o sobě vím, nestačí k tomu, abych se choval jinak?
+**Ale věřím něčemu menšímu a hůř prodejnému:** že myšlenky rozhodují o tom, **co máte v rozhodující vteřině po ruce.** Ne že přitáhnou události. Že určují, kterou variantu sebe máte nastřádanou, když je zámek tenčí než obvykle.
 
-Proč se sám se sebou v hlavě bavím jinak než s kýmkoliv jiným?
+To je celé. A je to dost na to, aby to stálo za knihu.
 
-A proč mám pořád pocit, že ostatní mají něco, co mi chybí – a přitom nevím co?
+## Kolo a sloupek
 
-Ty otázky mají jednoho společného jmenovatele. A není to špatné dětství, nízké sebevědomí ani chemie v mozku. Je to něco, co máte pořád u sebe a co jste se nikdy neučili používat vědomě: hlava, kterou používáte na všechno, ale nikdy jste se na ni nepodívali jako na nástroj.
+Na kole to zná každý, kdo někdy jel po úzké cestě. Před vámi je sloupek. Nechcete do něj narazit. Tak se na něj díváte – a narazíte.
 
-## Co tu nenajdete
+Fyzika je jednoduchá: **kam se díváš, tam jedeš.** Ne za to nemůže vesmír, ani podvědomí, ani vibrace. Může za to to, že řídítka jdou tam, kam jde hlava, a hlava jde tam, kam jde zrak.
 
-Zaručený postup, jak do roka vydělat milion. „Tajemství“ – protože kdo řekne tajemství, ten prodává kurz. Ani to, že vesmír slyší vaše přání a posílá vám parkovací místo.
+A v životě to funguje stejně, jen s delší prodlevou. Člověk, který se tři týdny bojí, že ho opustí partner, mluví jinak. Je ostražitější. Ptá se jinak. A ten druhý to čte – ne vědomě, ale čte. A začne se chovat jako někdo, kdo se chystá odejít. Ne protože je to osud. Protože se změnilo to, jak spolu mluvíte.
 
-A taky tu nenajdete, že za všechno může vaše hlava. Za část věcí může hlava. Za část náhoda. Za část jiní lidé a systémy, které neovládáte – a tvrdit opak je nefér vůči všem, kterým se stalo něco, co si nezasloužili.
+**To je mechanismus celé týhle knihy.** Ne energie. Ne vibrace. Pozornost, která mění chování, které mění reakce ostatních, které mění to, co se stane.
+
+A proto je to taková mrcha: **nikdo z toho nevidí příčinu.** Vidíte jen výsledek. A protože jste se na ten sloupek nedívali vědomě, řeknete si, že to byla náhoda. Nebo smůla. Nebo že to tak mělo být.
+
+## Proč jsem to napsal
+
+Přečetl jsem *Myšlením k bohatství*. Přečetl jsem *Chudý a bohatý táta*. Prošel jsem věci, které se o tomhle tématu napovídaly, a některé z nich mi změnily pohled.
+
+A pořád mi to nezapadalo.
+
+Ne proto, že by v těch knihách bylo něco špatně. Proto, že každá z nich popisuje **jeden kus** a žádná neřekne, **jak ty kusy drží pohromadě.** Dozvíte se, že máte mít víru. Že máte mít návyky. Že máte mít pozitivní myšlenky. Ale nedozvíte se, proč to u vás nefunguje, když to děláte přesně podle návodu.
+
+**Tahle kniha je můj pokus to srovnat.** Není to nová pravda. Je to rámec – pokus poskládat z toho, co už existuje, obraz, ve kterém každý ten kus má své místo a dá se použít.
+
+Psal jsem ji pro sebe. Proto si na ní dávám záležet. A proto v ní jsou místa, kde přiznávám, že nevím.
+
+## Kde se to v téhle knize pokazí
+
+Musím to říct dřív, než začnete číst, protože jinak to bude znít jako výmluva na konci.
+
+**Za všechno nemůže vaše hlava.** Za část věcí může hlava. Za část náhoda. Za část jiní lidé a systémy, které neovládáte – a tvrdit opak je nefér vůči všem, kterým se stalo něco, co si nezasloužili. Kniha, která tohle zamlčí, není kniha o mysli. Je to kniha o vině.
+
+**A „myšlenky určují směr“ taky neznamená, že ten směr určíte sami.** Znamená to, že máte v ruce jednu z mála pák, které máte. Ne jedinou. A ne vždycky dost silnou, aby přebila všechno ostatní.
+
+**A ta největší past:** kdo si tuhle knihu přečte a začne si hlídat myšlenky, může skončit tím, že si bude hlídat myšlenky místo toho, aby něco dělal. To je ta varianta, ve které se dá strávit celý život. A je pohodlnější než jednání, protože se u ní nemusí nic pokazit.
 
 ## V co věřím
 
-Teď mluvím za sebe.
+Teď mluvím za sebe. Nemám pro to důkaz a nedám vám ho.
 
-Věřím, že síla myšlenky ovlivní hodně. Víc, než se dneska nosí říkat nahlas. A věřím, že myšlenky jsou to nejzákladnější, co člověk má, když chce zvrátit svůj osud – dobrým nebo špatným směrem.
+Věřím, že síla myšlenek je větší, než se dneska nosí říkat nahlas. Ne o mnoho. Ale víc, než připouští ta pohodlná verze, která říká, že myšlenky jsou jen následek a nic neovlivní.
 
-Všimněte si toho „nebo špatným“. Není to slogan, je to mechanika.
+A věřím, že část toho, co o tom platí, se ztratilo – ne že to nikdo neobjevil, ale že to zapadlo pod záplavou podnětů, které nám berou možnost soustředit se na to, co vlastně prožíváme, a na myšlenky, které nám opravdu běží hlavou. Ne ty absorbované ze sítí a médií. Ty svoje.
 
-Když si dost dlouho udržujete obraz toho, jak někoho nesnášíte, jak mu to jednou vrátíte – nestane se přes noc nic. Ale vy tím trénujete jednu konkrétní verzi sebe: tu, která má blíž k ruce než k rozumu. A pak přijde situace, kdy je ten zámek tenčí než obvykle, protože jste ho roky brousili.
+**To druhé je doložitelné.** To první je víra. V knize jsou od sebe oddělené a v dodatku je vysvětleno, jak to poznáte.
 
-Netvrdím, že myšlenka udělá z člověka vraha. Tvrdím něco menšího a podle mě horšího: **myšlenka udělá to, že v rozhodující vteřině máte po ruce jen jednu variantu.** A tu si vyberete, protože jinou jste netrénovali.
+## Na co narazíte
 
-## Soused a sáně
+Někde to zabolí. Ne protože bych chtěl, ale protože některé z těch věcí se nedají říct příjemně, pokud je chcete říct přesně.
 
-Je jedna stará historka, která je celá tahle kniha v pěti odstavcích.
+Někde to bude vata. Většina toho, co o tomhle tématu vím, jsou pozorování – věci, které jsem viděl u sebe a u lidí, se kterými jsem mluvil. Vysvětlení, která je spojují, jsou ta vata, kterou je obaluju, aby držely pohromadě. Vata je potřeba. Ale nesmí se tvářit jako důkaz. Když budete mít pocit, že se to tváří jako důkaz, a přitom to není – řekněte mi to. Ať už na konci knihy, nebo kdekoli jinde.
 
-Zima, skoro Vánoce, sníh po kolena. Chlap si vzpomene, že dětem slíbil sáně. Sáně nemá. Ale soused přes pole má.
-
-Tak vyjde. Jde přes louku a v hlavě mu to jede. „Půjdu k němu, půjčí mi je. Určitě mi je půjčí.“
-
-Ujde dvacet metrů. „No… vlastně nemáme dobré vztahy.“
-
-Dalších dvacet. „Vždyť já jsem mu minule řekl něco hnusnýho. A on mně. A manželky se poštěkaly. A jeho děti, ty jsou spratci.“
-
-Dalších dvacet. „A on je vlastně svině. Takovej člověk mi ty sáně naschvál nepůjčí.“
-
-Už vidí barák. A v něm to vře tak, že se zastaví, sehne pro šutr a mrskne ho do okna. „Ty mrdko, tak si ty sáně sežer!“ A jde domů. Bez saní, s rozbitým oknem, které bude platit.
-
-Nikdo mu nic neudělal. A přece to znáte. Ne s oknem, ale s tím zbytkem.
-
-## Dvě věci, které z toho plynou
-
-**Myšlenky vás dokážou dostat do stavu, kdy sami sebe naserete.** Bez cizí pomoci. Stačí louka a dvě minuty.
-
-**A to samé funguje opačně.** Kolikrát jsem lidi strhl na blbost, jen protože jsem o tom mluvil zapáleně? Nechci to počítat. Nešlo to přes argumenty. Šlo to přes to, že jsem tomu věřil nahlas.
-
-Celá kniha je o tomhle: ne že si něco řeknete a ono se to stane. Ale že **stav, do kterého se dostanete, rozhoduje o tom, co uděláte – a co uděláte, rozhoduje o tom, co se stane.**
+A někdy si budete myslet, že vám lžu. Ne schválně. Ale možná ano – protože si pamatuju jen to, co se stalo, ne to, co se nestalo. To je největší slabina každé knihy, kterou napsal někdo o sobě, a já o tom vím.
 
 ## Jak ji číst
 
-Od začátku do konce, pokud máte rádi pořádek. Sedm částí, každá končí shrnutím.
+Od začátku do konce, pokud máte rádi pořádek. Osm částí, každá končí shrnutím.
 
 Nebo jednu kapitolu – tu, která vás chytla. Každá stojí sama.
 
-Nebo, a to je moje oblíbená varianta: jedno cvičení, čtyři týdny. Vyberte si to, které vás nejvíc štve, a dělejte ho dvě minuty denně.
+Nebo, a to je moje oblíbená varianta: **jeden test, jedna minuta, a pak jedno cvičení.** Na začátku knihy je vstupní test, který vám ukáže, co vám běží hlavou. Na konci je rejstřík všech cvičení s odkazy na kapitoly, kde se vysvětlují. Mezi tím si vyberte to, které vás nejvíc štve.
 
 Ať vyberete jakkoliv, jedna prosba: **nevěřte mi.** Zkuste to. Kniha, které věříte, je jen další názor. Kniha, kterou jste si ověřili na sobě, je návod.
+
+A ještě jedna, menší: **všimněte si, že „my šli“ a „mysli“ zní skoro stejně.** Možná je to náhoda. Ale moje myšlenky mě vedly a někdy mě dostrkaly. Tak si tu náhodu dovolím použít.

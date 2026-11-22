@@ -29,7 +29,7 @@ const allChapters = content.book.parts.flatMap((p) => p.chapters);
 
 // Tělo kapitoly musí obsahovat aspoň jednu větu, která je jen v něm.
 const BODY_NEEDLES = {
-  p: ["soused přes pole"],
+  p: ["jen do toho stromu ne"],
   u: ["perpetuum mobile"],
   c1: ["nemám na to ruku"],
   c4: ["Talent může ovlivnit, odkud startuješ"],
