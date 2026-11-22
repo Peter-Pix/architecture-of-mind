@@ -7,7 +7,7 @@ year: 2001
 role: primarni
 kind: studie
 citation: "Schwartz, R. C. (2001). Internal Family Systems Therapy. Routledge."
-summary: "Model osobnosti jako systému vnitřních částí (parts), z nichž každá má svou roli (ochránce, vyhنانý atd.). Cílem je integrace pod vedením 'Self'."
+summary: "Model osobnosti jako systému vnitřních částí (parts), z nichž každá má svou roli (ochránce, vyhnanců atd.). Cílem je integrace pod vedením 'Self'."
 tags: ['IFS', 'casti', 'osobnost']
 doi: ""
 url: "https://ifs-institute.com/"
