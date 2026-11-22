@@ -70,11 +70,10 @@
       "statement": "Očekávání mnoha lidí v jednom prostředí mění pravděpodobnost, jaké události v něm nastanou – jak přes koordinované chování, tak přes hustotu a konzistenci signálů v síti. Přímý fyzikální vliv bez jednání a komunikace není prokázán.",
       "mechanism": "(1) Koordinace: kdo čeká totéž, chová se tak, že to nastane. (2) Síťová hustota: v husté síti se očekávání a normy šíří rychleji, existuje kritické množství. (3) Emergence: z mnoha interakcí vznikne vzorec, který žádný aktér neřídil.",
       "supports": [
-        "c19",
-        "d2"
+        "c19"
       ],
       "falsifies": "Pro vrstvy 1–3: kdyby se v předregistrovaném pokusu ukázalo, že hustota sítě a míra sdíleného očekávání nemají vliv na výsledek při kontrole složení skupiny a dostupných zdrojů. Pro vrstvu 4 (pole): žádný test zatím neexistuje – a tvrzení bez možné falsifikace není hypotéza, je to víra.",
-      "note": "Rozděleno 22. 11. 2026 na tři měřitelné mechanismy a jednu víru. Do hlavního textu jde koordinace a síť (c19), pole zůstává v dodatku d2. Důvod je čtenářský: kapitola o součtu všech vědomí uprostřed praktické knihy shodí důvěryhodnost celku.",
+      "note": "Rozděleno 22. 11. 2026 na tři měřitelné mechanismy a jednu víru. Do hlavního textu jde koordinace (c19); pole zůstává v dodatku d2 jako víra autora, ne jako tvrzení v databázi – proto na něj žádné tvrzení neodkazuje. Důvod je čtenářský: kapitola o součtu všech vědomí uprostřed praktické knihy shodí důvěryhodnost celku.",
       "sources": [
         "s03",
         "s12"

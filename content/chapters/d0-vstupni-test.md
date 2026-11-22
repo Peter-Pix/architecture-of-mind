@@ -52,9 +52,9 @@ Nejde o to, jestli máš víc negativních než pozitivních. To by ti neřeklo 
 
 **Převaha nesmyslu a neutrálního.** Tvoje hlava má prostor. To je dobrá zpráva – znamená to, že když se do toho pustíš, budeš mít kam. A taky to znamená, že to, co se v hlavě objeví, bude nejčastěji rutina. Práce pro tebe není v tom zbavit se negativních myšlenek. Je v tom dát hlavě vůbec něco, co stojí za to.
 
-**Převaha negativního.** Tohle je nejčastější výsledek a není to diagnóza. Znamená to, že tvůj filtr je nastavený na hledání ohrožení. Kapitola o pozornosti (`c17`) a kapitola o přerámování (`c8`) jsou pro tebe první na řadě. Ale pozor – nejsou to kapitoly „jak přestat být negativní“. Jsou o tom, že ten filtr se dá přenastavit a že ta práce vypadá jinak, než si většina lidí myslí.
+**Převaha negativního.** Tohle je nejčastější výsledek a není to diagnóza. Znamená to, že tvůj filtr je nastavený na hledání ohrožení. Kapitola o pozornosti a kapitola o přerámování jsou pro tebe první na řadě. Ale pozor – nejsou to kapitoly „jak přestat být negativní“. Jsou o tom, že ten filtr se dá přenastavit a že ta práce vypadá jinak, než si většina lidí myslí.
 
-**Převaha důležitých.** Máš v hlavě věci, které stojí za to. A pravděpodobně je neděláš. To je ta nejhorší kombinace, protože hlava ti to připomíná pořád a ty se s tím nedá hnout. Pro tebe je první kapitola o té poslední minutě (`c5`) a o scénáři dne (`c12`) – ne proto, že by ti chyběly nápady, ale protože ti chybí **sled**.
+**Převaha důležitých.** Máš v hlavě věci, které stojí za to. A pravděpodobně je neděláš. To je ta nejhorší kombinace, protože hlava ti to připomíná pořád a ty se s tím nedá hnout. Pro tebe je první kapitola o té poslední minutě a o scénáři dne – ne proto, že by ti chyběly nápady, ale protože ti chybí **sled**.
 
 ## Co si zapiš
 

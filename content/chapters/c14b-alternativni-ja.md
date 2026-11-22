@@ -100,7 +100,7 @@ Někdy to znamená trénovat pět let. Někdy stačí změnit úhel pohledu. Ale
 
 To není manifestace ve stylu „mysli na Ferrari a přijede Ferrari“. Je to obyčejnější a podle mě zajímavější práce s hlavou – a je to jediná věc, kterou po těchhle dvou experimentech umím doložit.
 
-## Kde se to pokazí## Kde se to pokazí
+## Kde se to pokazí
 
 **Budeš se litovat.** Rozdíl mezi radou a sebelítostí poznáš snadno – **rada obsahuje krok, lítost ne.** Když z toho rozhovoru nevyleze nic, co bys udělal, nebyl to rozhovor s alternativním já. Byl jsi to ty a hledal jsi důvod, proč to nejde.
 
