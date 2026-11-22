@@ -1358,6 +1358,45 @@
         "s03"
       ],
       "chapter": "c4"
+    },
+    {
+      "id": "c70",
+      "grade": "A",
+      "part": "4",
+      "statement": "Zaujetí odstupu od vlastní situace (self-distancing) snižuje emoční reakci a zlepšuje schopnost uvažovat.",
+      "evidence": "Kross a kol. (2014, J Exp Psychol Gen, série experimentů): účastníci, kteří o sobě uvažovali ve druhé osobě nebo jako o druhém člověku, vykazovali nižší emoční vzrušení, lepší výkon v zátěžovém úkolu a méně ruminace než ti, kteří užívali první osobu. Přehledové práce (Kross a Ayduk) popisují mechanismus: distancování snižuje zahlcení autobiografickým detailem a umožňuje reinterpretaci.",
+      "counter": "Efekty jsou spolehlivé v laboratoři s krátkým odstupem, ale přenos do každodenního života a dlouhodobé udržení jsou slaběji doložené. U lidí s těžkou depresí samo distancování nestačí a může být vnímáno jako nedostupné.",
+      "practice": "Když jsi v problému, řekni o sobě ve druhé osobě: „co bych poradil člověku, který právě zažívá tohle?“",
+      "test": "Týden si u tří situací zapiš, co jsi si řekl v první osobě, a pak co v druhé. Porovnej, které z toho vedlo k nějakému kroku.",
+      "tags": [
+        "emoce",
+        "odstup",
+        "zrcadlo"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c14"
+    },
+    {
+      "id": "c71",
+      "grade": "C",
+      "part": "4",
+      "statement": "Nahrávka nebo zrcadlo poskytuje zpětnou vazbu o vlastním neverbálním chování, kterou člověk z vlastní perspektivy nemá.",
+      "evidence": "Výzkum sebepercepce a nácviku prezentace opakovaně ukazuje, že videozáznam vlastního výkonu vede ke změně v sebehodnocení a chování, zejména u dovedností, které jsou automatické. Většina studií je ale krátkodobá a bez kontrolní skupiny bez nahrávky.",
+      "counter": "Přímý důkaz, že zrcadlová praxe zlepší komunikaci v běžném životě, chybí. Efekt se navíc může otočit: nadměrné sebepozorování v náročné situaci odebírá pozornost druhému člověku a zhoršuje plynulost.",
+      "practice": "Trénuj doma, ne na schůzce. Zrcadlo ukazuje chybu předem – ne v momentě, kdy potřebuješ být s druhým.",
+      "test": "Nahraj si dvouminutové představení dnes a znovu za dva týdny. Sleduj jednu konkrétní věc (ruce, oči, tempo), ne celek.",
+      "tags": [
+        "neverbalni",
+        "zpetnavazba",
+        "zrcadlo"
+      ],
+      "sources": [
+        "s06",
+        "s12"
+      ],
+      "chapter": "c14"
     }
   ]
 }
