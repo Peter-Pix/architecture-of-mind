@@ -51,7 +51,7 @@ Tohle je nejpraktičtější a nejvíc podceňované. Většina lidí se ptá �
 
 **2. Napiš, co sis k tomu řekl.** Celé, bez cenzury. Tohle je tvůj současný rám.
 
-**3. Rozděl to na dvě kolonky.** Co z toho je fakt a co je výklad. Většina lidí zjistí, že v levé kolonce je jedna věta a v pravé pět.
+**3. Rozděl to na dvě kolonky.** Co z toho je fakt a co je výklad. Většina z nás zjistí, že v levé kolonce je jedna věta a v pravé pět.
 
 **4. Najdi tři jiné výklady, které jsou taky pravdivé.** Ne hezčí. Pravdivé. „Nevěděl, co podepisuje.“ „Rozhodl se podle ceny.“ „Nepotřeboval to, co jsem nabízel, jen to neuměl říct.“ Většinou existují aspoň tři a ty jsi viděl jen jeden – ten, který bolel nejvíc.
 
@@ -115,11 +115,15 @@ Měř dvě věci.
 
 ## Shrnutí
 
-1. Událost je hubená. Výklad k ní dodává hlava – vždycky. Jde jen o to, jestli si ho vybereš.
-2. Rám nemění fakt. Mění, co fakt udělá s tebou. Proto to není lež.
-3. Tři nástroje: změna měřítka, změna role, změna otázky (z „proč“ na „co teď“).
-4. Postup: fakt, tvůj rám, fakt versus výklad, tři jiné pravdivé výklady, ten, který vede k akci.
-5. U skutečné bolesti platí: nejdřív prožít, potom rámovat. Přeskočený krok bolí dvakrát.
+Událost je hubená. Výklad k ní dodává hlava – vždycky. Jde jen o to, jestli si ho vybereš.
+
+Rám nemění fakt. Mění, co fakt udělá s tebou. Proto to není lež.
+
+Tři nástroje: změna měřítka, změna role, změna otázky (z „proč“ na „co teď“).
+
+Postup: fakt, tvůj rám, fakt versus výklad, tři jiné pravdivé výklady, ten, který vede k akci.
+
+U skutečné bolesti platí: nejdřív prožít, potom rámovat. Přeskočený krok bolí dvakrát.
 
 Vezmi si jednu věc, která tě teď drží. Napiš ji jednou větou bez přídavných jmen. A pak si řekni, kolik z toho, co cítíš, je v té větě – a kolik jsi přidal sám.
 

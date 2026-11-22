@@ -32,7 +32,7 @@ Já ti slibuju jen to, co se dá zkontrolovat. A protože kontrola je otrava, za
 
 **Zkrátí dobu, kdy se z toho hroutíš.** Když se něco podělá, nezůstaneš na zemi tři týdny. Zůstaneš tam odpoledne. To zní jako málo – dokud si neuvědomíš, že za rok je to dvacet tři týdnů, které jsi neztratil.
 
-**Zlepší to, co si dovolíš.** Většina lidí nežije špatně proto, že by nemohla. Žije tak, protože si nevěří na víc. A to je věc, se kterou se dá pracovat věcně: ne přesvědčováním, ale sbíráním malých důkazů.
+**Zlepší to, co si dovolíš.** Nikdo nežije špatně proto, že by nemohl. Žije tak, protože si nevěří na víc. A to je věc, se kterou se dá pracovat věcně: ne přesvědčováním, ale sbíráním malých důkazů.
 
 **Změní vztah k minulosti.** Ne obsah. Vztah. A to je podle mě největší věc na celém seznamu, protože minulost je jediná věc, kterou nemůžeš přestat nosit s sebou.
 
@@ -80,11 +80,15 @@ Když máš na levé straně pět položek a na pravé žádnou, neznamená to, 
 
 ## Shrnutí
 
-1. Začni tím, co to neumí. Jinak uvěříš zbytečně moc a zbytečně brzy tě to zklame.
-2. Neumí to nemoc, náhodu, druhé lidi a práci za tebe. Neumí to z tebe udělat někoho jiného – a to je dobře.
-3. Umí to pět věcí: pozornost, rozhodnutí, reakci, odvahu a vztah k minulosti. To je skoro celý život.
-4. U nemoci a duševní krize patří odborník vedle, ne místo.
-5. Výsledek se neměří pocitem, ale tím, co jsi udělal.
+Začni tím, co to neumí. Jinak uvěříš zbytečně moc a zbytečně brzy tě to zklame.
+
+Neumí to nemoc, náhodu, druhé lidi a práci za tebe. Neumí to z tebe udělat někoho jiného – a to je dobře.
+
+Umí to pět věcí: pozornost, rozhodnutí, reakci, odvahu a vztah k minulosti. To je skoro celý život.
+
+U nemoci a duševní krize patří odborník vedle, ne místo.
+
+Výsledek se neměří pocitem, ale tím, co jsi udělal.
 
 Až budeš mít pocit, že to nefunguje, vrať se k téhle kapitole. Většinou to znamená jediné: čekal jsi něco z levé kolonky.
 
@@ -169,11 +173,15 @@ Když nikoho a šel jsi udělat další krok – funguje to.
 
 ### Shrnutí
 
-1. Afirmace, která popírá realitu, není práce s myslí. Je to útěk – a pozná se podle toho, že po ní nepřijde ani jeden krok.
-2. Tři kritéria: můžu to ovlivnit, je to ověřitelné, neublíží to.
-3. Šedá zóna je nemoc, závislost, vztahy a peníze. Tam platí odborník vedle, ne místo.
-4. Funguje věta o procesu, ne o výsledku. „Mluvím první, neomlouvám se“ porazí „jsem sebevědomý“.
-5. Test: kdyby to slyšel někdo, kdo tě zná, vysmál by se ti? Pak to nepoužívej.
+Afirmace, která popírá realitu, není práce s myslí. Je to útěk – a pozná se podle toho, že po ní nepřijde ani jeden krok.
+
+Tři kritéria: můžu to ovlivnit, je to ověřitelné, neublíží to.
+
+Šedá zóna je nemoc, závislost, vztahy a peníze. Tam platí odborník vedle, ne místo.
+
+Funguje věta o procesu, ne o výsledku. „Mluvím první, neomlouvám se“ porazí „jsem sebevědomý“.
+
+Test: kdyby to slyšel někdo, kdo tě zná, vysmál by se ti? Pak to nepoužívej.
 
 Vezmi si afirmaci, kterou používáš nebo jsi zkoušel. Projdi ji třemi kritérii. A když neprojde, převeď ji na to, co uděláš tělem – protože tělo se nedá oklamat ani oblbnout.
 

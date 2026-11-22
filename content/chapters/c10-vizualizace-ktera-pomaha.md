@@ -80,12 +80,15 @@ Druhé měřítko: **když se to zvrtne, máš po ruce větu.** Ne pocit, že by
 
 ## Shrnutí
 
-1. Příjemná představa úspěchu bere energii. Představa překážky a plánu ji dává.
-2. Tři věty: chci to – stojí mi v tom tohle – když to přijde, udělám tohle.
-3. Šest kroků, z toho nejdůležitější je poslední: první krok do 24 hodin.
-4. Piš to. V hlavě se věty mění a ty si to nepamatuješ.
-5. Měř, kolikrát jsi plán použil. Ne kolikrát to vyšlo.
+Příjemná představa úspěchu bere energii. Představa překážky a plánu ji dává.
+
+Tři věty: chci to – stojí mi v tom tohle – když to přijde, udělám tohle.
+
+Šest kroků, z toho nejdůležitější je poslední: první krok do 24 hodin.
+
+Piš to. V hlavě se věty mění a ty si to nepamatuješ.
+
+Měř, kolikrát jsi plán použil. Ne kolikrát to vyšlo.
 
 Dneska si vezmi jedno přání a napiš k němu tu druhou větu. Tu nepříjemnou. Když ji nenajdeš, nemáš přání – máš jen představu, že se to stane samo.
-
 A to se nestane.

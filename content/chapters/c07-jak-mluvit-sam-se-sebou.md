@@ -96,12 +96,15 @@ Když je lepší jen levý sloupec, jsi na začátku. Když se hnul i pravý, fu
 
 ## Shrnutí
 
-1. Mluvíš se sebou způsobem, na který bys poslal do prdele každého cizího člověka. To je výchozí bod.
-2. Jiná forma věty spustí jiný režim. Rozsudek vyvolá obranu, zadání vyvolá práci.
-3. Tři nástroje: druhá osoba, slovo „ještě“, popis procesu místo identity.
-4. Přepis jde ve čtyřech krocích: co to tvrdí, je to pravda, verze s pokračováním, použít v situaci.
-5. Cíl není hezčí věta. Cíl je věta, po které se něco stane.
+Mluvíš se sebou způsobem, na který bys poslal do prdele každého cizího člověka. To je výchozí bod.
+
+Jiná forma věty spustí jiný režim. Rozsudek vyvolá obranu, zadání vyvolá práci.
+
+Tři nástroje: druhá osoba, slovo „ještě“, popis procesu místo identity.
+
+Přepis jde ve čtyřech krocích: co to tvrdí, je to pravda, verze s pokračováním, použít v situaci.
+
+Cíl není hezčí věta. Cíl je věta, po které se něco stane.
 
 Vezmi si jednu situaci, kde jsi včera selhal. A řekni si to samé, co bys řekl kámošovi, který ti zavolal.
-
 Ne proto, že si to zasloužíš. Proto, že to je přesnější popis toho, co se stalo.

@@ -95,7 +95,7 @@ To je úspěch. Ne dohoda. **Fakt, že ta věc už není jen v tvojí hlavě.**
 
 Poznáš to podle tří věcí. Druhý nezačne hned argumentovat; chvíli mlčí nebo se zeptá. Ty nemáš potřebu to zopakovat ještě jednou „aby to pochopil“. A večer nejsi vzteklý – jsi unavený, ale ne vzteklý. Vztek po rozhovoru znamená, že ses nechal zatáhnout do obrany nebo do protiútoku. Únava znamená, že tam byla práce.
 
-A jedna věc, na kterou se zapomíná: **vztah se po takovém rozhovoru nezhorší.** Většina lidí ho odkládá právě proto, že se bojí opaku. Z těch, které jsem zažil, se zhoršily jen ty, které začaly obžalobou. Ty, které začaly popisem, po nich byly lepší – i když výsledek nebyl podle mého.
+A jedna věc, na kterou se zapomíná: **vztah se po takovém rozhovoru nezhorší.** Odkládá se právě proto, že se bojíš opaku. Z těch, které jsem zažil, se zhoršily jen ty, které začaly obžalobou. Ty, které začaly popisem, po nich byly lepší – i když výsledek nebyl podle mého.
 
 ## Tři věty, které nikdy nefungují
 
@@ -105,7 +105,7 @@ Prošel jsem si svoje vlastní rozhovory a našel tři věty, které jsem v nich
 
 **„Já jenom, že…“** Ta věta je omluva, kterou jsi vložil doprostřed věty, aby ses schoval. Když začínáš „já jenom“, druhý slyší, že to ani ty nepovažuješ za důležité. A když to není důležité pro tebe, není to důležité ani pro něj.
 
-**„Kdybych byl tebou…“** Není to rada. Je to sdělení, že víš, jak by to měl udělat druhý – a že to neudělal. Většina lidí nepotřebuje, abys věděl, jak by to dělali oni. Potřebují, abys věděl, co prožívají.
+**„Kdybych byl tebou…“** Není to rada. Je to sdělení, že víš, jak by to měl udělat druhý – a že to neudělal. Nikdo nepotřebuje, abys věděl, jak by to dělal on. Potřebuje, abys věděl, co prožívají.
 
 Tohle není seznam zakázaných slov. Je to seznam pozic: když mluvíš z pozice, kde víš, co je správné, nemáš rozhovor. Máš přednášku s jedním posluchačem a tím posluchačem je člověk, který chtěl něco říct tobě.
 
@@ -130,12 +130,15 @@ Když to vyjde a ty jsi to neřekl, vyhrál jsi náhodou a příště to bude zn
 
 ## Shrnutí
 
-1. Existují věty, které musíš říct, i když jsou nepříjemné. Odkládání je nezmenší, jen zhorší kontext.
-2. Nedaří se to proto, že v tu chvíli řešíš obsah i přežití. Proto se první věta trénuje dopředu.
-3. Šest kroků: jedna věta, tři důvody, plán B, desetkrát nahlas, den a hodina, nečekat pohodu.
-4. Ne projev. Otevřít téma.
-5. Měř podle toho, jestli jsi to řekl – ne podle toho, jak to dopadlo.
+Existují věty, které musíš říct, i když jsou nepříjemné. Odkládání je nezmenší, jen zhorší kontext.
+
+Nedaří se to proto, že v tu chvíli řešíš obsah i přežití. Proto se první věta trénuje dopředu.
+
+Šest kroků: jedna věta, tři důvody, plán B, desetkrát nahlas, den a hodina, nečekat pohodu.
+
+Ne projev. Otevřít téma.
+
+Měř podle toho, jestli jsi to řekl – ne podle toho, jak to dopadlo.
 
 Kterou z těch čtyř vět odkládáš ty? Napiš si ji. Ne celý rozhovor. Tu jednu větu.
-
 A pak ji desetkrát řekni nahlas. Když to zvládneš před zrcadlem, zvládneš to i s tím člověkem – protože jediné, co tam bude navíc, je jeho tvář.

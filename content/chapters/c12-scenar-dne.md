@@ -86,10 +86,14 @@ Druhé měřítko: **kolik dní v týdnu jsi ty tři věty napsal.** Ne kolik dn
 
 ## Shrnutí
 
-1. Ranní scénář se složí dřív, než se probudíš. Nedá se vypnout, dá se přepsat.
-2. Tři věty: jaký den to bude, co může přijít a co uděláš, jedna věc navíc. Plus fyzická kotva.
-3. Nejde o pozitivní myšlení. Jde o to mít větu pro situaci, která den ohne.
-4. Dvě minuty, před telefonem. Větší rituál nevydrží.
-5. Měř, jestli se ta věta použila – ne jestli byl den hezký.
+Ranní scénář se složí dřív, než se probudíš. Nedá se vypnout, dá se přepsat.
+
+Tři věty: jaký den to bude, co může přijít a co uděláš, jedna věc navíc. Plus fyzická kotva.
+
+Nejde o pozitivní myšlení. Jde o to mít větu pro situaci, která den ohne.
+
+Dvě minuty, před telefonem. Větší rituál nevydrží.
+
+Měř, jestli se ta věta použila – ne jestli byl den hezký.
 
 Zítra ráno, než se dotkneš telefonu, napiš tři věty. Jeden den. Když to neuděláš, nic se nestane – jen budeš mít další den, který se rozhodl bez tebe.

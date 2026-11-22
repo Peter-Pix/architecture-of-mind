@@ -6,7 +6,7 @@ title: "Spánek, tělo a energie"
 
 „Nemám na to energii.“
 
-Většina lidí to říká o věcech, které by jim energii dali. A přitom spí šest hodin, pijou tři kávy a poslední hodinu před spaním se dívají do displeje.
+Většina lidí to říká o věcech, které by jim energii daly. A přitom spí šest hodin, pijou tři kávy a poslední hodinu před spaním se dívají do displeje.
 
 Nejsem lékař a tahle kapitola není o spánkové hygieně. Je o jedné věci: **práce s myslí je výkon a výkon potřebuje palivo.** Když není palivo, není výkon – a pak si řekneš, že ti to nefunguje.
 
@@ -42,10 +42,13 @@ Když je to dvacet minut, spánek nestačí. Když dvě, je to v pořádku. A kd
 
 ## Shrnutí
 
-1. Práce s myslí je výkon. Vyčerpaný mozek ji nedá, a pak to vypadá, že technika nefunguje.
-2. Spánek ovlivňuje pozornost, emoce i rozhodování – přesně ty tři věci, které tahle kniha potřebuje.
-3. Tři věci: stejné vstávání, hodina bez displeje, ráno světlo.
-4. Měř, jak dlouho ti ráno trvá se rozmyslet.
+Práce s myslí je výkon. Vyčerpaný mozek ji nedá, a pak to vypadá, že technika nefunguje.
+
+Spánek ovlivňuje pozornost, emoce i rozhodování – přesně ty tři věci, které tahle kniha potřebuje.
+
+Tři věci: stejné vstávání, hodina bez displeje, ráno světlo.
+
+Měř, jak dlouho ti ráno trvá se rozmyslet.
 
 ## Srdce, HRV a koherence
 
@@ -128,10 +131,14 @@ Tělo se dá uklidnit jen tělem. Ne myšlenkou. Myšlenka může vysvětlovat, 
 ### Postup: dvě minuty před náročnou věcí
 
 1. Postav se. Chodidla na šířku pánve.
-2. Pětkrát pomalý výdech, dvakrát delší než nádech.
-3. Protřes ruce. Uvolni ramena.
-4. Řekni nahlas jednu větu, kterou potřebuješ říct. Pomalu.
-5. Jdi.
+
+Pětkrát pomalý výdech, dvakrát delší než nádech.
+
+Protřes ruce. Uvolni ramena.
+
+Řekni nahlas jednu větu, kterou potřebuješ říct. Pomalu.
+
+Jdi.
 
 Dvě minuty. Ne víc – delší příprava se zvrhne v přemýšlení.
 
@@ -151,7 +158,10 @@ Když je hlas vyšší a rychlejší než normálně, tělo nepomohlo. Když je 
 
 ### Shrnutí
 
-1. Tělo se uklidňuje tělem, ne myšlenkou.
-2. Tři vstupy: dlouhý výdech, pohyb, rovná pozice.
-3. Dvě minuty před náročnou věcí: postoj, výdechy, protřesení, jedna věta nahlas.
-4. Měř, jak zní první věta – ne jak se cítíš.
+Tělo se uklidňuje tělem, ne myšlenkou.
+
+Tři vstupy: dlouhý výdech, pohyb, rovná pozice.
+
+Dvě minuty před náročnou věcí: postoj, výdechy, protřesení, jedna věta nahlas.
+
+Měř, jak zní první věta – ne jak se cítíš.

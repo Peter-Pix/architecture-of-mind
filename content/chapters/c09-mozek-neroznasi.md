@@ -80,12 +80,15 @@ Dvě věci, které jdou změřit.
 
 ## Shrnutí
 
-1. Mentální nácvik nefunguje proto, že by nahradil trénink. Funguje proto, že snižuje nejistotu – a nejistota blokuje výkon víc než chybějící dovednost.
-2. Nezaměňuj přípravu a provedení. Hlava je nerozliší, ale svaly ano.
-3. Pět kroků: jedna situace, místo, vlastní oči, nejnepříjemnější věta, konec u svého rozhodnutí.
-4. Nepředstavuj si triumf. Představa úspěchu bere energii, představa překážky ji dává.
-5. Měř dvě věci: kolik jsi trefil a za jak dlouho jsi zpátky.
+Mentální nácvik nefunguje proto, že by nahradil trénink. Funguje proto, že snižuje nejistotu – a nejistota blokuje výkon víc než chybějící dovednost.
+
+Nezaměňuj přípravu a provedení. Hlava je nerozliší, ale svaly ano.
+
+Pět kroků: jedna situace, místo, vlastní oči, nejnepříjemnější věta, konec u svého rozhodnutí.
+
+Nepředstavuj si triumf. Představa úspěchu bere energii, představa překážky ji dává.
+
+Měř dvě věci: kolik jsi trefil a za jak dlouho jsi zpátky.
 
 Vezmi si jednu věc, kterou zítra budeš dělat a bojíš se jí. Projdi ji v hlavě třikrát, z vlastních očí, včetně té nejnepříjemnější věty.
-
 A pak to udělej. Představa bez toho posledního kroku je jen sledování filmu o sobě.

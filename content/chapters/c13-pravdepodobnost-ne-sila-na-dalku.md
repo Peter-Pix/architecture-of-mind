@@ -122,7 +122,7 @@ Slovo, které se pro ten zážitek používá nejčastěji, je „přitažlivost
 
 A hlavně to, co se v té knize popisuje, **prostředníka má.** Říká se mu pozornost: čekáš určitou věc, tak si jí víc všímáš, víc si ji připouštíš a víc podle ní jednáš. To není přitahování. To je filtrování a vyvážení.
 
-V praxi to znamená: přitažlivost je přečtené slovo a nikoho už nezajímá. „Proč se ti některé věci dějí častěji než jiným?“ je otázka, kterou si lidi kladou, když se jim něco nedaří.
+V reálu to znamená: přitažlivost je přečtené slovo a nikoho už nezajímá. „Proč se ti některé věci dějí častěji než jiným?“ je otázka, kterou si lidi kladou, když se jim něco nedaří.
 
 Kdyby ten deník ukázal, že tvoje dominantní myšlenky předcházejí událostem víc, než by odpovídalo náhodě – co by to znamenalo?
 
@@ -156,12 +156,15 @@ Tři věci, které bych do toho nepletl, ani kdyby mi to deset lidí potvrdilo.
 
 ## Shrnutí
 
-1. Zpětný pohled vždycky najde myšlenku, která k události sedí. To neznamená, že tam byla.
-2. Tři mechanismy, které vyrobí zážitek „přivolávání“ bez magie: pozornost, chování, výklad. Prostředník je pozornost, ne síla na dálku.
-3. Deník dominantních myšlenek: třikrát denně myšlenka, emoce 0–10, predikce. Zapsat předem a počítat i neshody.
-4. Kdyby to vyšlo, znamená to souvislost, ne zákon. Ze souvislosti si vezmeš práci. Ze zákona vinu.
-5. „Jako by“ funguje na tvoje chování, ne na svět. Bez jednání je to jen hezčí deníček.
+Zpětný pohled vždycky najde myšlenku, která k události sedí. To neznamená, že tam byla.
+
+Tři mechanismy, které vyrobí zážitek „přivolávání“ bez magie: pozornost, chování, výklad. Prostředník je pozornost, ne síla na dálku.
+
+Deník dominantních myšlenek: třikrát denně myšlenka, emoce 0–10, predikce. Zapsat předem a počítat i neshody.
+
+Kdyby to vyšlo, znamená to souvislost, ne zákon. Ze souvislosti si vezmeš práci. Ze zákona vinu.
+
+„Jako by“ funguje na tvoje chování, ne na svět. Bez jednání je to jen hezčí deníček.
 
 Zítra ráno si napiš tři řádky. Myšlenka, emoce, co čekáš. Jeden týden. Pak si to spočítej.
-
 Ať to vyjde nebo ne, budeš mít něco, co většina lidí nemá: vlastní data. A ta jsou lepší než všechny knížky, co slibují sílu na dálku, dohromady – včetně téhle.

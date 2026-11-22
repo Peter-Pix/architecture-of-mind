@@ -122,11 +122,16 @@ Deprese není špatná nálada ani nedostatek motivace. Odborná péče má růz
 
 ## Shrnutí
 
-1. **Všichni umíme poradit ostatním. Málokdo umí poradit sám sobě.** Rozdíl není v inteligenci ani ve znalostech. Je v tom, kdo komu radu dává.
-2. Solomonův paradox: o problémech druhých uvažujeme moudřeji než o svých. Instrukce podívat se z odstupu ten rozdíl smazala (Grossmann a Kross, 693 účastníků).
-3. Metoda není zrcadlo. Je to změna příjemce rady. Zrcadlo jen dává té změně konkrétní podobu.
-4. Šest kroků: pojmenuj, kdo tam sedí → ptej se jeho → nevzdej to po první odpovědi → hledej logiku, ne výmluvy → jeden krok → udělej ho.
-5. **Rada obsahuje krok. Lítost ne.**
-6. Není to léčba deprese. Je to změna perspektivy – a ta má své meze i své místo.
+**Všichni umíme poradit ostatním. Málokdo umí poradit sám sobě.** Rozdíl není v inteligenci ani ve znalostech. Je v tom, kdo komu radu dává.
+
+Solomonův paradox: o problémech druhých uvažujeme moudřeji než o svých. Instrukce podívat se z odstupu ten rozdíl smazala (Grossmann a Kross, 693 účastníků).
+
+Metoda není zrcadlo. Je to změna příjemce rady. Zrcadlo jen dává té změně konkrétní podobu.
+
+Šest kroků: pojmenuj, kdo tam sedí → ptej se jeho → nevzdej to po první odpovědi → hledej logiku, ne výmluvy → jeden krok → udělej ho.
+
+**Rada obsahuje krok. Lítost ne.**
+
+Není to léčba deprese. Je to změna perspektivy – a ta má své meze i své místo.
 
 Někdy nepotřebuješ další radu. Potřebuješ změnit perspektivu, ze které si ji dáváš. A někdy je nejjednodušší poradit člověku, kterého vidíš před sebou, než člověku, kterým právě jsi.

@@ -82,7 +82,7 @@ Kdyby ti někdo dal hoblík a řekl „tady to máš, ale nikdo tě to nenaučí
 
 S hlavou se to stalo všem. Dostali jsme ji bez návodu. Od té doby se učíme za pochodu: od rodičů, od učitelů, od lidí, kteří taky žádný návod neměli.
 
-Někdo se to naučil dobře. Většina lidí se naučila tak nějak a pak to přestala řešit. Ne z lenosti. Z toho důvodu, že člověk nemůže řešit, o čem neví, že je to otázka.
+Někdo se to naučil dobře. Mnozí se to naučili tak nějak a pak to přestala řešit. Ne z lenosti. Z toho důvodu, že člověk nemůže řešit, o čem neví, že je to otázka.
 
 ## Pět let zpívání falešně
 
@@ -108,7 +108,7 @@ Rozdíl je důležitý, protože z něj plynou dvě věty, které si neodporují
 
 **První: vrozené dispozice existují.** Kdo má dva metry deset, bude nejspíš lepší basketbalista než kdo má metr šedesát. To není názor, to je výška. Dispozice určuje **startovní pozici**, ne výsledek.
 
-**Druhá: dispozice není omluva ani trest.** Znamená jen, že některé věci tě budou stát víc práce než jiného člověka. Většina lidí tenhle rozdíl přeskočí a udělá z něj dvě chyby naráz – buď „nemám talent, tak nic“, nebo „když budu chtít, budu nejlepší na světě“. Ani jedno není pravda.
+**Druhá: dispozice není omluva ani trest.** Znamená jen, že některé věci tě budou stát víc práce než jiného člověka. Většina z nás tenhle rozdíl přeskočí a udělá z něj dvě chyby naráz – buď „nemám talent, tak nic“, nebo „když budu chtít, budu nejlepší na světě“. Ani jedno není pravda.
 
 ### Co v tom pokusu bylo, co tam nebylo
 
@@ -160,14 +160,19 @@ Měření má být konkrétní: kolik věcí z odkládaného seznamu jsem uděla
 
 ## Shrnutí
 
-1. „Nemám na to hlavu“ je popis osoby, ne stavu. To je hlavní chyba věty.
-2. Hlava není to, co máš. Je to to, s čím pracuješ – a nástroj se dá nabrousit. Ale nabroušený nástroj neurčuje, kam jedeš.
-3. Rozdíl mezi nástrojem a směrem je celý rozdíl mezi touhle knihou a ostatními. Nástroj se brousí. Směr se otáčí.
-4. Hlava funguje pořád: filtruje, vysvětluje, opakuje. A tím tě posouvá – pořád, i když nic neděláš.
-5. Když je necháš být, posouvají tě k tomu, na co jsi zvyklý. Zvyk na začátku vypadá jako náhoda, uprostřed jako vzor a na konci jako osud.
-6. Přelož diagnózu na dovednost. Nic víc. O šancích to neříká nic, o příčině všechno.
-7. Nejbližší cíl není lepší názor na sebe. Nejbližší cíl je jeden fakt, který tvému názoru odporuje.
+„Nemám na to hlavu“ je popis osoby, ne stavu. To je hlavní chyba věty.
+
+Hlava není to, co máš. Je to to, s čím pracuješ – a nástroj se dá nabrousit. Ale nabroušený nástroj neurčuje, kam jedeš.
+
+Rozdíl mezi nástrojem a směrem je celý rozdíl mezi touhle knihou a ostatními. Nástroj se brousí. Směr se otáčí.
+
+Hlava funguje pořád: filtruje, vysvětluje, opakuje. A tím tě posouvá – pořád, i když nic neděláš.
+
+Když je necháš být, posouvají tě k tomu, na co jsi zvyklý. Zvyk na začátku vypadá jako náhoda, uprostřed jako vzor a na konci jako osud.
+
+Přelož diagnózu na dovednost. Nic víc. O šancích to neříká nic, o příčině všechno.
+
+Nejbližší cíl není lepší názor na sebe. Nejbližší cíl je jeden fakt, který tvému názoru odporuje.
 
 Teď si vezmi tu svoji větu. Ne tu z knížky. Tu svoji.
-
 A řekni ji nahlas tak, jak ji slyšíš v hlavě. Už jen tím, že ji uslyšíš zvenku, ztratí kus váhy. Není to moc. Ale je to první krok a jde udělat hned.

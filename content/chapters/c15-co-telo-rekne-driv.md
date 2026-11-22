@@ -42,11 +42,15 @@ Když ti někdo po rozhovoru řekne „ty jsi byl v pohodě“ – a ty jsi při
 
 ## Shrnutí
 
-1. Tělo mluví dřív než slova a nedá se sehrát. Dá se ale ovlivnit pozicí, ne snahou.
-2. Tři signály: oči u důležité věty, ramena a ruce, ztuhnutí místo pohybu.
-3. Čtyři kroky: zjistit svůj vzorec, nahradit jednu věc, dvě vteřiny před odpovědí, stoupnout si.
-4. Nečti z toho diagnózy. Kontext rozhoduje.
-5. Cíl není přestat se bát. Cíl je, aby to nepoznat a výsledek to nezměnilo.
+Tělo mluví dřív než slova a nedá se sehrát. Dá se ale ovlivnit pozicí, ne snahou.
+
+Tři signály: oči u důležité věty, ramena a ruce, ztuhnutí místo pohybu.
+
+Čtyři kroky: zjistit svůj vzorec, nahradit jednu věc, dvě vteřiny před odpovědí, stoupnout si.
+
+Nečti z toho diagnózy. Kontext rozhoduje.
+
+Cíl není přestat se bát. Cíl je, aby to nepoznat a výsledek to nezměnilo.
 
 ## Emoční nákaza
 
@@ -242,4 +246,4 @@ Cílem není dokonalý přenos. Cílem je, aby to, co se ztratí, nebylo to pods
 
 ### Co nevím
 
-Nevím, jak velký díl přenosu je napodobování a jak velký je to, že oba reagujeme na stejnou věc v místnosti. V praxi to nejde dobře oddělit. Ať je to tak nebo tak, postup je stejný.
+Nevím, jak velký díl přenosu je napodobování a jak velký je to, že oba reagujeme na stejnou věc v místnosti. Když to zkusíš to nejde dobře oddělit. Ať je to tak nebo tak, postup je stejný.

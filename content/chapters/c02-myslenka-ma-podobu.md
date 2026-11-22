@@ -68,7 +68,7 @@ Nejde o to, co si myslíš. Jde o to, jak to říkáš – protože forma rozhod
 Ne pět. Jednu. Tu, kterou si o sobě říkáš nejčastěji. Když nevíš, jdi na to nepřímo: co bys řekl nahlas, kdyby se ti něco nepovedlo a nikdo tě neslyšel? To je ta věta.
 
 **2. Najdi spouštěč.**
-Kdy se ta věta objeví? Po chybě. Před telefonem. Ráno. Když se někdo ozve špatným tónem. Většina lidí zná větu, ale nezná spouštěč – a proto s ní neumí pracovat. Spouštěč je místo, kde se to rozhoduje.
+Kdy se ta věta objeví? Po chybě. Před telefonem. Ráno. Když se někdo ozve špatným tónem. Větu zná skoro každý. Spouštěč ne. – a proto s ní neumí pracovat. Spouštěč je místo, kde se to rozhoduje.
 
 **3. Postav konkurenční cestu, ne zeď.**
 Tady se to nejvíc pokazí. „Už si to nebudu říkat“ nefunguje, protože hlava neumí pracovat s negací. Když ti řeknu „nemysli na bílého medvěda“, budeš na něj myslet celý den.
@@ -227,7 +227,7 @@ Když si zapamatuješ jen půlku – že se to dá přepsat – uděláš si z t
 
 A teď ta věta, kterou jsi možná slyšel: **„Nejsou limity, jsou jen limitující myšlenky.“**
 
-Není to pravda. Limity existují a jsou tvrdé: čas, peníze, zdraví, talent, situace. Většina lidí, kteří tuhle větu citují, neřeší limity zvenku. Řeší limity, které si postavili sami – a to je jiná práce.
+Není to pravda. Limity existují a jsou tvrdé: čas, peníze, zdraví, talent, situace. Kdo tuhle větu cituje, většinou neřeší limity zvenku. Řeší limity, které si postavili sami – a to je jiná práce.
 
 Takže to řeknu takhle: **většina limitů, které ti stojí v cestě, je v hlavě. Ne všechny. A rozhodnout, které jsou které, je celá ta práce.**
 
@@ -239,17 +239,21 @@ Ne. Namlouvat si něco, co nevěříš, je nejlepší způsob, jak tu dráhu zab
 Pracuje se s pravdou, která je nepříjemná: „zatím mi to nejde tak, jak bych chtěl, a ještě jsem nezkusil tuhle cestu“. To není lež. To je přesný popis situace a zároveň zadání.
 
 **„A není to jenom síla pozitivního myšlení?“**
-Není, a rozdíl je zásadní. Pozitivní myšlení je nálada. Tohle je změna zadání.
+Není. A ten rozdíl je celý. Pozitivní myšlení je nálada. Tohle je změna zadání.
 
 Když si řekneš „všechno bude dobré“, nedáš hlavě nic k práci. Když si řekneš „tohle zvládnu, protože jsem zvládl tamto“, dáš jí konkrétní srovnání. První je útěcha. Druhé je argument.
 
 ## Shrnutí
 
-1. Myšlenka není obláček. Je to práce mozku – a co má podobu, to se dá trénovat.
-2. Nemůžeš se odnaučit. Můžeš se přeučit. Stará cesta zůstane sjízdná, ale nemusíš po ní chodit.
-3. Rozhoduje frekvence, ne síla. Pět set malých věcí porazí jeden velký zážitek.
-4. Nedávej hlavě zákaz, dej jí náhradu. Negace nefunguje, konkurenční věta ano.
-5. Měř čas od spouštěče k reakci. Ne náladu.
+Myšlenka není obláček. Je to práce mozku – a co má podobu, to se dá trénovat.
+
+Nemůžeš se odnaučit. Můžeš se přeučit. Stará cesta zůstane sjízdná, ale nemusíš po ní chodit.
+
+Rozhoduje frekvence, ne síla. Pět set malých věcí porazí jeden velký zážitek.
+
+Nedávej hlavě zákaz, dej jí náhradu. Negace nefunguje, konkurenční věta ano.
+
+Měř čas od spouštěče k reakci. Ne náladu.
 
 Teď si vezmi tu jednu větu, kterou si o sobě říkáš nejčastěji. Ne tu, kterou bys chtěl mít. Tu skutečnou.
 

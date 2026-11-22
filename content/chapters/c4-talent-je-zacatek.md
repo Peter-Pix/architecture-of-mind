@@ -142,11 +142,16 @@ Třetí: **našel jsi jinou věc, kterou jsi odepsal, a začínáš o ní uvažo
 
 ## Shrnutí
 
-1. „Nemám na to talent“ je vysvětlení, které se nedá s ničím dělat. Proto je tak pohodlné.
-2. Pět až šest let, 1 800–3 650 hodin, dvě oktávy. Prokázalo, že moje původní hranice nebyla pevná. Neprokázalo, že talent neexistuje.
-3. Predispozice, schopnost a výkon jsou tři různé věci. Predispozice určuje start, ne cíl.
-4. **Talent může ovlivnit, odkud startuješ. Neznamená to, že musí rozhodnout, kam doběhneš.**
-5. Fungovalo ne chtění, ale konkrétní cíl, okamžitá zpětná vazba, práce na slabině a postupné zvyšování náročnosti.
-6. Nejtěžší není zlepšit výkon. Je to zlepšit měřidlo – a přiznat, že to, co se ti před měsícem zdálo dobré, je špatné.
+„Nemám na to talent“ je vysvětlení, které se nedá s ničím dělat. Proto je tak pohodlné.
+
+Pět až šest let, 1 800–3 650 hodin, dvě oktávy. Prokázalo, že moje původní hranice nebyla pevná. Neprokázalo, že talent neexistuje.
+
+Predispozice, schopnost a výkon jsou tři různé věci. Predispozice určuje start, ne cíl.
+
+**Talent může ovlivnit, odkud startuješ. Neznamená to, že musí rozhodnout, kam doběhneš.**
+
+Fungovalo ne chtění, ale konkrétní cíl, okamžitá zpětná vazba, práce na slabině a postupné zvyšování náročnosti.
+
+Nejtěžší není zlepšit výkon. Je to zlepšit měřidlo – a přiznat, že to, co se ti před měsícem zdálo dobré, je špatné.
 
 Nikdy nezaměňuj současnou hranici svých schopností za hranici svých možností. Není to motivační věta. Je to popis chyby, kterou jsem dělal dvacet let.

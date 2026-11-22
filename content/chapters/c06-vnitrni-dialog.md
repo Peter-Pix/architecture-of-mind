@@ -8,11 +8,11 @@ Sedíš sám v prázdném bytě. Nikdo tam není. A přesto tam někdo mluví.
 
 Komentuje to, co děláš. Ví, co jsi minulý týden nezvládl. Ví, že ta žena na tebe včera koukala divně. A má názor na to, jak vypadáš, když jdeš spát.
 
-Většina lidí ten hlas zná tak dobře, že ho nepovažuje za nic zvláštního. Je to přece „já“.
+Ten hlas znáš tak dobře, že ho nepovažuje za nic zvláštního. Je to přece „já“.
 
 Jenže není. Nebo jinak: není jenom já.
 
-Kdyby to bylo jen já, nemluvilo by to se mnou tak, jak mluví. Většina lidí si v hlavě tyká s někým, komu by nahlas nikdy nic takového neřekla – a kdyby to slyšeli zvenku, od cizího člověka, na ulici by se otočili.
+Kdyby to bylo jen já, nemluvilo by to se mnou tak, jak mluví. Většina z nás si v hlavě tyká s někým, komu by nahlas nikdy nic takového neřekla – a kdyby to slyšeli zvenku, od cizího člověka, na ulici by se otočili.
 
 ## Kde se to vzalo
 
@@ -90,12 +90,15 @@ To je celý výsledek. Ne že ten hlas přestane mluvit. Že přestane mluvit be
 
 ## Shrnutí
 
-1. Hlas v hlavě není jen „já“. Většinu toho, co ti říká, jsi nevymyslel.
-2. Vnitřní řeč vznikla z hlasité řeči v dětství. Ztišila se, ale nezmizela – a tím se vymkla kontrole.
-3. Tři hlasy: kritik (předchází trapasu), ochránce (odkládá), plánovač (bere spánek). Každý má svůj důvod.
-4. Zapiš věty, urči, čí jsou, najdi, před čím tě chrání – a přejmenuj je.
-5. Úspěch není ticho. Úspěch je, že tu větu poznáš jako cizí dřív, než tě stihne rozhodnout.
+Hlas v hlavě není jen „já“. Většinu toho, co ti říká, jsi nevymyslel.
+
+Vnitřní řeč vznikla z hlasité řeči v dětství. Ztišila se, ale nezmizela – a tím se vymkla kontrole.
+
+Tři hlasy: kritik (předchází trapasu), ochránce (odkládá), plánovač (bere spánek). Každý má svůj důvod.
+
+Zapiš věty, urči, čí jsou, najdi, před čím tě chrání – a přejmenuj je.
+
+Úspěch není ticho. Úspěch je, že tu větu poznáš jako cizí dřív, než tě stihne rozhodnout.
 
 Dneska si vezmi jednu větu, kterou si říkáš nejčastěji. Napiš ji na papír a vedle ní otázku: „kdy jsi to slyšel poprvé?“
-
 Když si vzpomeneš, máš vyhráno. Když ne, máš aspoň zadání.

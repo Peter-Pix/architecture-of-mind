@@ -14,7 +14,7 @@ Liší se jen dvěma věcmi: kdo je napsal a jestli to bylo úmyslně.
 
 ## Není to mluvení do zdi
 
-Většina lidí si myslí, že sugesce znamená „přesvědčit se o něčem, co není pravda“. Proto to nezkouší. Protože podvědomě tuší, že lhát si do očí celý den je otrava a stejně to nevyjde.
+Mnozí si myslí, že sugesce znamená „přesvědčit se o něčem, co není pravda“. Proto to nezkouší. Protože podvědomě tuší, že lhát si do očí celý den je otrava a stejně to nevyjde.
 
 Funguje to jinak.
 
@@ -121,10 +121,14 @@ Tři věci, každá měřitelná:
 
 ## Shrnutí
 
-1. Autosugesci děláš pořád. Rozhoduje jen to, jestli je tvoje, nebo ji napsal někdo jiný před dvaceti lety.
-2. Sugesce nemění fakta. Mění filtr – a filtr rozhoduje o tom, co uvidíš.
-3. Tři složky: opakování v různých situacích, emoce a identita. Identita je nejsilnější.
-4. Nová věta musí být uvěřitelná aspoň z pěti procent a krátká jako povel. Dlouhá věta je text.
-5. První úspěch je, že si tu starou vůbec všimneš.
+Autosugesci děláš pořád. Rozhoduje jen to, jestli je tvoje, nebo ji napsal někdo jiný před dvaceti lety.
+
+Sugesce nemění fakta. Mění filtr – a filtr rozhoduje o tom, co uvidíš.
+
+Tři složky: opakování v různých situacích, emoce a identita. Identita je nejsilnější.
+
+Nová věta musí být uvěřitelná aspoň z pěti procent a krátká jako povel. Dlouhá věta je text.
+
+První úspěch je, že si tu starou vůbec všimneš.
 
 Vezmi si papír a napiš tři věci: svoji automatickou větu, co přesně tvrdí, a verzi, které věříš aspoň z pěti procent. Celé to je práce na deset minut. Ale ta věta tam pak bude jiná – a to je celý rozdíl mezi hlavou, která ti vládne, a hlavou, se kterou pracuješ.

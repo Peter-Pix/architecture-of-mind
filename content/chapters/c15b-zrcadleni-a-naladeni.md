@@ -63,7 +63,7 @@ Nejčastější odpověď je „urči jeho typ“. A tady musím být velmi pře
 **MBTI.** Myers–Briggs Type Indicator rozděluje lidi podle čtyř dichotomií do šestnácti typů. Má obrovskou popularitu v korporacích a skoro žádnou vědeckou podporu. Hlavní problémy:
 
 - **Typy nejsou stabilní.** Velká část lidí dostane při opakovaném testu jiný typ – v některých studiích víc než polovina.
-- **Dichotomie nejsou dichotomie.** Většina lidí nesedí na jednom konci škály. Rozdělení na „introvert / extrovert“ je řez tam, kde je spojitá křivka.
+- **Dichotomie nejsou dichotomie.** Málokdo sedí na jednom konci škály. Rozdělení na „introvert / extrovert“ je řez tam, kde je spojitá křivka.
 - **Nepředpovídá výkon.** Metaanalýzy nenašly, že by typ predikoval pracovní výkon nebo spokojenost v týmu.
 
 **Jung.** Jung sám MBTI nevytvořil – to udělaly dvě Američanky, které jeho myšlenky zjednodušily. Jungova práce s typy je zajímavá jako **způsob přemýšlení o tom, jak se lidé liší**, ne jako klasifikace. Sám Jung psal, že čistý typ je v praxi vzácnost a že typologie je pomůcka, ne pravda.
@@ -127,7 +127,7 @@ Z toho plynou dvě praktické věci, které nejsou v žádné typologii:
 
 **Když mluvíš s rychlým člověkem, skrať svoje věty.** Ne obsah. Formu. Dlouhá věta s jednou pointou na konci je pro něj ztráta času, protože pointa přichází pozdě.
 
-A třetí, která je nejhůř proveditelná: **když máte oba stejný rytmus, nechte ho běžet.** Většina lidí v tu chvíli začne mluvit o sobě, protože je to příjemné. A tím ten rytmus rozbijí.
+A třetí, která je nejhůř proveditelná: **když máte oba stejný rytmus, nechte ho běžet.** Většina z nás v tu chvíli začne mluvit o sobě, protože je to příjemné. A tím ten rytmus rozbijí.
 
 ## Kde se to pokazí
 
@@ -153,16 +153,20 @@ A jeden protisignál: když se rozhovor nese v příjemném tempu, ale obsah se 
 
 ## Co nevím
 
-Nevím, kolik z toho, co lidé popisují jako „chemii“ nebo „porozumění bez slov“, je zrcadlení a kolik je to, že oba reagují na stejnou věc ve stejné místnosti. V praxi se to nedá oddělit.
+Nevím, kolik z toho, co lidé popisují jako „chemii“ nebo „porozumění bez slov“, je zrcadlení a kolik je to, že oba reagují na stejnou věc ve stejné místnosti. Když to zkusíš se to nedá oddělit.
 
 A nevím, jestli se zrcadlení dá naučit tak, aby působilo přirozeně. Moje zkušenost je, že ne – že to, co se dá naučit, je **pozornost**, a zrcadlení je její vedlejší produkt. Ale to je moje zkušenost, ne prokázaný fakt.
 
 ## Shrnutí
 
-1. Automatické napodobování existuje a má následek: kdo tě napodobí, tomu jsi sympatičtější. Je to měřený jev, ne pocit.
-2. Vědomé zrcadlení vypadá jako maska. Nezrcadli – vytvoř podmínky, ve kterých vznikne samo. Tou podmínkou je pozornost.
-3. Nepoužívej MBTI ani typologie jako nástroj. Nejsou stabilní a nepředpovídají nic, co potřebuješ.
-4. Místo typu čti tři věci: tempo, míra detailu, orientace na lidi vs. věci. Zjistíš je v prvních pěti minutách.
-5. A když si nejsi jistý, zeptej se. „Co si z toho bereš?“ je přesnější než jakákoli typologie.
+Automatické napodobování existuje a má následek: kdo tě napodobí, tomu jsi sympatičtější. Je to měřený jev, ne pocit.
+
+Vědomé zrcadlení vypadá jako maska. Nezrcadli – vytvoř podmínky, ve kterých vznikne samo. Tou podmínkou je pozornost.
+
+Nepoužívej MBTI ani typologie jako nástroj. Nejsou stabilní a nepředpovídají nic, co potřebuješ.
+
+Místo typu čti tři věci: tempo, míra detailu, orientace na lidi vs. věci. Zjistíš je v prvních pěti minutách.
+
+A když si nejsi jistý, zeptej se. „Co si z toho bereš?“ je přesnější než jakákoli typologie.
 
 Než půjdeš na další rozhovor, který má něco předat, zkus jednu věc: **první dvě minuty nemluv o svém tématu.** Uvidíš, co se stane s tempem.

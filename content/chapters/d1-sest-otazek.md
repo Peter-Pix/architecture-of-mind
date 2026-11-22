@@ -66,7 +66,7 @@ Když ti někdo řekne „mně se to potvrdilo“, tak to není špatně. Jen to
 
 Když se to nedá rozhodnout, není to měřitelné. A co není měřitelné, nedá se naučit – jen předávat jako názor.
 
-V praxi to vypadá takhle: jeden řekne, že z někoho cítí tíseň, druhý že z něj cítí klid. Oba dva jsou poctiví. Nikdo nemá způsob, jak to rozhodnout. Znamená to, že ani jeden necítí nic? Ne. Znamená to, že to, co cítí, není čtení z osoby. Je to reakce na ni. A ta je tvoje.
+Ve skutečnosti to vypadá takhle: jeden řekne, že z někoho cítí tíseň, druhý že z něj cítí klid. Oba dva jsou poctiví. Nikdo nemá způsob, jak to rozhodnout. Znamená to, že ani jeden necítí nic? Ne. Znamená to, že to, co cítí, není čtení z osoby. Je to reakce na ni. A ta je tvoje.
 
 **Jak ji použít:** když se s někým neshodneš na tom, co z člověka „jde“, ber to jako informaci o sobě, ne o tom člověku. Není to nic méněcenného. Je to přesnější.
 
@@ -109,15 +109,18 @@ A hlavně: **u každé, která šla do koše, si zapiš, co jsi místo ní získ
 
 ## Shrnutí
 
-1. **Otázka první:** existuje nudnější vysvětlení? Když ano a nic nepřidá, tvoje slovo bylo navíc.
-2. **Otázka druhá:** co by tě vyvedlo z víry? Když nic, není to poznatek o světě.
-3. **Otázka třetí:** kolikrát to nevyšlo a nezapsal sis to?
-4. **Otázka čtvrtá:** proč to funguje jen u těch, kdo už věří?
-5. **Otázka pátá:** když se dva neshodnou, čí čtení platí? Když se nedá rozhodnout, není měřitelné.
-6. **Otázka šestá:** co z toho plyne pro to, co uděláš zítra?
+**Otázka první:** existuje nudnější vysvětlení? Když ano a nic nepřidá, tvoje slovo bylo navíc.
+
+**Otázka druhá:** co by tě vyvedlo z víry? Když nic, není to poznatek o světě.
+
+**Otázka třetí:** kolikrát to nevyšlo a nezapsal sis to?
+
+**Otázka čtvrtá:** proč to funguje jen u těch, kdo už věří?
+
+**Otázka pátá:** když se dva neshodnou, čí čtení platí? Když se nedá rozhodnout, není měřitelné.
+
+**Otázka šestá:** co z toho plyne pro to, co uděláš zítra?
 
 A jedna věta na konec, protože si ji potřebuju pamatovat víc než ty:
-
 **Nevěřím míň. Věřím opatrněji – a vím, kde končí moje data a začíná moje víra.**
-
 To je celý. Zbytek je praxe.

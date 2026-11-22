@@ -64,7 +64,7 @@ Když jsem se ptal lidí, kdy si nejvíc připadají slabí, skoro všichni řek
 
 Ne náhodou.
 
-Ráno je hlava prázdná. Ještě nemáš v sobě naloženo to, co ti během dne přivezou druhý. První věta, kterou si řekneš, je vlastně nastavení na celý den. Většina lidí tam řekne: „kurva, už zase“. A pak se diví.
+Ráno je hlava prázdná. Ještě nemáš v sobě naloženo to, co ti během dne přivezou druhý. První věta, kterou si řekneš, je vlastně nastavení na celý den. Většina z nás tam řekne: „kurva, už zase“. A pak se diví.
 
 Večer je to jinak. Už nemáš kam utéct. Nemáš co dělat. Takže se ti vrací to, co jsi přes den nestihl zpracovat. A protože jsi unavenej, bereš to nejhorší možnou verzí.
 

@@ -6,7 +6,7 @@ title: "Peníze, vztahy a selhání"
 
 „Nejsem na to dost drahý.“
 
-Většina lidí, kteří mají problém s penězi, nemá problém s penězi. Má problém s tím, co si o sobě myslí, když si má říct o víc.
+Kdo má problém s penězi, nemá problém s penězi. Má problém s tím, co si o sobě myslí, když si má říct o víc.
 
 A je to zrádné, protože na rozdíl od jiných kapitol tady nejde o pocit. Jde o větu, kterou řekneš druhému člověku. A ta věta se dá natrénovat.
 
@@ -48,11 +48,15 @@ Když ti nikdo neřekne ne, máš cenu nízko. To je celý test. Ne to, jestli s
 
 ## Shrnutí
 
-1. Problém s penězi je často problém s tím, co si o sobě myslíš, když si máš říct o víc.
-2. Slepují se tři věci: hodnota práce, hodnota člověka, strach z odmítnutí. Rozhoduje druhá a třetí.
-3. Pět kroků: co to přinese, cena bez přídavných jmen, věta bez omluvy, ticho, svoje minimum.
-4. Když ti nikdo neřekne ne, máš cenu nízko.
-5. Vliv není počet lidí, kteří tě slyší. Je to počet lidí, kteří se podle tebe rozhodují – a to se počítá podle důvěry, opakování, pozice a načasování.
+Problém s penězi je často problém s tím, co si o sobě myslíš, když si máš říct o víc.
+
+Slepují se tři věci: hodnota práce, hodnota člověka, strach z odmítnutí. Rozhoduje druhá a třetí.
+
+Pět kroků: co to přinese, cena bez přídavných jmen, věta bez omluvy, ticho, svoje minimum.
+
+Když ti nikdo neřekne ne, máš cenu nízko.
+
+Vliv není počet lidí, kteří tě slyší. Je to počet lidí, kteří se podle tebe rozhodují – a to se počítá podle důvěry, opakování, pozice a načasování.
 
 ## Na koho tvoje slovo doopravdy působí
 
@@ -133,9 +137,11 @@ Když ti to začne být jedno, co si o tom kdo myslí – a přitom to děláš 
 
 ### Shrnutí
 
-1. Většina lidí skončí ne proto, že by to nefungovalo, ale protože to doma začne být divné.
-2. Nemluv o tom, dokud se nezeptají. Neměň druhého. Měj to svoje místo. Odpovídej krátce.
-3. Nehádej se o víře. Nemáš data a on nemá data.
+Většina z nás skončí ne proto, že by to nefungovalo, ale protože to doma začne být divné.
+
+Nemluv o tom, dokud se nezeptají. Neměň druhého. Měj to svoje místo. Odpovídej krátce.
+
+Nehádej se o víře. Nemáš data a on nemá data.
 
 ## Selhání a návrat
 
@@ -179,10 +185,13 @@ Výdrž není přímka. Je to počet návratů.
 
 ### Shrnutí
 
-1. Vynechání není selhání. Selhání je přesvědčení, že po vynechání už to nemá cenu.
-2. Návrat: nedohánět, dvě minuty, začni tím nejpříjemnějším, zapiš, co se stalo, nech to viditelně.
-3. Nezačínej znovu od začátku. Vrať se tam, kde jsi byl, jen menší dávkou.
-4. Počítej návraty, ne dny v řadě.
+Vynechání není selhání. Selhání je přesvědčení, že po vynechání už to nemá cenu.
+
+Návrat: nedohánět, dvě minuty, začni tím nejpříjemnějším, zapiš, co se stalo, nech to viditelně.
+
+Nezačínej znovu od začátku. Vrať se tam, kde jsi byl, jen menší dávkou.
+
+Počítej návraty, ne dny v řadě.
 
 ## Rituál versus závislost na rituálu
 
@@ -232,7 +241,10 @@ Když to ve vlaku nedokážeš a cítíš se kvůli tomu špatně, podívej se n
 
 ### Shrnutí
 
-1. Rituál je zkratka, která pomáhá. A taky místo, kde se dá uvíznout.
-2. Tři znaky problému: nejde to bez podmínek, trvá to dýl než práce, bojíš se vynechání.
-3. Zkoušej to občas špatně, drž to krátké, odebírej jednu věc, rozlišuj svoje potřeby a efekt.
-4. Pomůcka, ne identita.
+Rituál je zkratka, která pomáhá. A taky místo, kde se dá uvíznout.
+
+Tři znaky problému: nejde to bez podmínek, trvá to dýl než práce, bojíš se vynechání.
+
+Zkoušej to občas špatně, drž to krátké, odebírej jednu věc, rozlišuj svoje potřeby a efekt.
+
+Pomůcka, ne identita.

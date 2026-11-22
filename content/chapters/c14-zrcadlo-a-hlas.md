@@ -28,7 +28,7 @@ Zrcadlo je jediný nástroj, který ten šum ukáže. Ne vrátí ti zpětnou vaz
 
 ## Sedm věcí, které zrcadlo odhalí
 
-1. **Kam se díváš.** Většina lidí uhne očima, když řeknou něco, co je pro ně důležité.
+1. **Kam se díváš.** Skoro každý uhne očima, když řekne něco, co je pro něj důležité.
 2. **Co děláš s rukama.** Ne „máš je divné“ – ale kde je máš, když nevíš, co říct.
 3. **Kde máš bradu.** Dolů = omluva. Nahoru a dozadu = arogance. Rovně = nic.
 4. **Jestli se usmíváš, když říkáš vážnou věc.** Tohle dělá polovina lidí a je to nejčastější důvod, proč je nikdo nebere vážně.
@@ -96,13 +96,19 @@ Jedna věc, která je naopak dobře popsaná a jde proti intuici: **když se na 
 
 ## Shrnutí
 
-1. Komunikace je jediný kanál, který z tvého vnitřního světa ostatní mají. Když šumí, tvoje myšlenky se k nim nedostanou.
-2. Dvě minuty denně před zrcadlem je nejmenší dávka, která ještě něco dělá. Patnáct minut je důvod, proč to lidi nedělají.
-3. Odstup je to, co z „pravdy o světě“ udělá zase myšlenku. Zrcadlo ho dává fyzicky a mluvit o sobě jako o druhém člověku ho dává jazykově.
-4. Zrcadlo ukáže to, co fakt posíláš – ne to, co si myslíš, že posíláš.
-5. Patnáct minut: jedno téma, jednou normálně, zpomalit, jednou týdně nahrát, měnit jednu věc.
-6. Když patnáct minut nejde, dvě minuty denně. Ale každý den.
-7. Ten, kdo netrénuje komunikaci, si střílí do nohy – protože komunikuje každý a málokdo dobře. Právě proto to vypadá, že to trénovat netřeba.
+Komunikace je jediný kanál, který z tvého vnitřního světa ostatní mají. Když šumí, tvoje myšlenky se k nim nedostanou.
+
+Dvě minuty denně před zrcadlem je nejmenší dávka, která ještě něco dělá. Patnáct minut je důvod, proč to lidi nedělají.
+
+Odstup je to, co z „pravdy o světě“ udělá zase myšlenku. Zrcadlo ho dává fyzicky a mluvit o sobě jako o druhém člověku ho dává jazykově.
+
+Zrcadlo ukáže to, co fakt posíláš – ne to, co si myslíš, že posíláš.
+
+Patnáct minut: jedno téma, jednou normálně, zpomalit, jednou týdně nahrát, měnit jednu věc.
+
+Když patnáct minut nejde, dvě minuty denně. Ale každý den.
+
+Ten, kdo netrénuje komunikaci, si střílí do nohy – protože komunikuje každý a málokdo dobře. Právě proto to vypadá, že to trénovat netřeba.
 
 Kdo ti řekl, že něco nepotřebuješ trénovat, protože to děláš každý den? Chodit taky umíš každý den. A přesto se lidé učí chodit znovu po úraze.
 
@@ -134,7 +140,7 @@ Ta třetí fáze je celý smysl té práce. Do ní se ale nedá přeskočit – 
 
 **Klesání na konci věty.** Čeština má tendenci stoupat v otázce. Když stoupneš i v tvrzení, druhý to slyší jako nejistotu. Nauč se končit dolů.
 
-**Pauza.** Ne odmlka z rozpaků. Pauza před důležitou věcí a po ní. Většina lidí mluví, aby zaplnila ticho, a tím ho nikdy nepoužije.
+**Pauza.** Ne odmlka z rozpaků. Pauza před důležitou věcí a po ní. Většina lidí mluví, aby to ticho zaplnila, a tím ho nikdy nepoužije.
 
 **Hlasitost.** Ne hlasitěji, ale víc z hrudi. Když mluvíš z krku, zní to tenké. Když z břicha, má to váhu.
 
@@ -168,8 +174,12 @@ Ne že bys byl nesrozumitelný. Ale když se ptají, znamená to, že tě poslou
 
 ### Shrnutí
 
-1. Stejná slova, jiný hlas, jiný význam. Hlas není talent, je to návyk.
-2. Pět věcí: tempo, klesání na konci, pauza, hlas z hrudi, artikulace.
-3. Pět minut denně: jedna věta třikrát, stránka nahlas, pauza před klíčovým slovem, nahrávka jednou týdně.
-4. Nehrát divadlo. Cílem je tvoje přirozenost bez šumu.
-5. Dneska zkus u jedné věty zpomalit o třetinu. Uvidíš, co to udělá s tím, jak tě poslouchají.
+Stejná slova, jiný hlas, jiný význam. Hlas není talent, je to návyk.
+
+Pět věcí: tempo, klesání na konci, pauza, hlas z hrudi, artikulace.
+
+Pět minut denně: jedna věta třikrát, stránka nahlas, pauza před klíčovým slovem, nahrávka jednou týdně.
+
+Nehrát divadlo. Cílem je tvoje přirozenost bez šumu.
+
+Dneska zkus u jedné věty zpomalit o třetinu. Uvidíš, co to udělá s tím, jak tě poslouchají.

@@ -4,7 +4,7 @@ title: "Nácvik proher"
 ---
 ## Prohrát to dvakrát
 
-Většina lidí se na důležitou věc připravuje tak, že si představuje, jak to vyjde. A pak je překvapená, když to nevyjde – ne tím, že to nevyšlo, ale tím, že s tím neumí nic dělat.
+Většina lidí se na důležitou věc připravuje tak, že si představuje, jak to vyjde. A pak jsou překvapení, když to nevyjde – ne tím, že to nevyšlo, ale tím, že s tím neumí nic dělat.
 
 Druhá varianta je zvláštní: připraví se na to, že to nevyjde. Předem. Ne jako strašení. Jako cvičení.
 
@@ -66,12 +66,15 @@ Dřív to bylo dva týdny v hlavě. Teď dva dny. Cíl je dva dny. Ne nula, prot
 
 ## Shrnutí
 
-1. Strach není z neúspěchu, ale z toho, že nevíš, co bude potom.
-2. Nejhorší realistický scénář, plán prvního dne, kritérium pro konec, jedna věc, kterou si necháš.
-3. Napsat to předem. Potom už je to vzpomínání.
-4. Rozdíl mezi nacvičením a katastrofizací je plán. Bez něj je to mučení.
-5. Měř čas od průšvihu k prvnímu kroku. Cíl jsou dva dny.
+Strach není z neúspěchu, ale z toho, že nevíš, co bude potom.
+
+Nejhorší realistický scénář, plán prvního dne, kritérium pro konec, jedna věc, kterou si necháš.
+
+Napsat to předem. Potom už je to vzpomínání.
+
+Rozdíl mezi nacvičením a katastrofizací je plán. Bez něj je to mučení.
+
+Měř čas od průšvihu k prvnímu kroku. Cíl jsou dva dny.
 
 Vezmi si jednu věc, na kterou se letos chystáš a která může nevyjít. Napiš těch patnáct minut.
-
 Když to vyjde, ten papír zahodíš. Když ne, budeš mít aspoň plán – a to je víc, než má většina lidí v tu chvíli.

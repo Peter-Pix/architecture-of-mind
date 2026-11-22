@@ -4,7 +4,7 @@ title: "Naslouchání"
 ---
 ## Chceš-li předat myšlenku, nauč se nejdřív přijímat
 
-Většina lidí, kteří se chtějí naučit lépe komunikovat, dělá totéž: učí se argumentovat, rozšiřují slovní zásobu, hledají způsoby, jak přesvědčivě prezentovat vlastní myšlenky. Přeskakují přitom dovednost, která je pro výsledek často rozhodující: **umět být chvíli ten, kdo nemluví.**
+Kdo se chce naučit lépe komunikovat, dělá totéž: učí se argumentovat, rozšiřují slovní zásobu, hledají způsoby, jak přesvědčivě prezentovat vlastní myšlenky. Přeskakují přitom dovednost, která je pro výsledek často rozhodující: **umět být chvíli ten, kdo nemluví.**
 
 A v téhle podobě je to paradox: chceš-li lépe předávat svoje myšlenky, začni tím, že se naučíš lépe přijímat cizí. V předchozí kapitole šlo celou dobu o to, jak něco říct. Jenže komunikace má dvě strany – a ta druhá je statisticky důležitější.
 
@@ -68,7 +68,7 @@ A pro těžké rozhovory z téhle kapitoly to znamená něco nepříjemného: **
 
 Tohle není jen o dvou lidech. Woolleyová a kol. (2010, Science) hledali faktor kolektivní inteligence u malých skupin – dvě studie, 699 lidí, skupiny o dvou až pěti členech. Faktor existoval a **nebyl vysvětlitelný průměrnou inteligencí členů.** Souvisel mimo jiné se sociální citlivostí a s **rovnoměrnějším rozdělením prostoru pro mluvení.**
 
-Nejefektivnější skupina tedy nemusí být ta, kde má jeden člověk všechny nápady a ostatní mu přikyvují. Metaanalýza 150 studií (9 702 týmů) k tomu dodala, že s výkonem souvisí víc **kvalita** komunikace než její frekvence – hlavně sdílení a rozvíjení informací.
+Skupina, kde má jeden člověk všechny nápady a ostatní mu přikyvují, tedy nemusí být ta nejlepší. Metanalýza 150 studií (9 702 týmů) k tomu dodala, že s výkonem souvisí víc **kvalita** komunikace než její frekvence – hlavně sdílení a rozvíjení informací.
 
 Ale pozor na druhý konec: **jednotná myšlenka neznamená jednotný názor.** Skupina, která potlačí nesouhlas, skončí v kolektivní slepotě. Spolupráce potřebuje společný směr a zároveň lidi, kteří umí říct: „počkej, tohle podle mě nefunguje.“
 

@@ -56,11 +56,15 @@ A když se to povede, poznáš to podle jednoho: začneš mít méně příběh�
 
 ## Shrnutí
 
-1. Mysl je nástroj, který se dá trénovat. Nikdo to za tebe neudělá.
-2. Metoda není motivace. Metoda je rozklad, trénink a přiznaná hranice.
-3. Cvičení jsou jediná část, která se přenese do života. Vyber si jedno – to, které tě nejvíc štve.
-4. Dvě minuty denně, čtyři týdny, s návraty. Ne dokonale.
-5. Kniha neumí nahradit pomoc, kterou potřebuješ od lidí. Neumí to udělat za tebe.
+Mysl je nástroj, který se dá trénovat. Nikdo to za tebe neudělá.
+
+Metoda není motivace. Metoda je rozklad, trénink a přiznaná hranice.
+
+Cvičení jsou jediná část, která se přenese do života. Vyber si jedno – to, které tě nejvíc štve.
+
+Dvě minuty denně, čtyři týdny, s návraty. Ne dokonale.
+
+Kniha neumí nahradit pomoc, kterou potřebuješ od lidí. Neumí to udělat za tebe.
 
 ## Rok poté
 

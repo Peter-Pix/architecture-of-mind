@@ -12,7 +12,7 @@ A pak se diví, že je ten den takový, jaký je.
 
 Ta věta není náhoda a není to nálada, která na tebe spadne z nebe. Je to poslední věc, kterou ti hlava zpracovávala v noci, a první, kterou si nechala projít ráno. Ty dvě se potkají a udělají ti nastavení na celý den.
 
-Většina lidí to nechá být. Vstanou, vezmou telefon, přečtou si pět věcí, které s nimi nemají nic společného, a teprve pak začnou den. V tu chvíli už je rozhodnuto – protože první, co ta hlava v ten den dostala, nebyl tvůj záměr. Byl to cizí svět.
+Mnozí to nechají být. Vstanou, vezmou telefon, přečtou si pět věcí, které s nimi nemají nic společného, a teprve pak začnou den. V tu chvíli už je rozhodnuto – protože první, co ta hlava v ten den dostala, nebyl tvůj záměr. Byl to cizí svět.
 
 ## Proč zrovna ráno
 
@@ -78,11 +78,15 @@ To je celé měření. Zbytek je pocit a pocit si pamatuje jen to, co se mu hod�
 
 ## Shrnutí
 
-1. První věta dne je nastavení na celý den. Většina lidí ji nechává na algoritmu.
-2. Ráno je jediná chvíle, kdy si určuješ, co do hlavy pustíš první.
-3. Pět kroků: telefon pryč, sednout, tři věty nahlas, tři vteřiny obrazu, jeden úkol a jeho první krok.
-4. První týden se nestane nic. Kdo to vzdá v osmý den, vzdal to kvůli tempu, ne kvůli metodě.
-5. Měří se to sedmi políčky a jedním úkolem denně. Ne náladou.
+První věta dne je nastavení na celý den. Většina z nás ji nechává na algoritmu.
+
+Ráno je jediná chvíle, kdy si určuješ, co do hlavy pustíš první.
+
+Pět kroků: telefon pryč, sednout, tři věty nahlas, tři vteřiny obrazu, jeden úkol a jeho první krok.
+
+První týden se nestane nic. Kdo to vzdá v osmý den, vzdal to kvůli tempu, ne kvůli metodě.
+
+Měří se to sedmi políčky a jedním úkolem denně. Ne náladou.
 
 Zítra ráno to zkus. Jednu minutu. A když zaspíš, zkus to pozítří – protože to není o tom, mít dokonalý systém. Je to o tom, mít aspoň jednu chvíli dne, která je tvoje.
 
@@ -112,7 +116,7 @@ Z toho vyplývá jedna věc: poslední myšlenka dne není detail. Je to zadán�
 
 ### Tři věty, které noc nezachrání
 
-Než přijde to, co funguje, pojďme si říct, co nefunguje. Protože tyhle tři věty si lidi říkají pořád a diví se, že je to k ničemu.
+Než přijde to, co funguje: co nefunguje. Protože tyhle tři věty si lidi říkají pořád. A diví se, že to k ničemu není.
 
 **„Musím přestat myslet.“**
 Nemůžeš. A čím víc se o to snažíš, tím víc to tam je. Zákaz myšlení je ta nejspolehlivější cesta, jak tu myšlenku udržet vzhůru celou noc.
@@ -169,11 +173,15 @@ Měří se to ráno, ne večer.
 
 ### Shrnutí
 
-1. V noci se sejdou tři věci: únava, ticho a to, že si to ráno přineseš. Proto se to večer zdá horší.
-2. Neodhánět. Nechat scénu doběhnout dvacet vteřin – jinak se vrátí.
-3. Tři věci, které se povedly, a jeden úkol na zítra. Ne tři.
-4. Nech si to, co má zítra důsledek. Nech tady to, co je uzavřené a jen se vrací.
-5. Měř to ráno. První myšlenkou a dobou, než začneš.
+V noci se sejdou tři věci: únava, ticho a to, že si to ráno přineseš. Proto se to večer zdá horší.
+
+Neodhánět. Nechat scénu doběhnout dvacet vteřin – jinak se vrátí.
+
+Tři věci, které se povedly, a jeden úkol na zítra. Ne tři.
+
+Nech si to, co má zítra důsledek. Nech tady to, co je uzavřené a jen se vrací.
+
+Měř to ráno. První myšlenkou a dobou, než začneš.
 
 Dneska večer to zkus. Jednu minutu, telefon na stole, tři věci a jeden úkol.
 
