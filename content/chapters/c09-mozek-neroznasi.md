@@ -66,7 +66,7 @@ Nevzali ji proto, že si to představovala. Vzali ji proto, že ji nezaskočilo,
 
 **Vizualizace úspěchu jako cíle.** Tady je tvrdý nález, který stojí za to znát: lidé, kteří si představují, jak uspějí, často **vynaloží méně úsilí** než ti, kteří si představí překážku. Představa úspěchu totiž dodá odměnu předem. Tělo se zachová, jako by už hotovo bylo.
 
-Z toho plyne pravidlo, které je v rozporu s polovinou literatury o přitažlivosti: **nepředstavuj si výsledek. Představuj si práci a překážku.**
+Z toho plyne pravidlo, které je v rozporu s polovinou populárních knih o myšlení: **nepředstavuj si výsledek. Představuj si práci a překážku.**
 
 **Příliš mnoho detailů.** Když si připravíš scénář do poslední věty, realita ho nikdy nedodrží. A když se od něj odchýlí, zpanikaříš. Připrav si první větu a poslední. Střed nech volný.
 

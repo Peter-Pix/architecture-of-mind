@@ -1,6 +1,6 @@
 ---
 id: "c13"
-title: "Pravděpodobnost, ne přitažlivost"
+title: "Pravděpodobnost, ne síla na dálku"
 ---
 ## Co mi na tom sedí
 
@@ -12,13 +12,13 @@ Nedokážu to doložit. Nemám deník, kde bych měl zapsané, co mi běželo hl
 
 Ale nedokážu to ani zahodit. Protože kdybych si ten deník vedl, kdybych tam poctivě psal dominantní myšlenky a přesně přiřazenou emoci, bez toho, abych si něco namlouval – myslím, že by se ukázalo, že tam něco je.
 
-Ne že mysl přitahuje věci. Ale že tím, co si v hlavě živím, zvyšuju pravděpodobnost, že se to stane.
+Ne že mysl na dálku působí na věci. Ale že tím, co si v hlavě živím, zvyšuju pravděpodobnost, že se to stane.
 
 Rozdíl mezi těmi dvěma větami je celá tahle kapitola.
 
 ## Tři věci, které to vysvětlí bez magie
 
-Než začneme mluvit o přitahování, je fér říct, že existují tři docela obyčejné mechanismy, které ten pocit „já jsem to věděl“ vyrobí i bez jakéhokoliv zákona vesmíru. A jsou tak silné, že samy o sobě stačí na většinu toho, co lidé zažijí.
+Než se podíváme, proč se to lidem děje, je fér říct, že existují tři docela obyčejné mechanismy, které ten pocit „já jsem to věděl“ vyrobí i bez jakéhokoliv zákona vesmíru. A jsou tak silné, že samy o sobě stačí na většinu toho, co lidé zažijí.
 
 **Pozornost.** Vidíš to, na co jsi naladěný. Když si tři týdny myslíš, že ti všichni lžou, všimneš si každé polopravdy – a nevšimneš si dvaceti lidí, kteří mluvili narovinu, protože tě nezajímali. Na konci měsíce máš „důkaz“, že ti všichni lžou. A máš ho poctivě, protože jsi fakt viděl jen ty lži.
 
@@ -26,7 +26,7 @@ Než začneme mluvit o přitahování, je fér říct, že existují tři docela
 
 **Výklad.** Když se to stane, čteš to podle rámce, který máš. Dvě firmy odpoví stejně, jedna chladně a jedna vstřícně, a ty podle nálady vidíš buď „nikdo mě nechce“, nebo „konečně se to hýbe“. Stejná data, jiný závěr.
 
-Když tyhle tři věci sečteš, dostaneš přesně ten zážitek, o kterém lidé mluví jako o přitahování. A k tomu ještě jednu věc, která to celé dorazí.
+Když tyhle tři věci sečteš, dostaneš přesně ten zážitek, o kterém lidé mluví jako o tom, že si člověk „přivolává“ určité věci. A k tomu ještě jednu věc, která to celé dorazí.
 
 ## Past: vzpomínka je rekonstrukce
 
@@ -68,9 +68,17 @@ Tohle je ta část, kde většina lidí ten deník zkazí – a pak si myslí, �
 
 A hlavně: **počítej.** Za měsíc budeš mít devadesát záznamů. To je dost na to, aby se z toho dalo něco vyčíst. Pocity ne.
 
-## Co to znamená pro zákon přitažlivosti
+## Proč je „síla na dálku“ špatné slovo
 
 Teď ta věc, kvůli které se tahle kapitola jmenuje, jak se jmenuje.
+
+Slovo, které se pro ten zážitek používá nejčastěji, je „přitažlivost“. Slovo, které používají skeptici jako já, je „pravděpodobnost“. Rozdíl mezi nimi není akademický – je to rozdíl mezi příslibem a mechanismem.
+
+**Přitažlivost** znamená, že mezi tvou myšlenkou a událostí je síla, která působí na dálku bez prostředníka. Stejně jako gravitace. Jenže gravitace je fyzikální veličina s měřeným chováním a definicí, kterou nejde zneužít ani ve „zhuštěnou energii vesmíru“. Slovo přitažlivost tuhle přesnost nemá.
+
+A hlavně to, co se v té knize popisuje, **prostředníka má.** Říká se mu pozornost: čekáš určitou věc, tak si jí víc všímáš, víc si ji připouštíš a víc podle ní jednáš. To není přitahování. To je filtrování a vyvážení.
+
+V praxi to znamená: přitažlivost je přečtené slovo a nikoho už nezajímá. „Proč se ti některé věci dějí častěji než jiným?“ je otázka, kterou si lidi kladou, když se jim něco nedaří.
 
 Kdyby ten deník ukázal, že tvoje dominantní myšlenky předcházejí událostem víc, než by odpovídalo náhodě – co by to znamenalo?
 
@@ -98,18 +106,18 @@ Tři věci, které bych do toho nepletl, ani kdyby mi to deset lidí potvrdilo.
 
 **Nemoc.** Tady platí to, co jsem psal jinde: práce s hlavou je vedle lékaře, ne místo něj. Neexistuje myšlenka, která nahradí antibiotika.
 
-**Jiní lidé.** Nemůžeš si přitáhnout konkrétního člověka. Můžeš být člověkem, se kterým se dá mluvit. To je všechno a je to dost.
+**Jiní lidé.** Nemůžeš si na dálku přivodit konkrétního člověka. Můžeš být člověkem, se kterým se dá mluvit. To je všechno a je to dost.
 
 **Náhoda.** Většina života je náhoda a nikdo to nepřizná, protože to zní jako prohra. Není. Přiznat náhodu znamená, že si nebereš zásluhy za to, co jsi neudělal – a vinu za to, co jsi nemohl ovlivnit.
 
 ## Shrnutí
 
 1. Zpětný pohled vždycky najde myšlenku, která k události sedí. To neznamená, že tam byla.
-2. Tři mechanismy, které vyrobí zážitek přitažlivosti bez magie: pozornost, chování, výklad.
+2. Tři mechanismy, které vyrobí zážitek „přivolávání“ bez magie: pozornost, chování, výklad. Prostředník je pozornost, ne síla na dálku.
 3. Deník dominantních myšlenek: třikrát denně myšlenka, emoce 0–10, predikce. Zapsat předem a počítat i neshody.
 4. Kdyby to vyšlo, znamená to souvislost, ne zákon. Ze souvislosti si vezmeš práci. Ze zákona vinu.
 5. „Jako by“ funguje na tvoje chování, ne na svět. Bez jednání je to jen hezčí deníček.
 
 Zítra ráno si napiš tři řádky. Myšlenka, emoce, co čekáš. Jeden týden. Pak si to spočítej.
 
-Ať to vyjde nebo ne, budeš mít něco, co většina lidí nemá: vlastní data. A ta jsou lepší než všechny knížky o přitahování dohromady – včetně téhle.
+Ať to vyjde nebo ne, budeš mít něco, co většina lidí nemá: vlastní data. A ta jsou lepší než všechny knížky, co slibují sílu na dálku, dohromady – včetně téhle.

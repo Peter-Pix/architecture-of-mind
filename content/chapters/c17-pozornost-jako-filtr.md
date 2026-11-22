@@ -30,7 +30,7 @@ Většina knih o „síle myšlenek“ tady slije tři odlišné jevy do jednoho
 
 **Frekvenční iluze.** Někdo vám řekne o novém autě. Do týdne ho vidíte všude. Svět se nezměnil, změnila se jeho **dostupnost ve vaší paměti**. Říká se tomu Baader–Meinhof efekt a je to nejlepší každodenní důkaz, že mozek je filtr, ne kamera.
 
-Všimněte si, co tyhle tři mechanismy **nepotřebují**: žádné pole, žádné přitahování, žádné kvantum. A přesto dohromady vyrobí přesně ten zážitek, který lidé popisují jako „změnil jsem myšlení a realita se změnila“. Tahle kapitola nemá ten zážitek vyvrátit. Má ho vysvětlit – protože vysvětlený mechanismus se dá použít, kdežto nevysvětlený se dá jen obdivovat.
+Všimněte si, co tyhle tři mechanismy **nepotřebují**: žádné pole, žádnou sílu na dálku, žádné kvantum. A přesto dohromady vyrobí přesně ten zážitek, který lidé popisují jako „změnil jsem myšlení a realita se změnila“. Tahle kapitola nemá ten zážitek vyvrátit. Má ho vysvětlit – protože vysvětlený mechanismus se dá použít, kdežto nevysvětlený se dá jen obdivovat.
 
 ## Kde vzniká „ladění“
 
@@ -48,7 +48,7 @@ Přesně tady stojí hypotéza **h10 (vědomí jako transceiver)** a její hrani
 
 ## Filtr je symetrický – a to je důkaz
 
-Nejsilnější argument, že jde o filtr a ne o přitahování, leží v tom, že **funguje i proti vám**.
+Nejsilnější argument, že jde o filtr a ne o sílu na dálku, leží v tom, že **funguje i proti vám**.
 
 Stejný mechanismus, který způsobí, že si všímáte příležitostí, způsobí, že si všímáte hrozeb. Kdo jde do dne s nastavením „něco se posere“, najde potvrzení do oběda – a nebude si ho muset vymyslet. Úzkostná porucha není selhání pozornosti, je to **příliš účinný filtr** s katastrofickým nastavením. Potvrzení, že svět je nebezpečný, pak není důkaz o světě. Je to důkaz o filtru.
 

@@ -91,6 +91,25 @@ devět kapitol. Doplnit je znamená **+9 000 slov** a kniha se dostane na
 **Co nedopsat:** dodatky. Ty mají zůstat krátké a husté. Když někdo hledá
 argument proti woo, chce ho najít za dvě minuty, ne za dvacet.
 
+## Rozhodnutí o slovníku a víře (22. 11. 2026)
+
+Potvrzeno autorem: **kniha má být co nejdůvěryhodnější**, ne co nejvíc slibující.
+Z toho plynou tři pravidla, která platí pro celý text:
+
+**1. „Přitažlivost“ se v knize nepoužívá.** Slovo implikuje sílu působící na dálku
+bez prostředníka, a to, co kniha popisuje, prostředníka má — pozornost. Slovo
+smí zůstat jen na jednom místě: v kapitole 13, kde se vysvětluje, proč nesedí.
+Kapitola 13 se proto jmenuje **„Pravděpodobnost, ne síla na dálku“**.
+
+**2. Víra se pojmenovává jako víra.** Myšlenka, že součet všech vědomí přímo
+mění fyzikální realitu, zůstává v dodatku B — v první osobě, jednou větou,
+s výslovným „nevím a nedokážu to doložit“. Nikdy nestojí v základech žádné
+praktické rady: *víru můžeš mít, ale nesmí ti stát v základech rad.*
+
+**3. Sociální vliv = smyčka, ne vlna.** Stav → signál → reakce okolí → nový stav.
+Čtyři pozorovatelné kroky. Váha vlivu není počet kontaktů, ale důvěra, opakování,
+pozice v síti a načasování. Hranice vliv / inspirace / manipulace patří do textu.
+
 ## Prodejní rámec (návrh, ne rozhodnutí)
 
 - **Formát:** 160 stran, pevná vazba nebo kvalitní paperback, 135 × 205 mm

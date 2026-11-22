@@ -12,7 +12,7 @@ Všechno ostatní je vysvětlení, proč to platí, a návod, jak na to. Ale ta 
 
 ## Co v té knize nebylo
 
-Nebyl tam zákon přitažlivosti. Nebyly tam sliby, že do roka budeš mít jiný život. Nebyla tam žádná technika, která funguje bez toho, že bys něco udělal.
+Nebyl tam zákon, který slibuje, že si věci přivoláš myšlenkou. Nebyly tam sliby, že do roka budeš mít jiný život. Nebyla tam žádná technika, která funguje bez toho, že bys něco udělal.
 
 A nebylo tam ani to, že by to mělo být snadné. Většina kapitol končí nějakým cvičením a většina těch cvičení je nepříjemná – protože mění to, jak se na sebe díváš, a to je vždycky nepříjemné.
 
