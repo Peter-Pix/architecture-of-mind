@@ -1741,6 +1741,101 @@
         "s12"
       ],
       "chapter": "c15"
+    },
+    {
+      "id": "c90",
+      "grade": "B",
+      "part": "3",
+      "statement": "Lidé automaticky napodobují gesta, držení těla a tempo řeči svého partnera v rozhovoru, a čím víc ho napodobují, tím sympatičtější mu připadají.",
+      "evidence": "Chartrand a Bargh (1999, JPSP): série experimentů, ve kterých účastníci mimoděk napodobovali gesta a držení těla experimentátora; míra napodobení korelovala s hodnocením sympatií. Jev byl mnohokrát replikován a patří k nejspolehlivějším nálezům sociální psychologie.",
+      "counter": "Efekt je robustní, ale velikost je malá a v přirozených rozhovorech se hůř měří než v laboratoři. Korelace mezi napodobením a sympatiemi neznamená, že napodobení sympatie způsobuje – může to být opačně (sympatie zvyšuje napodobení).",
+      "practice": "Nesnaž se napodobovat. Soustřeď se na to, co druhý říká, a napodobení vznikne samo.",
+      "test": "Všimni si u příštího rozhovoru, jestli máš stejné tempo jako druhý. Když ano, pravděpodobně jsi pozorný. Když ne, pravděpodobně připravuješ odpověď.",
+      "tags": [
+        "zrcadlení",
+        "chameleon-efekt",
+        "rapport"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15b"
+    },
+    {
+      "id": "c91",
+      "grade": "B",
+      "part": "3",
+      "statement": "Napodobení v rozhovoru zvyšuje nejen sympatie, ale i ochotu pomoci – a efekt se přenáší i na další lidi.",
+      "evidence": "Van Baaren a kol. (2004, JPSP): účastníci, jejichž chování experimentátor napodobil, častěji pomohli jinému člověku, který něco upustil. Šlo o prosociální důsledek mimo samotný rozhovor.",
+      "counter": "Jeden experiment s konkrétním uspořádáním. Přenesení na reálné situace (pomoc v práci, ochota k dohodě) je extrapolace; část literatury o „prosocial consequences“ nebyla replikována stejně silně.",
+      "practice": "Když chceš po někom něco, nejdřív si ho naladit nestačí. Ale rozhovor, ve kterém jste sladění, zvyšuje šanci, že to, co řekneš, nebere jako tlak.",
+      "test": "Po rozhovoru, kde jste byli sladění, si všimni, jestli ti druhý druhý den řekne ano snáz než obvykle.",
+      "tags": [
+        "zrcadlení",
+        "prosociální",
+        "důvěra"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15b"
+    },
+    {
+      "id": "c92",
+      "grade": "E",
+      "part": "3",
+      "statement": "MBTI a podobné typologie nejsou spolehlivé: typ není stabilní v čase, dichotomie jsou ve skutečnosti spojité a typ nepředpovídá pracovní výkon.",
+      "evidence": "Pittenger (1993) – přehled kritiky MBTI; Grant (2013) – analýza nestability typu při opakovaném měření; řada metaanalýz nenalezla prediktivní validitu typu pro pracovní výkon. Většina lidí nesedí na konci škály, ale uprostřed, kde dichotomie nemá řez.",
+      "counter": "Jako popisný jazyk pro to, jak o sobě lidé mluví, je MBTI užitečný a jeho popularita má důvod: dává lidem slovník. Jung sám psal, že čistý typ je vzácnost a typologie je pomůcka, ne pravda – tedy že kritika cílí na zjednodušenou verzi, ne na Junga.",
+      "practice": "Nepoužívej typologii k rozhodnutí o člověku. Když ti někdo řekne „jsem introvert“, ber to jako to, co si o sobě myslí, ne jako to, jaký je.",
+      "test": "Zkus si vzpomenout, jaký typ ti vyšel před pěti lety. Když si nejsi jistý, nebo když vyšel jinak, máš odpověď.",
+      "tags": [
+        "mbti",
+        "typologie",
+        "mýtus"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15b"
+    },
+    {
+      "id": "c93",
+      "grade": "C",
+      "part": "3",
+      "statement": "Tempo řeči, míra detailu a orientace na lidi vs. věci se dají pozorovat v prvních minutách rozhovoru a umožňují přizpůsobit podání informace.",
+      "evidence": "Výzkum kognitivního stylu a verbálního přizpůsobení (Riding a Rayner 1998 – kognitivní styl; Petty a Cacioppo 1986 – centrální vs. periferní cesta přesvědčování): různí lidé zpracovávají stejnou informaci různě podle toho, jak jsou zvyklí. Praktické kategorie (tempo, detail, orientace) vycházejí z komunikační praxe a z pozorování, ne z jedné potvrzené teorie.",
+      "counter": "Kategorie jsou popisné, ne měřené. Nikdo neprokázal, že pozorování tempa a míry detailu v prvních pěti minutách vede k lepšímu porozumění – jde o rozumnou praxi, ne o doložený postup.",
+      "practice": "První dvě minuty rozhovoru nemluv o svém tématu. Poslouchej tempo a míru detailu.",
+      "test": "Když ti člověk po tvém podání řekne „ale jak konkrétně“, byl to detailní typ a tys podal celek. Příště obráceně.",
+      "tags": [
+        "dekodér",
+        "přizpůsobení",
+        "komunikace"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15b"
+    },
+    {
+      "id": "c94",
+      "grade": "D",
+      "part": "3",
+      "statement": "Vědomě nasazené zrcadlení působí méně přirozeně než automatické a u části lidí snižuje pohodu místo aby ji zvyšovalo.",
+      "evidence": "Výzkum autenticity a detekce napodobování: lidé rozlišují spontánní a zahranou mimiku z kontextu a časování; experimenty s averzí k napodobování (např. u lidí s vysokou citlivostí na vnější podněty) ukazují, že napodobení nemusí být vždy vítané.",
+      "counter": "Část tohoto tvrzení vychází z malých studií a z praxe, ne z metaanalýz. Není doložené, že by lidé vědomé zrcadlení rozpoznali spolehlivě – a v některých experimentech vědomé zrcadlení fungovalo stejně dobře jako spontánní.",
+      "practice": "Když si všimneš, že zrcadlíš schválně, přestaň. Vrať pozornost k obsahu.",
+      "test": "Zkus jeden rozhovor, kde budeš zrcadlit schválně, a jeden, kde se budeš soustředit jen na obsah. Porovnej, který byl přirozenější pro tebe i pro druhého.",
+      "tags": [
+        "zrcadlení",
+        "autenticita",
+        "manipulace"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15b"
     }
   ]
 }
