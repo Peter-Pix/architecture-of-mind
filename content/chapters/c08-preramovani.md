@@ -75,7 +75,25 @@ To je celé. Žádné velké smíření. Jen věta, po které šel udělat tři 
 
 **Přerámuješ, aby ses nemusel hnout.** Nový rám, u kterého se ti uleví, ale nic z něj neplyne, je jen lepší nálada. Pořád lepší než nic. Ale není to práce.
 
+**Hodnotíš sebe, ne den.** Tohle je nejčastější chyba a je schovaná v gramatice. „Jsem neschopnej“ je jiná věta než „tohle se mi dnes nepovedlo“. První je rozsudek nad člověkem, druhá popis události. A rozdíl není v tvrdosti – je v tom, jestli zůstal prostor na změnu.
+
 **Přerámuješ někomu jinému jeho bolest.** Tohle je nejčastější hřích lidí, kteří si přečtou jednu knížku. Kamarádovi po pohřbu neříkej, že „ho to něco naučí“. To není přerámování. To je urážka.
+
+## Přesnější, ne pozitivnější
+
+Tohle je celý rozdíl mezi touhle kapitolou a tím, co se prodává jako pozitivní myšlení. Konstruktivní věta nemusí být veselejší. Musí být **přesnější**.
+
+| Místo tohohle | Tohle |
+|---|---|
+| Jsem úplně neschopnej. | Tohle se mi dnes nepovedlo. |
+| Všechno je na hovno. | Dnes se nepovedla řada věcí. |
+| Zase jsem všechno posral. | Některá moje rozhodnutí nebyla dobrá. |
+| Nikdy se to nezlepší. | Zatím jsem nenašel správné řešení. |
+| Jsem ztráta času. | Dnes jsem svůj čas nevyužil dobře. |
+
+Podívej se na levý sloupec. Ani jedna z těch vět není jen pesimistická. **Všechny jsou nepřesné.** „Všechno“ nebylo všechno. „Nikdy“ je předpověď, kterou nikdo nemá. „Jsem“ je trvalý stav odvozený z jednoho odpoledne.
+
+A teď pointa, která z toho dělá spojku s celou knihou: **kdyby ti tohle vyprávěl kamarád, neřekl bys mu, že je neschopnej a že se mu nikdy nic nepovede.** Ne protože jsi hodný. Protože by to nebyla pravda.
 
 ## Hranice: co se přerámovat nemá
 
@@ -119,6 +137,14 @@ Druhá, o stejné věci: *„ten den nebyl úplně legendární. Je tam spousta 
 
 První verze končí u rozsudku. Druhá končí u informace a u jednoho kroku. Když si den přehraješ první verzí, uložíš si „byl to průšvih“. Když druhou, uložíš si „tohle konkrétně příště jinak“. Ráno se probudíš s jinou výbavou.
 
+### Pozor na jednu věc: opakovaná slova nejsou jen komentář
+
+Tohle je část, která přesahuje jednu noc.
+
+Jazyk, kterým si vyprávíš svůj život, není popis. Postupně se stává **tím, co od sebe čekáš a co považuješ za možné.** Když si rok říkáš, že jsi člověk, kterému se věci nedaří, nezhorší se ti den. Zhorší se ti odhad sebe sama – a ten pak rozhoduje, co vůbec zkusíš.
+
+Proto by se ta kapitola neměla jmenovat „mysli pozitivně“. Přesnější je: **nauč se správně vyprávět svůj vlastní příběh.** Ne proto, že by měl být hezčí. Proto, že by měl být přesnější – a přesnější příběh má víc místa pro změnu než ten, který už má rozsudek na konci.
+
 ### Tři věty, které to udělají
 
 Nemusíš se učit nový slovník. Stačí tři otázky, večer, v tomhle pořadí:
@@ -130,6 +156,8 @@ Nemusíš se učit nový slovník. Stačí tři otázky, večer, v tomhle pořad
 **Jaký je jeden krok, který to příště udělá lepším?** Jeden. Ne systém. Ne nový život. Jedna věc, kterou zítra poznáš, že ji děláš jinak.
 
 Tohle je celé přerámování aplikované na den. Rám nemění fakt, že se něco pokazilo. Mění, co si z něj odneseš.
+
+**Proč ne pět kroků?** Protože krok „jak jsem si to interpretoval“ je nejtěžší a nejčastěji se přeskočí. Když ho dáš jako samostatný bod, budeš ho přeskakovat. Když ho dáš jako rám celé trojice otázek – že nemluvíš o světě, ale o svém popisu světa – udělá se sám.
 
 ### Kde se to pokazí
 

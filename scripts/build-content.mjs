@@ -85,6 +85,32 @@ sources.sort((a, b) => a.order - b.order);
 
 /* ---------- kniha ---------- */
 const book = readJson("book.json");
+
+/* ---------- guard: unikátní ID ----------
+   Duplicitní ID tvrzení (typicky po dvojím appendu) se dřív tiše sloučilo
+   v claimsById a build ho jen spočítal. Tvrzení tím zmizelo z databáze,
+   ale nikde to nespadlo. Tohle je poslední místo, kde se to dá chytit. */
+const dupErrors = [];
+const checkUnique = (label, list) => {
+  const seen = new Set();
+  for (const item of list) {
+    const id = item.id;
+    if (!id) continue;
+    if (seen.has(id)) dupErrors.push(`${label}: duplicitní id "${id}"`);
+    seen.add(id);
+  }
+};
+checkUnique("claims.json", readJson("claims.json").claims);
+checkUnique("hypotheses.json", readJson("hypotheses.json").hypotheses);
+checkUnique("experiments.json", readJson("experiments.json").experiments);
+checkUnique("sources/*.md", sources);
+checkUnique("chapters/*.md", chapterList);
+if (dupErrors.length > 0) {
+  console.error("✗ build zastaven – duplicitní ID:");
+  for (const e of dupErrors) console.error(`   ${e}`);
+  process.exit(1);
+}
+
 const claims = readJson("claims.json").claims.map((c) => {
   const html = marked.parseInline
     ? marked.parseInline(c.statement)
