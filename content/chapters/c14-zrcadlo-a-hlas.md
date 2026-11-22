@@ -50,6 +50,14 @@ Byl to jeden z nejintenzivnějších, nejděsivějších a nejvíc fascinující
 
 ### Proč to funguje, když to funguje
 
+Pramen té terapie byl jednodušší než zrcadlo. **Všichni umíme poradit ostatním. Málokdo umí poradit sám sobě.**
+
+To není náhoda, kterou si vymýšlím, abych to vysvětlil. Je to pozorovatelný rozdíl. Když radíš někomu jinému, použiješ logiku. Nejsi emočně vázaný na to, co se stalo, a proto dokážeš sestavit plán, jak z toho ven. Když jsi to ty, emoce jdou první a logika dostane slovo až ve chvíli, kdy je rozhodnuto.
+
+Proto jsem nebyl já. Bylo to moje alternativní já z jiné dimenze. Ne jako metafora pro efekt – **jako pracovní pozice.** Já jsem mu radil. Jemu to šlo. Mně to nešlo, protože mně v tom bránila lítost, která při pohledu na jiného člověka nepřijde.
+
+A jedna věc, kvůli které to není trik: **ta rada musí být doopravdy rada.** Když si řekneš „co bych poradil sobě“, nefunguje to, protože jsi pořád ty. Když se zeptáš jako na cizího člověka, kterého vidíš sedět na židli, otázka se změní: ne „proč mi to nejde“, ale „co s tím ten člověk má udělat“.
+
 Když jsi uvnitř problému, nemáš odstup. Vidíš ho zevnitř a zevnitř vypadá jako **pravda o světě**. „Nic nemá cenu“ není myšlenka, kterou máš – je to vlastnost vesmíru.
 
 Odstup je jediná věc, která z „pravdy o světě“ udělá zase myšlenku. A zrcadlo ho dává fyzicky: vidíš člověka, ne sebe.
@@ -118,11 +126,15 @@ O rok později povýšení dostal. Ne kvůli jedné větě. Kvůli tomu, že př
 
 **Budeš to dělat u zrcadla v koupelně ve tři ráno.** Dělej to večer, ve stoje, oblečený. Kontext dělá hodně.
 
+**A u té zrcadlové terapie jedna navíc:** budeš se litovat. To je ten rozdíl mezi radou a sebelítostí, a poznáš ho snadno – **rada obsahuje krok, lítost ne.** Když z toho rozhovoru nevyleze nic, co bys udělal, nebyl to rozhovor s alternativním já. Byl jsi to ty a hledal jsi důvod, proč to nejde.
+
 ## Co je na tom slabé
 
 Abych byl poctivý: že trénink před zrcadlem zlepší komunikaci, je zkušenost, ne prokázaný fakt se stupněm A.
 
-A druhá hranice, důležitější: **zrcadlo není léčba deprese.** Mně pomohlo, ale byl to jeden moment v jednom období a měl jsem k němu důvod, který většina lidí nemá – věděl jsem, co dělám, a věděl jsem, proč. Kdyby to nevyšlo do pár dní, šel bych k odborníkovi. To, že jsem to zkusil sám, nebylo rozhodnutí, které bych doporučil každému. Byla to moje situace a moje volba. Přímých studií na tuhle konkrétní techniku je málo a většina toho, co se cituje, se týká nácviku prezentace a nahrávání sebe sama. Funguje to v praxi, ale nedělejme z toho zákon.
+A druhá hranice, důležitější: **zrcadlo není léčba deprese.** Mně pomohlo, ale byl to jeden moment v jednom období a měl jsem k němu důvod, který většina lidí nemá – věděl jsem, co dělám, a věděl jsem, proč. Kdyby to nevyšlo do pár dní, šel bych k odborníkovi. To, že jsem to zkusil sám, nebylo rozhodnutí, které bych doporučil každému. Byla to moje situace a moje volba.
+
+Přímých studií na tuhle konkrétní techniku je málo a většina toho, co se cituje, se týká nácviku prezentace a nahrávání sebe sama. Funguje to v praxi, ale nedělejme z toho zákon.
 
 Jedna věc, která je naopak dobře popsaná a jde proti intuici: **když se na sebe díváš příliš, můžeš být horší.** Sebepozorování v náročné situaci bere pozornost, kterou potřebuješ na druhého člověka. Proto to cvičení patří domů, ne do schůzky. Trénuj potichu, pak zavři zrcadlo.
 
