@@ -31,6 +31,8 @@ const allChapters = content.book.parts.flatMap((p) => p.chapters);
 const BODY_NEEDLES = {
   p: ["jen do toho stromu ne"],
   u: ["perpetuum mobile"],
+  d0: ["pět kategorií"],
+  d4: ["hlídání myšlenek, které nahradilo jednání"],
   c1: ["nemám na to ruku"],
   c4: ["Talent může ovlivnit, odkud startuješ"],
   c4b: ["open-label placebo"],

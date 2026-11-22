@@ -27,6 +27,14 @@
           "summary": "Osobní důvod: procházení vlastního života a zjištění, že u vzpomínek zůstává emoce, ne obsah. Co kniha je (příručka se třemi nástroji: slovo, obraz, zápis) a co není (kouzlo, vesmír, pozitivní myšlení bez činů). Proč to celé stojí na dvou minutách denně.",
           "claims": [],
           "sources": []
+        },
+        {
+          "id": "d0",
+          "title": "Vstupní test: minuta, která ti ukáže, co ti běží hlavou",
+          "status": "koncept",
+          "summary": "Pět minut před čtením. Minuta myšlenek, pět kategorií (pozitivní, negativní, neutrální, nesmysl, důležité), tři typy výsledku. Slouží jako výchozí hodnota pro srovnání na konci knihy.",
+          "claims": [],
+          "sources": []
         }
       ]
     },
@@ -317,6 +325,14 @@
           "question": "Jaké konkrétní věty si říkat, aby to mělo důsledek?",
           "status": "koncept",
           "summary": "Deset vět na ráno a na noc, každá s vysvětlením proč. Tři pravidla použití (nahlas, s obrazem, bez mechaniky). Jedna páteřní věta pro celý den. Jak si afirmace přepsat do vlastního jazyka a co dělat, když přestanou fungovat.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "d4",
+          "title": "Rejstřík cvičení: co dělat, kdy a v které kapitole",
+          "status": "koncept",
+          "summary": "Třicet dva cvičení z celé knihy v šesti úrovních podle toho, co člověk potřebuje. Vstupní bod pro čtenáře, který nechce číst popořadě. Varování: rejstřík není checklist.",
           "claims": [],
           "sources": []
         }
