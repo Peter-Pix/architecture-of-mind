@@ -28,6 +28,50 @@ Než se podíváme, proč se to lidem děje, je fér říct, že existují tři 
 
 Když tyhle tři věci sečteš, dostaneš přesně ten zážitek, o kterém lidé mluví jako o tom, že si člověk „přivolává“ určité věci. A k tomu ještě jednu věc, která to celé dorazí.
 
+## Celý život naráz
+
+Než jsem se pustil do deníku, udělal jsem si jiné cvičení. Trvalo hodinu a dalo mi víc než měsíc zápisů.
+
+Sedl jsem si a prošel si v hlavě celý život. Od narození po čtyřicítku. Ne den po dni – to nejde a nemá to smysl. Klíčové momenty. A u každého jsem si zkusil vybavit dvě věci: **co se stalo** a **jaké to pro mě tehdy bylo**. Ne co si o tom myslím dnes. Co jsem cítil tehdy.
+
+Za hodinu jsem byl hotový. Až na jednu věc.
+
+**Nejtěžších bylo posledních deset let.** Tam jsem se zasekával. Vracel jsem se, zkoušel to znovu a znovu, a některé roky mi nešly vůbec. Ty starší – dětství, dvacítky – šly skoro samy.
+
+Nejdřív mě napadlo, že si je nepamatuju. Pak jsem si uvědomil, že je to obráceně. **Pamatuju si je až moc.** Posledních deset let má nejvíc detailů a nejvíc věcí, které ještě bolí. Nemá to odstup. Je to blízko.
+
+To je mimochodem důvod, proč lidi říkají, že „poslední roky letí“. Neletí. Jsou hustší.
+
+Co mi to dalo: **mapu, kdy mi bylo dobře a kdy ne.** Ne pocit, že tehdy to bylo lepší – konkrétní období. A překvapilo mě, která to byla. Roky, které jsem měl v hlavě jako úspěšné, v tom průchodu nebyly šťastné. A naopak.
+
+A jedna věc, kterou si z toho odnáším a která je pro tuhle knihu důležitá: **nedá se to udělat najednou a nedá se to udělat poctivě z odstupu.** Když si procházíš vlastní minulost, nemůžeš si ji prohlížet jako cizí. Jsi v ní. A to je taky důvod, proč je tenhle průchod lepší než jakákoliv tabulka.
+
+### Co s tím udělat
+
+Když to chceš zkusit, drž se čtyř věcí.
+
+**Jdi po obdobích, ne po událostech.** Škola, první práce, stěhování, vztah, dítě. Když půjdeš po událostech, budeš vybírat ty, na které jsi hrdý, nebo ty, které bolí. Období tě donutí projít i to mezi nimi.
+
+**U každého si napiš dvě věci, ne jednu.** Co se stalo a jaké to bylo. Když napíšeš jen „co se stalo“, máš životopis. Teprve druhá věta je data.
+
+**Neopravuj to.** Když si vybavíš, že ti v osmnácti bylo trapně, nepiš, že to vlastně bylo dobře, protože tě to naučilo pokoře. Nebylo to dobře. Bylo to trapné. Ta úprava je přesně ten mechanismus, kvůli kterému si lidi pamatují svůj život jako lepší, než byl – a pak se diví, proč je přítomnost zklamává.
+
+**Neber si z toho ponaučení hned.** Odlož to na týden. Když se k tomu vrátíš, uvidíš vzorec, který při psaní nevidíš, protože jsi v něm.
+
+### Kde se to pokazí
+
+**Zkoušíš si to „opravit“.** Tohle je nejčastější past a je to past i pro mě. Když si projdeš trapný moment z osmnácti, napadne tě: teď už vím, jak to bylo, mohl bych si to přehrát jinak. Přehrát si to můžeš. Minulost se tím nezmění. Změní se jen to, jak ti ta vzpomínka působí dnes – a to není totéž, i když to tak na první pohled vypadá.
+
+**Myslíš si, že si to pamatuješ přesně.** Nepamatuješ. Každé vybavení vzpomínku mírně přepíše, a to, co cítíš dnes, se do ní přilepí. Takže ten průchod není čtení archivu. Je to rozhovor s někým, kdo si to pamatuje jinak než tenkrát – s tebou dnešním.
+
+**A třetí: uděláš z toho diagnózu.** „Tak proto jsem takovej.“ Ne. Zjistil jsi, kde se něco vzalo. To je jiná věta než „to za to nemůžu“.
+
+### Jedna věc, kterou to umí
+
+Když si projdeš minulost po obdobích a s emocí, uvidíš, že většina toho, co si o sobě myslíš, vznikla v pár konkrétních letech. Ne plynule. V pár letech.
+
+To je osvobozující zpráva, protože to znamená, že to není šířka tvého života. Je to pár zápisů, které se od té doby neaktualizovaly.
+
 ## Past: vzpomínka je rekonstrukce
 
 Lidská paměť nefunguje jako záznam. Funguje jako vyprávění, které se pokaždé znovu skládá – a skládá se tak, aby dávalo smysl.
