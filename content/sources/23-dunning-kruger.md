@@ -7,6 +7,7 @@ year: 1999
 role: primarni
 kind: studie
 journal: "Journal of Personality and Social Psychology 77(6), 1121–1134"
+citation: "Kruger, J. a Dunning, D. (1999). Unskilled and unaware of it. Journal of Personality and Social Psychology, 77(6), 1121–1134."
 summary: "Lidé s nízkou kompetencí v dané oblasti přeceňují své schopnosti, protože chyba, kterou dělají, je stejná dovednost, kterou by potřebovali k jejímu rozpoznání. Efekt je v populární literatuře silně přeceněný – replikace ukazují menší a částečně statistický efekt."
 tags: ["sebehodnoceni", "metakognice", "replikace"]
 doi: "10.1037/0022-3514.77.6.1121"

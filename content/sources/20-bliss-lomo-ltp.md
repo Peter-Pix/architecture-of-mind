@@ -7,6 +7,7 @@ year: 1973
 role: primarni
 kind: studie
 journal: "The Journal of Physiology 232(2), 331–356"
+citation: "Bliss, T. V. P. a Lømo, T. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetised rabbit following stimulation of the perforant path. The Journal of Physiology, 232(2), 331–356."
 summary: "První popis dlouhodobé potenciace (LTP) – opakovaná stimulace zesílí synaptický přenos na hodiny až dny. Experimentální opora pro Hebbovo pravidlo na úrovni jednotlivých spojení."
 tags: ["plasticita", "ltp", "hebb"]
 doi: "10.1113/jphysiol.1973.sp010273"

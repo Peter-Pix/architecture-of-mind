@@ -6,6 +6,7 @@ author: "Donald O. Hebb"
 year: 1949
 role: primarni
 kind: kniha
+citation: "Donald O. Hebb (1949). The Organization of Behavior: A Neuropsychological Theory. Wiley."
 summary: "Hebbovo pravidlo: když se neuron opakovaně aktivuje současně s jiným, spojení mezi nimi se zesílí. Základní kámen buněčného vysvětlení učení a paměti. Kniha je z roku 1949 a řada jejích fyziologických předpokladů už neplatí – pravidlo samo bylo potvrzeno dlouhodobou potenciací (Bliss a Lømo 1973)."
 tags: ["plasticita", "uceni", "hebb"]
 doi: ""

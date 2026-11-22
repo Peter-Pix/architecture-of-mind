@@ -28,7 +28,7 @@ export function About() {
         Známky evidence
       </h2>
       <div style={{ display: "grid", gap: 14, marginTop: 18 }}>
-        {(["A", "B", "C", "D", "E"] as const).map((k) => (
+        {(["A", "B", "C", "D"] as const).map((k) => (
           <div key={k} style={{ display: "grid", gridTemplateColumns: "34px 1fr", gap: 14 }}>
             <span className={`badge ${k}`}>{k}</span>
             <span style={{ color: "var(--text-dim)", fontSize: 14.5, lineHeight: 1.55 }}>
@@ -66,7 +66,7 @@ export function About() {
           }}
         >{`content/
 ├── book.json          osnova: 10 částí, ${content.stats.chapters} kapitol
-├── claims.json        ${content.stats.claims} tvrzení se známkou A–E
+├── claims.json        ${content.stats.claims} tvrzení se známkou A–D
 ├── hypotheses.json    ${content.stats.hypotheses} vlastních hypotéz
 ├── experiments.json   ${content.stats.experiments} protokolů
 ├── sources/*.md       ${content.stats.sources} zdrojových dokumentů

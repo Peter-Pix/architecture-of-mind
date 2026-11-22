@@ -1,4 +1,4 @@
-export type Grade = "A" | "B" | "C" | "D" | "E";
+export type Grade = "A" | "B" | "C" | "D";
 
 export type ChapterStatus = "planovano" | "koncept" | "hotovo";
 
@@ -49,10 +49,15 @@ export interface SourceDoc {
   id: string;
   order: number;
   title: string;
-  author: "petr" | "ai";
+  author: string;
   role: string;
   date: string;
   summary: string;
+  citation?: string;
+  doi?: string;
+  url?: string;
+  kind?: string;
+  year?: string | number;
   tags: string[];
   html: string;
   plain: string;

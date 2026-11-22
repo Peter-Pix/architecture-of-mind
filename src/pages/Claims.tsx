@@ -3,7 +3,7 @@ import { content } from "../lib/data";
 import { ClaimBlock, GradeBar } from "../components/Bits";
 import type { Grade } from "../types";
 
-const ORDER: Grade[] = ["A", "B", "C", "D", "E"];
+const ORDER: Grade[] = ["A", "B", "C", "D"];
 
 export function Claims() {
   const [grades, setGrades] = useState<Grade[]>([]);

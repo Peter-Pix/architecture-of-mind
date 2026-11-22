@@ -24,7 +24,9 @@
       "sources": [
         "s03",
         "s05",
-        "s09"
+        "s09",
+        "s25",
+        "s26"
       ],
       "chapter": "c9"
     },
@@ -44,7 +46,8 @@
       ],
       "sources": [
         "s03",
-        "s05"
+        "s05",
+        "s25"
       ],
       "chapter": "c9"
     },
@@ -64,7 +67,9 @@
       ],
       "sources": [
         "s06",
-        "s07"
+        "s07",
+        "s27",
+        "s38"
       ],
       "chapter": "c18"
     },
@@ -83,7 +88,9 @@
         "emoce"
       ],
       "sources": [
-        "s07"
+        "s07",
+        "s33",
+        "s39"
       ],
       "chapter": "c15"
     },
@@ -102,7 +109,9 @@
         "fyziologie"
       ],
       "sources": [
-        "s03"
+        "s03",
+        "s28",
+        "s29"
       ],
       "chapter": "c4b"
     },
@@ -274,7 +283,8 @@
       ],
       "sources": [
         "s03",
-        "s09"
+        "s09",
+        "s26"
       ],
       "chapter": "c10"
     },
@@ -313,7 +323,8 @@
       ],
       "sources": [
         "s02",
-        "s07"
+        "s07",
+        "s36"
       ],
       "chapter": "c18"
     },
@@ -332,7 +343,8 @@
         "terapie"
       ],
       "sources": [
-        "s05"
+        "s05",
+        "s35"
       ],
       "chapter": "d1"
     },
@@ -388,7 +400,8 @@
         "inkubace"
       ],
       "sources": [
-        "s09"
+        "s09",
+        "s30"
       ],
       "chapter": "c17"
     },
@@ -608,7 +621,8 @@
       ],
       "sources": [
         "s11",
-        "s03"
+        "s03",
+        "s31"
       ],
       "chapter": "c4"
     },
@@ -650,7 +664,8 @@
       ],
       "sources": [
         "s10",
-        "s02"
+        "s02",
+        "s36"
       ],
       "chapter": "c18"
     },
@@ -886,7 +901,8 @@
         "vykon"
       ],
       "sources": [
-        "s09"
+        "s09",
+        "s26"
       ],
       "chapter": "c10"
     },
@@ -962,7 +978,10 @@
         "hranice"
       ],
       "sources": [
-        "s09"
+        "s09",
+        "s28",
+        "s29",
+        "s37"
       ],
       "chapter": "c4b"
     },
@@ -981,7 +1000,8 @@
         "jistota"
       ],
       "sources": [
-        "s09"
+        "s09",
+        "s35"
       ],
       "chapter": "c8"
     },
@@ -1071,7 +1091,9 @@
       "caveat": "Velikost efektu je malá. Pro knihu je důležitý směr a existence jevu, ne jeho síla.",
       "sources": [
         "s03",
-        "s09"
+        "s09",
+        "s27",
+        "s39"
       ],
       "tags": [
         "emoce",
@@ -1113,7 +1135,8 @@
       "caveat": "Kauzalita je v terénu obtížně prokazatelná. Pro praxi to nevadí, pro tvrzení o síle ano.",
       "sources": [
         "s03",
-        "s09"
+        "s09",
+        "s34"
       ],
       "tags": [
         "očekávání",
@@ -1446,7 +1469,8 @@
         "metafora-kódu"
       ],
       "sources": [
-        "s04"
+        "s04",
+        "s35"
       ],
       "chapter": "c2"
     },
@@ -1484,7 +1508,9 @@
         "změna"
       ],
       "sources": [
-        "s04"
+        "s04",
+        "s19",
+        "s20"
       ],
       "chapter": "c2"
     },
@@ -1503,6 +1529,7 @@
         "hranice-důkazů"
       ],
       "sources": [
+        "s11",
         "s04"
       ],
       "chapter": "c2"
@@ -1600,7 +1627,9 @@
         "rapport"
       ],
       "sources": [
-        "s12"
+        "s12",
+        "s32",
+        "s40"
       ],
       "chapter": "c15b"
     },
@@ -1619,7 +1648,9 @@
         "důvěra"
       ],
       "sources": [
-        "s12"
+        "s12",
+        "s32",
+        "s40"
       ],
       "chapter": "c15b"
     },
@@ -1676,7 +1707,8 @@
         "manipulace"
       ],
       "sources": [
-        "s12"
+        "s12",
+        "s40"
       ],
       "chapter": "c15b"
     },

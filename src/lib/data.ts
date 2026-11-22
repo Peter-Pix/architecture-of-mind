@@ -39,6 +39,7 @@ export const roleLabel: Record<string, string> = {
   analyza: "analýza",
   osnova: "osnova",
   rozhovor: "rozhovor",
+  primarni: "primární publikace",
 };
 
 export const fmt = (n: number) => n.toLocaleString("cs-CZ");

@@ -92,13 +92,12 @@ export function ClaimBlock({ claim, compact }: { claim: Claim; compact?: boolean
 }
 
 export function GradeBar({ byGrade, total }: { byGrade: Record<Grade, number>; total: number }) {
-  const order: Grade[] = ["A", "B", "C", "D", "E"];
+  const order: Grade[] = ["A", "B", "C", "D"];
   const colors: Record<Grade, string> = {
     A: "var(--g-a)",
     B: "var(--g-b)",
     C: "var(--g-c)",
     D: "var(--g-d)",
-    E: "var(--g-e)",
   };
   return (
     <>
@@ -129,7 +128,8 @@ export function GradeBar({ byGrade, total }: { byGrade: Record<Grade, number>; t
 export function SourceMeta({ s }: { s: SourceDoc }) {
   return (
     <span className="subtle" style={{ fontSize: 12 }}>
-      {s.author === "petr" ? "Petr" : "AI"} · {s.date} · {fmt(s.words)} slov
+      {(s.author ?? "").includes("petr") ? "Petr" : s.author} ·{" "}
+      {s.year || s.date} · {fmt(s.words)} slov
     </span>
   );
 }
