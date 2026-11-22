@@ -1683,6 +1683,64 @@
         "s12"
       ],
       "chapter": "c2"
+    },
+    {
+      "id": "c87",
+      "grade": "B",
+      "part": "3",
+      "statement": "Očekávání mění to, co člověk v nejednoznačné informaci slyší; stejná věta nese jiný význam podle toho, co příjemce předpokládá.",
+      "evidence": "Výzkum percepce a očekávání: vnímání je prediktivní, mozek doplňuje chybějící informaci podle předchozího modelu (souhrn v Helmholtzových stopách, moderněji Friston a kol. – prediktivní zpracování). V sociální rovině potvrzování očekávání (Darley a Fazio 1980 a navazující práce) – očekávání mění interpretaci chování druhého.",
+      "counter": "Prediktivní zpracování je dobře popsané na úrovni vjemů (zrakové iluze, šum), ale přenos do výkladu věty v rozhovoru je méně prokázaný. Část potvrzování očekávání se v replikacích ukázala slabší, než se uvádělo.",
+      "practice": "Když ti někdo rozumí jinak, než jsi to myslel, nejdřív zjisti, co o tobě nebo o tom tématu už věděl. To je jeho filtr, ne tvoje chyba.",
+      "test": "Řekni stejnou věc člověku, který tě zná, a člověku, který tě nezná. Rozdíl ve výkladu je velikost filtru.",
+      "tags": [
+        "dekodér",
+        "očekávání",
+        "komunikace"
+      ],
+      "sources": [
+        "s04",
+        "s12"
+      ],
+      "chapter": "c15"
+    },
+    {
+      "id": "c88",
+      "grade": "B",
+      "part": "3",
+      "statement": "Neverbální signály (výraz, tón, držení těla) ovlivňují úsudek o druhém člověku i z velmi krátké expozice.",
+      "evidence": "Ambady a Rosenthal (1992): „tenké řezy“ – úsudky z 30 sekund videa předpovídaly hodnocení učitelů na konci semestru. Navazující práce ukazují podobné efekty u pohovorů a soudních rozhodnutí.",
+      "counter": "Efekty jsou statistické, ne individuálně spolehlivé; část nálezů se nereplikovala a velikost účinku je malá. Z toho, že něco koreluje s úsudkem, neplyne, že ten úsudek je správný – často je to předsudek, který vypadá jako intuice.",
+      "practice": "Všímej si, co vysíláš, než promluvíš — ale nepředpokládej, že to druhý čte správně. Signál je nabídka, ne sdělení.",
+      "test": "Nech někoho, kdo tě nezná, popsat tvůj stav z pěti sekund videa. Když se to rozchází s tvým záměrem, tvůj enkodér vysílá něco jiného.",
+      "tags": [
+        "neverbálka",
+        "tenké-řezy",
+        "první-dojem"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15"
+    },
+    {
+      "id": "c89",
+      "grade": "B",
+      "part": "3",
+      "statement": "Čím bohatší kanál (tvář, tón, možnost okamžité otázky), tím menší zkreslení přenosu; textové zprávy ztrácejí tón a možnost opravy.",
+      "evidence": "Výzkum počítačem zprostředkované komunikace: text snižuje dostupnost neverbálních signálů a zvyšuje míru nedorozumění (souhrny v Kruger a kol. 2005 – emailový efekt, nadhodnocení srozumitelnosti vlastní zprávy). Experimentálně se ukazuje, že přidání hlasu nebo videa zlepšuje přesnost rozpoznání záměru.",
+      "counter": "Bohatší kanál může přidat i šum: tón v sobě nese napětí, které s obsahem nesouvisí. Psaný text má výhodu v tom, že si ho lze přečíst znovu a v klidu. Pro některá témata je text lepší, ne horší.",
+      "practice": "Když jde o věc, která se dá snadno pochopit špatně, nepiš ji. Když jde o věc, která potřebuje klid a přesnost, naopak piš.",
+      "test": "Vzpomeň si na poslední nedorozumění přes text. Šlo by ho vyřešit ve dvou minutách telefonem?",
+      "tags": [
+        "kanál",
+        "text",
+        "nedorozumění"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15"
     }
   ]
 }

@@ -134,6 +134,60 @@ Tomu se v psychologii říká potvrzování očekávání a je to jeden z nejlí
 
 **Východ:** zeptej se. Ne „proč se mračíš“, ale „něco se stalo?“. Zní to banálně. Funguje to proto, že to přeruší tvůj výklad dřív, než se stihne stát vírou.
 
+## Enkodér, kanál, dekodér
+
+Když se na to podíváš jako na přenos, dá se ta věc rozebrat. Ne že by to byla pravda ve fyzikálním smyslu – je to model. Ale model, který se dá použít, protože ukazuje, kde přesně se informace ztrácí.
+
+**Enkodér** je to, co vyšleš: slova, tón, výraz, držení těla, to, co děláš rukama.
+
+**Kanál** je cesta: vzduch mezi vámi, obrazovka, telefon, zpráva bez tónu.
+
+**Dekodér** je to, čím to druhý rozbalí: jeho zkušenosti, očekávání, aktuální stav, kultura, únava, to, co si o tobě už dřív rozhodl.
+
+A tady je ta nepříjemná část, kterou si většina lidí neuvědomuje: **všechno, co se o komunikaci učí, se týká enkodéru.** Kurzy řeči, knihy o prezentaci, koučink. Nikdo neučí dekodér, protože dekodér není tvůj.
+
+A přesto je to ta strana, kde se dá udělat největší změna. Ne na svém enkodéru – tam se dá udělat jen to, že budeš mluvit jasněji. Na dekodéru se dá udělat to, že zjistíš, jaký je ten druhý, a přizpůsobíš mu balíček.
+
+### Pět filtrů na straně příjemce
+
+Když k tobě někdo mluví, jeho slova projdou nejméně pěti filtry, než se z nich stane to, co si odtud odneseš.
+
+**1. Pozornost.** Slyšíš jen to, čemu jsi věnoval pozornost. Když se v hlavě připravuješ, co řekneš, neslyšíš nic z toho, co on říká.
+
+**2. Očekávání.** Mozek předpovídá, co přijde. A co předpovídá, to slyší. Člověk, který si o tobě myslí, že jsi arogantní, slyší v tvojí větě aroganci, i když tam není.
+
+**3. Emoce.** Rozzlobený člověk dekóduje hrozbu i z neutrální věty. Vyděšený slyší kritiku v otázce. Ne proto, že by byl hloupý, ale protože v tom stavu je filtr nastavený na hledání hrozby.
+
+**4. Zkušenost.** Stejná věta znamená jiné věci pro člověka, kterého v dětství za stejnou věc trestali, a pro toho, kterého za ni pochválili.
+
+**5. Vztah.** Od člověka, kterému věříš, slyšíš jinou větu než od člověka, kterého se bojíš – i když řeknou přesně to samé.
+
+A k tomu všemu je tu **kanál**, který informaci sám zkreslí: text bez tónu, tón bez tváře, tvář bez kontextu.
+
+### Co z toho plyne: synchronizace
+
+Když si to složíš, vypadne z toho něco jiného než „mluv jasněji“. Vypadne z toho tohle:
+
+**Synchronizovat enkodér a dekodér nejde. Synchronizovat se dají podmínky, za kterých dekodér pracuje.**
+
+To je celý trik. Nemůžeš druhému vlézt do hlavy a opravit tam filtr. Ale můžeš udělat pět věcí, které ten filtr nastaví líp.
+
+**1. Zjisti, s kým mluvíš – dřív, než začneš mluvit.** Ne „jak se máš“, ale jedna konkrétní otázka na to, co ho teď zaměstnává. Když víš, že jde z hádky s šéfem, jinak mu řekneš i tu dobrou zprávu.
+
+**2. Zmenši kanál.** Čím bohatší kanál, tím méně ztrát. Osobně víc než telefon, telefon víc než text. Když jde o něco, co se dá snadno pochopit špatně, nepiš to.
+
+**3. Opakuj to, co jsi slyšel, ne to, co jsi chtěl říct.** „Jestli ti rozumím, ty potřebuješ…“ Ne jako technika. Protože tím zjistíš, kde se dekodér posunul.
+
+**4. Nech druhého dokončit.** Většina nedorozumění vznikne ve chvíli, kdy první člověk domluví podle svého scénáře a druhý ještě nebyl uprostřed věty.
+
+**5. Zeptej se, co si z toho odnesl.** Ne „chápeš to?“. Ale „co si z toho bereš?“. První otázka dostane ano. Druhá dostane data.
+
+### A jedna věc, která se nedá obejít
+
+I když uděláš všech pět věcí, **část informace se ztratí vždycky.** Ne proto, že jsi to udělal špatně. Proto, že dva lidé nejsou jeden systém.
+
+Cílem není dokonalý přenos. Cílem je, aby to, co se ztratí, nebylo to podstatné. A aby se to, co se ztratí, dalo najít otázkou, ne hádkou.
+
 ### Co nevím
 
 Nevím, jak velký díl přenosu je napodobování a jak velký je to, že oba reagujeme na stejnou věc v místnosti. V praxi to nejde dobře oddělit. Ať je to tak nebo tak, postup je stejný.

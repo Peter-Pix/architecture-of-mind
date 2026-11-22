@@ -213,6 +213,8 @@ Z toho plyne něco, co se v komunikaci často přehlíží: **když ti někdo ne
 
 A druhá, méně příjemná část: **když máš kolem sebe člověka, se kterým trávíš hodně času, jeho program se mění.** Ne metaforicky. Tím, co mu říkáš, jak se chováš, co očekáváš. Můžeš mu spustit program, který ho posílí – nebo program, který ho bude držet na místě. Většina z toho se děje bez záměru.
 
+Jak přesně se ten balíček zkreslí cestou a co s tím jde dělat, je v kapitole o enkodéru a dekodéru. Tady jde jen o to, že ta asymetrie existuje a že není chyba – je to norma.
+
 Tohle je jediné místo v knížce, kde dávám takhle silnou větu: **nemáš právo programovat lidi, kteří o to nestojí.** Ani dobře, ani z lásky. To, že to jde, není argument pro to, že se to má dělat.
 
 A když o to stojí – když se tě někdo zeptá, co si myslíš – pak je to jiná věc. Pak je to spolupráce, ne přepisování.
