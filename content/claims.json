@@ -1625,6 +1625,64 @@
         "s04"
       ],
       "chapter": "c2"
+    },
+    {
+      "id": "c84",
+      "grade": "B",
+      "part": "1",
+      "statement": "Mozek se mění po celý život v reakci na zkušenost, prostředí a opakované chování; plasticita není výsada dětství.",
+      "evidence": "Souhrn výzkumu plasticity (Draganski a kol. 2004 – strukturální změny po nácviku žonglování; Maguire a kol. 2000 – zvětšený hipokampus u londýnských taxikářů). Změny jsou měřitelné, ale malé a vázané na konkrétní dovednost, ne na obecnou „lepší mysl“.",
+      "counter": "Studie ukazují korelaci mezi tréninkem a strukturou, ne vždy kauzalitu; velikost efektu je malá a řada nálezů se nereplikovala. Zvětšený hipokampus u taxikářů může být částečně predispozice, ne důsledek – lidé s lepší prostorovou pamětí tu práci častěji vydrží.",
+      "practice": "Plasticita znamená, že se to dá změnit, ne že se to změní samo. Změna potřebuje konkrétní činnost opakovanou v čase, ne přesvědčení o změně.",
+      "test": "Vyber dovednost, kterou jsi za poslední rok trénoval. Všimni si, že se změnila specifická věc, ne „hlava obecně“.",
+      "tags": [
+        "plasticita",
+        "učení",
+        "změna"
+      ],
+      "sources": [
+        "s04"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c85",
+      "grade": "E",
+      "part": "1",
+      "statement": "NLP jako teorie programování mysli není doložené: přehledy nenacházejí podporu pro jeho centrální tvrzení o reprezentačních systémech a očních pohybech.",
+      "evidence": "Witkowski (2010, Polish Psychological Bulletin) – přehled hodnotí NLP jako teorii bez empirické podpory; Sturt a kol. (2012) – přehled v International Journal of Intercultural Relations, který nenašel důkazy pro klíčová tvrzení ani pro efektivitu v komunikaci. Řada technik (práce s obrazem, formulace věty, pozornost) je užitečná, ale funguje z jiných důvodů, než NLP uvádí.",
+      "counter": "Metafora „mysl jako program“ je užitečná i bez NLP – jako popis, ne jako teorie. Řada terapeutů a koučů hlásí s NLP dobré výsledky, což může být účinek společných faktorů (vztah, pozornost, struktura), ne techniky samotné. Tvrzení „NLP nefunguje“ by proto bylo stejně nepřesné jako „NLP funguje“.",
+      "practice": "Když nějaká technika funguje, ptej se proč. Když ji nejde vysvětlit jinak než přes NLP, je to důvod k opatrnosti, ne k víře.",
+      "test": "Vezmi jednu NLP techniku, kterou používáš. Zkus ji vysvětlit bez NLP slovníku – přes pozornost, učení, paměť. Když to jde, je to pravděpodobně funkční věc s cizí etiketou.",
+      "tags": [
+        "nlp",
+        "mýtus",
+        "hranice-důkazů"
+      ],
+      "sources": [
+        "s04"
+      ],
+      "chapter": "c2"
+    },
+    {
+      "id": "c86",
+      "grade": "C",
+      "part": "1",
+      "statement": "Myšlenku nelze předat přímo; předává se kód (slova, obraz, tón, čin), který příjemce dekóduje vlastním systémem, a výsledek se proto může lišit od záměru.",
+      "evidence": "Komunikační modely rozlišují kódování a dekódování (Hall 1973 – dekódování nemusí odpovídat záměru); výzkum tónu a neverbálních signálů ukazuje, že stejná slova v různém podání nesou různý význam (Mehrabian – s výhradami k přeceňování podílu; Ambady a Rosenthal 1992 – tenké řezy).",
+      "counter": "Metafora „balíčku“ je didaktická, ne měřená. Většina komunikačních modelů je popisná a v praxi se ukazuje, že lidé si rozumějí lépe, než by model predikoval – protože sdílejí kontext, ne protože dekódují přesně.",
+      "practice": "Když ti někdo nerozumí, zkus změnit nosič: jiná slova, konkrétní obraz, příklad. Ne opakovat stejný balíček hlasitěji.",
+      "test": "Řekni jednu věc dvěma lidem a sleduj, co si z ní odnesou. Když se liší, rozdíl je v jejich dekodéru – a to je informace o nich, ne o tobě.",
+      "tags": [
+        "komunikace",
+        "kódování",
+        "porozumění"
+      ],
+      "sources": [
+        "s04",
+        "s12"
+      ],
+      "chapter": "c2"
     }
   ]
 }

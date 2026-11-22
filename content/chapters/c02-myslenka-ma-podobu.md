@@ -143,6 +143,42 @@ A jedna věc, na kterou se zapomíná: nemusí to nikdy zmizet. Cílem není, ab
 
 Říká se, že myšlenky jsou kód. DNA je kód. Da Vinciho zápisník je kód. Kombinace k trezoru je kód.
 
+### Mysl se přepisuje pořád. Otázka je, kdo to dělá
+
+Tohle je jádro metafory a je potřeba ho říct dřív než cokoli dalšího: **mysl se přeprogramovává celý život. Ať chceš, nebo ne.**
+
+Když ti byly dva, tvůj mozek byl nastavený jinak než v patnácti. Jinak ve dvaceti, ve třiceti, ve čtyřiceti. Nemusel jsi k tomu nic dělat. Stačilo, že jsi žil.
+
+Co to přepisovalo: **zkušenosti, které jsi prošel. Prostředí, ve kterém jsi byl. Myšlenky, které ti běhaly hlavou. A činy, které jsi na základě těch myšlenek udělal.** Ty činy pak změnily prostředí, prostředí změnilo zkušenosti, a kolo se otočilo.
+
+Tomuhle se dá říkat program. Není to program v tom smyslu, že ho někdo napsal v jednom dni. Je to **výsledek tisíce opakování, která nikdo neřídil.**
+
+A tady přichází ta jediná věta, která z metafory dělá praktickou věc:
+
+> **Když nevíš, jak to funguje, přepisuje tě automatika. Když to víš, můžeš do toho vstoupit.**
+
+Ne abys ten program zastavil – to nejde. Ale abys u některých řádků rozhodl, co tam bude.
+
+### Co s tím má NLP a co ne
+
+Petr to sám pojmenoval: metafora vychází z neurolingvistického programování. A tady musím být přesný, protože jinak bych dělal reklamu na něco, co neumím obhájit.
+
+**NLP vzniklo v sedmdesátých letech z pozorování terapeutů.** Jeho zakladatelé přišli s myšlenkou, že mysl funguje jako program a že změnou „reprezentace“ (obrazu, vnitřní řeči) se dá změnit chování. Řada technik z NLP je užitečná jako **řemeslo** – práce s vnitřním obrazem, s formulací věty, s pozorností.
+
+Jenže **NLP jako teorie programování mysli není doložené.** Přehledové studie opakovaně nenašly důkazy pro jeho centrální tvrzení (že oční pohyby indikují reprezentační systém, že změna jedné reprezentace přepíše chování). To neznamená, že všechno v NLP je nesmysl. Znamená to, že **to, co v něm funguje, funguje z jiných důvodů, než NLP tvrdí.**
+
+A to je pro naši knihu dobrá zpráva: nemusíme brát NLP jako balík. Můžeme vzít konkrétní věci – a u každé říct, proč funguje, podle toho, co o tom víme z psychologie učení a paměti.
+
+### Program, který se spouští sám
+
+Rozdíl mezi programem v počítači a programem v hlavě je v tom, kdo ho spouští.
+
+Počítačový program spustíš. Program v hlavě se spustí sám – a obvykle dřív, než si všimneš, že běží. Když ti někdo řekne něco, co tě urazí, nevybíráš si reakci. Ta reakce je už vybraná.
+
+Tomu se v knize věnuje kapitola o vnitřním dialogu. Tady stačí jedna věc: **program, který nevidíš, nemůžeš přepsat.** Ne proto, že bys byl slabý. Proto, že přepisovat se dá jen to, co je na obrazovce.
+
+Takže první krok není změna. První krok je **vidět ten řádek.**
+
 Ta metafora funguje, dokud jí rozumíš. A rozbije se ve chvíli, kdy si z ní člověk vezme to hlavní – že se dá přepsat.
 
 ### Co na tom sedí
@@ -166,6 +202,20 @@ Tady musím být přesný, protože „myšlenky jsou kód“ je věta, která s
 **Kód běží deterministicky. Mysl ne.** Když napíšeš program, který sčítá, sečte vždycky stejně. Mozek při každém vybavení vzpomínky skládá jinou verzi. To znamená: nemáš jednu verzi sebe, kterou přepisuješ. Máš verzi, která se při každém spuštění trochu mění.
 
 **A ta nejdůležitější: kód nemá protivníka.** Tvůj mozek má. Když se snažíš přepsat větu „na tohle nemám“, narazíš na systém, který tu větu drží, protože ho v něčem chrání. Ne vždycky to vzdáš kvůli slabé vůli. Někdy je ta stará věta obrana.
+
+### Datový balíček: co vlastně předáváš
+
+Druhá část Petrovy úvahy je o tom, že myšlenku nepředáváš myšlenkou. Předáváš ji **balíčkem**: slovy, obrazem, tónem, dotykem, tím, co uděláš rukama. A ten balíček se v hlavě druhého rozbalí jinak, než jsi ho zabalil.
+
+To je důvod, proč se lidé hádají o tom, co kdo řekl – a oba mají pravdu. Ty jsi poslal kód. On dostal data a rozbalil je svým dekodérem. Tvůj dekodér a jeho dekodér nejsou stejné, protože každý z nich vznikl z jiných zkušeností.
+
+Z toho plyne něco, co se v komunikaci často přehlíží: **když ti někdo nerozumí, nemusí to být proto, že neposlouchá.** Může to být proto, že tvůj balíček nemá v jeho systému odpovídající knihovnu.
+
+A druhá, méně příjemná část: **když máš kolem sebe člověka, se kterým trávíš hodně času, jeho program se mění.** Ne metaforicky. Tím, co mu říkáš, jak se chováš, co očekáváš. Můžeš mu spustit program, který ho posílí – nebo program, který ho bude držet na místě. Většina z toho se děje bez záměru.
+
+Tohle je jediné místo v knížce, kde dávám takhle silnou větu: **nemáš právo programovat lidi, kteří o to nestojí.** Ani dobře, ani z lásky. To, že to jde, není argument pro to, že se to má dělat.
+
+A když o to stojí – když se tě někdo zeptá, co si myslíš – pak je to jiná věc. Pak je to spolupráce, ne přepisování.
 
 ### Co si z toho odnést
 
