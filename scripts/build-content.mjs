@@ -105,7 +105,39 @@ const checkUnique = (label, list) => {
     seen.add(id);
   }
 };
-checkUnique("claims.json", readJson("claims.json").claims);
+// Tvrzení: primární zdroj je content/claims/*.md (každé tvrzení jeden soubor,
+// od 22. 11. 2026). claims.json zůstává jen jako legacy fallback pro záznamy,
+// které ještě nemají vlastní soubor.
+const claimFiles = fs.existsSync(path.join(CONTENT, "claims"))
+  ? fs.readdirSync(path.join(CONTENT, "claims")).filter((f) => f.endsWith(".md"))
+  : [];
+const mdClaims = claimFiles.map((file) => {
+  const raw = fs.readFileSync(path.join(CONTENT, "claims", file), "utf8");
+  const { data, content } = matter(raw);
+  const field = (label) => {
+    const m = content.match(new RegExp(`\\*\\*${label}:\\*\\*\\s*([\\s\\S]*?)(?=\\n\\n|\\s*$)`));
+    return m ? m[1].trim() : "";
+  };
+  return {
+    id: data.id ?? file.replace(".md", ""),
+    grade: data.grade ?? "D",
+    part: String(data.part ?? "1"),
+    tags: data.tags ?? [],
+    chapter: data.chapter ?? "?",
+    sources: data.sources ?? [],
+    statement: field("Tvrzení"),
+    evidence: field("Evidence"),
+    counter: field("Protiargument"),
+    practice: field("Praxe"),
+    test: field("Test"),
+    file: `content/claims/${file}`,
+  };
+});
+const jsonClaims = readJson("claims.json").claims.filter(
+  (c) => !mdClaims.some((m) => m.id === c.id)
+);
+const claimList = [...mdClaims, ...jsonClaims];
+checkUnique("claims/*.md (+claims.json fallback)", claimList);
 checkUnique("hypotheses.json", readJson("hypotheses.json").hypotheses);
 checkUnique("experiments.json", readJson("experiments.json").experiments);
 checkUnique("sources/*.md", sources);
@@ -116,14 +148,14 @@ if (dupErrors.length > 0) {
   process.exit(1);
 }
 
-const claims = readJson("claims.json").claims.map((c) => {
+const claims = claimList.map((c) => {
   const html = marked.parseInline
     ? marked.parseInline(c.statement)
     : c.statement;
   return { ...c, statementHtml: html };
 });
 const claimsById = Object.fromEntries(claims.map((c) => [c.id, c]));
-const { grades } = readJson("claims.json");
+const grades = readJson("claims.json").grades;
 
 for (const part of book.parts) {
   for (const ch of part.chapters) {
@@ -131,6 +163,9 @@ for (const part of book.parts) {
     ch.hasDraft = Boolean(doc);
     ch.words = doc?.words ?? 0;
     ch.draftStatus = doc?.status ?? null;
+    // automatická vazba tvrzení → kapitola podle pole chapter v databázi;
+    // ruční seznamy v book.json se tímto nahrazují (jeden zdroj pravdy)
+    ch.claims = claimList.filter((c) => c.chapter === ch.id).map((c) => c.id);
   }
 }
 
