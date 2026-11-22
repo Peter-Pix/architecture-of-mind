@@ -64,10 +64,10 @@
         },
         {
           "id": "c4",
-          "title": "Co dokáže a co ne",
-          "question": "Kde sugesce končí a kde začíná lež na čtenáři?",
+          "title": "Talent je začátek, ne rozsudek",
+          "question": "Co když to, co považuješ za hranici svých schopností, je jen hranice toho, co jsi zatím zkoušel?",
           "status": "koncept",
-          "summary": "Placebo, hranice autosugesce a tři věci, které s hlavou neuděláš, ani kdyby ses rozkrájel.",
+          "summary": "Pět let, 1 800–3 650 hodin, dvě oktávy. Co experiment se zpěvem prokázal a co ne – predispozice vs. schopnost vs. výkon, záměrný trénink a smyčka přesvědčení.",
           "claims": [],
           "sources": []
         }
@@ -163,6 +163,15 @@
           "question": "Co na tom možná je?",
           "status": "koncept",
           "summary": "Petrova zkušenost se zpětným vzorcem. Tři mechanismy bez magie (pozornost, chování, výklad), past rekonstrukce a deník dominantních myšlenek jako test i cvičení.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "c4b",
+          "title": "Co dokáže a co ne",
+          "question": "Kde sugesce končí a kde začíná lež na čtenáři?",
+          "status": "koncept",
+          "summary": "Placebo, hranice autosugesce a tři věci, které s hlavou neuděláš, ani kdyby ses rozkrájel.",
           "claims": [],
           "sources": []
         }

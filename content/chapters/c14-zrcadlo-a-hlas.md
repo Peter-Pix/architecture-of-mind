@@ -96,6 +96,18 @@ Když ji řekne člověk, který mluví pomalu, klesne na konci a mezi slovy nec
 
 Rozdíl není v obsahu. Je v hlasu. A hlas se dá natrénovat, protože to není talent – je to sval a návyk.
 
+### Proč to není metafora
+
+Když řeknu „hlas se dá natrénovat“, zní to jako motivační plakát. Není to plakát. Zkusil jsem to na sobě a trvalo to pět let.
+
+Nemohl jsem zazpívat notu. Ne špatně – vůbec. Když jsem se nahrál, slyšel jsem, že to, co mám v hlavě, a to, co vyleze z pusy, jsou dvě různé věci, a nedokázal jsem je spojit. Věnoval jsem tomu hodinu až dvě denně, pět let, s frekvenčním analyzátorem a s nahrávkami. Jednou jsem skončil na pohotovosti, protože jsem si hlasivky odpálil.
+
+Co se za tu dobu stalo, není jen to, že jsem se naučil zpívat. **Naučil jsem se slyšet.** A to je ta část, která platí i pro mluvení.
+
+Když začneš poslouchat, jak mluvíš, projdeš třemi fázemi. Nejdřív neslyšíš nic – mluvíš jako vždycky a připadá ti to normální. Pak uslyšíš všechno a bude ti to znít hrozně; každá věta bude mít chybu a ty ji budeš chtít opravit. A pak, mnohem později, začneš slyšet rozdíl mezi tím, co jsi myslel, že říkáš, a tím, co druhý slyší.
+
+Ta třetí fáze je celý smysl té práce. Do ní se ale nedá přeskočit – a nedá se do ní dostat tím, že si přečteš tuhle kapitolu.
+
 ### Co v hlase rozhoduje
 
 **Tempo.** Rychlá řeč signalizuje nervozitu, i když nejsi nervózní. Zpomalení o třetinu je nejrychlejší způsob, jak znít jistě. Zkus to dneska u jedné věty.

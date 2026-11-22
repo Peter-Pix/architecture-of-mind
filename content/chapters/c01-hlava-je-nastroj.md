@@ -12,6 +12,8 @@ Přitom ruku taky nemá nikdo hotovou. Když s ní chceš něco udělat, musíš
 
 S hlavou to děláme obráceně. Jednou to nevyjde, a řekneme si: nemám na to hlavu. A tím to skončí. Ne jako úkol, který se má natrénovat. Jako diagnóza.
 
+Všimni si, co se v té jedné větě stane. Řekli jsme si ji potichu, sami pro sebe, nejspíš ani ne nahlas. Nikdo nás u toho neviděl. A přesto změnila víc než ta upuštěná kladiva – protože ta kladiva mají jasné pravidlo, kdežto ta věta má jen jedno: dokud ji nezpochybníš, platí.
+
 A diagnóza má jednu vlastnost, kterou dovednost nemá: nedá se s ní nic dělat. Když máš nemocnou ruku, jdeš k lékaři. Když máš „špatnou hlavu“, jsi hotový. Nezbývá než to přijmout a žít s tím.
 
 Jenže to není diagnóza. Je to zvyk. A zvyk se dá změnit.
@@ -38,6 +40,10 @@ Nemusíš ji nastavovat, aby fungovala. Ona funguje už teď, ať seš kde seš.
 
 **Opakuje.** Co uděláš dvakrát, uděláš potřetí snáz. Co uděláš dvacetkrát, uděláš, aniž bys o tom věděl. Týká se to i věcí, které si nechceš zvyknout – třeba toho, že si před každou novou věcí řekneš, že ti to nevyjde.
 
+A jedna věc, která z toho plyne a která je nepříjemná: **ty tři mechanismy pracují nejlíp, když o nich nevíš.** Filtr je nejúčinnější jako slepá skvrna. Výklad je nejpřesvědčivější ve chvíli, kdy se neptáš. Smyčka je nejsilnější, když je dost stará na to, aby vypadala jako povaha.
+
+Proto se o nich nedá mluvit tak, že si je „uvědomíš“ a ony zmizí. Uvědomění je jen začátek – první den z pěti let. Ale bez něj ani ten první den nezačne.
+
 To nejsou schopnosti. To jsou mechanismy: filtr, výklad, smyčka. A každý z nich jde použít dvěma směry, proti sobě nebo pro sebe. Rozhoduje jen to, jestli ho používáš vědomě, nebo jestli se používá sám.
 
 ## Nástroj, který nikdo neviděl
@@ -47,6 +53,48 @@ Kdyby ti někdo dal hoblík a řekl „tady to máš, ale nikdo tě to nenaučí
 S hlavou se to stalo všem. Dostali jsme ji bez návodu. Od té doby se učíme za pochodu: od rodičů, od učitelů, od lidí, kteří taky žádný návod neměli.
 
 Někdo se to naučil dobře. Většina lidí se naučila tak nějak a pak to přestala řešit. Ne z lenosti. Z toho důvodu, že člověk nemůže řešit, o čem neví, že je to otázka.
+
+## Pět let zpívání falešně
+
+Tuhle kapitolu bych měl začít přiznáním. Dlouho jsem si myslel, že talent existuje. Ne u sebe – u druhých. Někdo holt má ucho, někdo ne. Já ho neměl. Zpíval jsem tak falešně, že to lidem trhalo uši, a naučil jsem se s tím žít jako s vlastností.
+
+Pak mě napadlo, že to zkusím vyvrátit. Ne v rozhovoru. Na sobě.
+
+Vybral jsem si zpěv schválně, protože je to ta nejvíc „talentová“ věc, jakou jde dělat. Nikdo neřekne „ten má talent na dřepy“. U zpěvu to řekne každý. Kdyby se ukázalo, že se to dá natrénovat, padá tím argument, kvůli kterému si lidi nechávají spoustu dveří zavřených.
+
+Trvalo to zhruba pět let. Hodinu až dvě denně, někdy osm, když byl volný den. Jednou jsem skončil na pohotovosti, protože jsem si hlasivky odpálil po několika hodinách ječení.
+
+**A co se stalo, je zajímavější než to, že jsem se zlepšil.** Po pár měsících jsem si začal všímat, že písničky, které mi předtím zněly čistě, jsou falešné. Ne že by se zhoršily. Jen jsem je začal slyšet. Zlepšoval se hlas i ucho zároveň, a protože se to dělo pomalu, chvíli to vypadalo, jako že se nic neděje.
+
+Tohle je jediná věc, kterou z toho pokusu chci, aby si člověk odnesl: **když trénuješ, nezlepšuje se jen to, co děláš. Zlepšuje se i to, čím to hodnotíš.** A protože obojí roste, není vidět rozdíl. To je důvod, proč lidi po třech měsících končí. Ne že by stagnovali. Stagnuje jen jejich měřidlo.
+
+Dnes udržím dvě oktávy, zahraju u toho na kytaru, rapuju a pár věcí jsem vydal.
+
+### Co to není
+
+Nechci z toho udělat pohádku. **Nedokázal jsem, že talent neexistuje.** Dokázal jsem jen, že u jednoho člověka a jedné dovednosti talent nebyl potřeba, aby se dostal z „nedám notu“ na „udržím tón a užiju si to“ – a nebyl jsem na tom nijak výjimečně nadaný.
+
+Rozdíl je důležitý, protože z něj plynou dvě věty, které si neodporují.
+
+**První: vrozené dispozice existují.** Kdo má dva metry deset, bude nejspíš lepší basketbalista než kdo má metr šedesát. To není názor, to je výška. Dispozice určuje **startovní pozici**, ne výsledek.
+
+**Druhá: dispozice není omluva ani trest.** Znamená jen, že některé věci tě budou stát víc práce než jiného člověka. Většina lidí tenhle rozdíl přeskočí a udělá z něj dvě chyby naráz – buď „nemám talent, tak nic“, nebo „když budu chtít, budu nejlepší na světě“. Ani jedno není pravda.
+
+### Co v tom pokusu bylo, co tam nebylo
+
+**Bylo tam soustředění jedním směrem.** Ne měsíc. Pět let. A v každém z těch let stejná věc, ne pět věcí střídavě.
+
+**Byla tam zpětná vazba.** Frekvenční analyzátory, karaoke aplikace, nahrávky. A vždycky, když jsem udělal chybu, taky deset vteřin dokola, dokud to nebylo správně. Bez možnosti slyšet, kde je chyba, by se točilo kolo jen pomalejc.
+
+**Nebylo tam nadšení.** Ne na začátku. Začátky byly hrozné a já věděl, že jsou hrozné. Nadšení přišlo až ve chvíli, kdy jsem začal být schopný slyšet rozdíl mezi dvěma verzemi. Do té doby to bylo jen opakování bez odměny – a právě v tom pásmu to skončí nejvíc lidí.
+
+### Otázka, kterou si můžeš položit
+
+To, co jsem dělal se zpěvem, jde zopakovat na menší ploše. Není potřeba pět let. Stačí jedno pravidlo:
+
+**Vezmi si jednu věc, o které jsi přesvědčený, že na ni „nemáš talent“, a dej jí tři měsíce.** Ne na to, abys v ní byl dobrý. Na to, aby ses přesvědčil, že to, co tě zastavilo na začátku, byl nedostatek postupu, ne nedostatek předpokladů.
+
+A pak si zapiš dvě věci, ne jednu. Jak jsi na tom byl první týden. A jak jsi na tom byl ve dvanáctém. Když se rozdíl nedostaví, možná to není tvoje cesta. Ale stejně často se stane něco horšího a zajímavějšího: **rozdíl nevidíš, protože i tvoje ucho se mezitím posunulo.** Proto se neptej, jak ti to jde. Zeptej se, jestli to, co jsi dělal první týden, poznáš jako špatné. Když ano, pohnul jsi se.
 
 ## Postup: první tři kroky
 

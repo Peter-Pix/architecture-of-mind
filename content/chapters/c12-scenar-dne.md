@@ -20,6 +20,28 @@ Tohle není porucha. Je to užitečný mechanismus, který tě celý život drž
 
 A pak je tu druhá věc: **co si ráno řekneš, se chová jako filtr na celý den.** Ne magicky. Prakticky. Když si ráno řekneš, že je to den, který nezvládneš, budeš celý den hledat důkazy, že to tak je. A najdeš je, protože jich je vždycky dost.
 
+## Odkud ten scénář je
+
+Ranní scénář není tvůj. Je to součet toho, co po tobě chtěli ostatní – a co jsi nikdy neprošel a neškrtl.
+
+Když se na to podíváš pořádně, najdeš v něm tři vrstvy. **Vrstva dne:** co je dnes v kalendáři. **Vrstva týdne:** co se nestihlo a co se blíží. A **vrstva let:** věty typu „stejně to nikam nevede“, které tam jsou už roky a nikdo je tam nedal vědomě.
+
+Ta třetí vrstva je nejdražší, protože ji neslyšíš jako myšlenku. Slyšíš ji jako fakt.
+
+A protože je to součet, dá se s tím dělat jedna věc, kterou většina lidí nedělá: **oddělit, co je dnes, od toho, co je obecné.** Ráno v polospánku to nejde – tam se všechno slije do jednoho chuchvalce „nestíhám a nic nestíhá“. Ale večer, s papírem, to jde.
+
+Když si jednou za čas sedneš a napíšeš si, co ti ráno běží hlavou nejčastěji, uvidíš dvě hromádky. V jedné jsou konkrétní věci, které se dají udělat nebo odložit. Ve druhé jsou věty o tobě, které se nedají udělat, protože to nejsou úkoly.
+
+A ta druhá hromádka se nedá vyřešit tím, že si ráno řekneš lepší větu. Ta se musí vyřešit jindy – a proto je zbytek téhle knihy o ní.
+
+## Proč to nefunguje, když to zkusíš jednou
+
+Většina lidí si ranní rutinu zkusí dvakrát a nechá to. Ne protože by to nefungovalo. Protože čekali něco jiného.
+
+Čekali, že se změní **pocit**. Že se probudíš a bude ti dobře. První týden se to nestane – probudíš se stejně a jen si řekneš tři věty, které ti připadají cizí. A to je přesně ten okamžik, kdy to lidi vzdají, protože „jim to nepomáhá“.
+
+Ale ta věta nemá změnit pocit. Má změnit **to, čeho si během dne všimneš.** První týden si ničeho nevšimneš, protože se díváš na pocit. Druhý týden si všimneš, že jsi jednu věc neodložil. Třetí, že jsi v jednom rozhovoru nešel do obrany. **To je výsledek.** Pocit se posune až jako poslední, protože pocit je zpětná vazba, ne hybatel.
+
 ## Postup: tři věty a jedna kotva
 
 **1. Věta o dnešku.** Jedna věta, která určí, jaký ten den bude mít charakter. Ne „dneska bude skvělý den“. Něco, co je pravda a co chceš: „Dneska udělám jednu věc pořádně, ostatní přežiju.“

@@ -1,5 +1,5 @@
 ---
-id: "c4"
+id: "c4b"
 title: "Co dokáže a co ne"
 ---
 ## Prodavači zázraků
