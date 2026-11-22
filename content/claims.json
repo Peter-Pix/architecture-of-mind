@@ -509,25 +509,6 @@
       "chapter": "d2"
     },
     {
-      "id": "c27",
-      "grade": "E",
-      "part": "2",
-      "statement": "Kushi prokázal, že vědomí organizuje okolní realitu a jeho výzkum byl potlačen.",
-      "evidence": "Tvrzení z videa. V dohledaných podkladech chybí primární výzkum i doklad o potlačení.",
-      "counter": "Tvrzení o potlačování samo není důkazem objevu – je to rétorická figura, která má vysvětlit absenci důkazů.",
-      "practice": "Nepoužívat v knize jako fakt. Lze citovat jako příklad narativu.",
-      "test": "–",
-      "tags": [
-        "kushi",
-        "ezoterika",
-        "chyba"
-      ],
-      "sources": [
-        "s02"
-      ],
-      "chapter": "c8"
-    },
-    {
       "id": "c28",
       "grade": "D",
       "part": "3",
@@ -584,105 +565,6 @@
         "s09"
       ],
       "chapter": "d1"
-    },
-    {
-      "id": "c31",
-      "grade": "E",
-      "part": "5",
-      "statement": "Myšlenka má vlastní hmotnost a gravitaci, která přitahuje odpovídající události.",
-      "evidence": "Částečně vychází z reálné fyziky: neuronální aktivita spotřebovává energii a energie má hmotnostní ekvivalent podle E = mc².",
-      "counter": "Výpočet to zabíjí: 20 W spotřeby mozku odpovídá zhruba 2,2 × 10⁻¹⁶ kg. Gravitace tohoto přírůstku ve 30 cm od hlavy je 1,7 × 10⁻²⁵ m/s² – o šestnáct řádů slabší než gravitace samotné hlavy (1,0 × 10⁻⁹ m/s²) a ta je hluboko pod prahem měřitelnosti. Přitahování událostí navíc není fyzikální tvrzení, ale kategorická chyba: událost není hmota, kterou by šlo přitáhnout.",
-      "practice": "Používat jako učební příklad, kde se z poctivé fyziky stane poezie. První tři kroky úvahy platí, čtvrtý ne.",
-      "test": "–",
-      "tags": [
-        "gravitace",
-        "hmotnost",
-        "fyzika",
-        "chyba"
-      ],
-      "sources": [
-        "s17",
-        "s18",
-        "s02"
-      ],
-      "chapter": "c18"
-    },
-    {
-      "id": "c32",
-      "grade": "E",
-      "part": "5",
-      "statement": "Lidská emoce dokáže na dálku měnit molekulární strukturu vody.",
-      "evidence": "Žádný spolehlivě reprodukovaný důkaz.",
-      "counter": "Voda reaguje na fyzikální prostředí, ne na význam slov. Emoto efekt nebyl nezávisle replikován.",
-      "practice": "Vyřadit z praktické části. Ponechat jako případovou studii o tom, jak vzniká mýtus.",
-      "test": "Předregistrovaná replikace s Ramanovou spektroskopií a slepým vyhodnocením.",
-      "tags": [
-        "voda",
-        "emoto",
-        "chyba"
-      ],
-      "sources": [
-        "s02"
-      ],
-      "chapter": "c17"
-    },
-    {
-      "id": "c33",
-      "grade": "E",
-      "part": "7",
-      "statement": "Meridiány jsou měřitelné elektromagnetické dráhy prokázané moderními přístroji.",
-      "evidence": "Tvrzení z videa o Kushiho výzkumu; bez primárního zdroje.",
-      "counter": "Žádná anatomická struktura odpovídající meridiánům nebyla prokázána.",
-      "practice": "Nepoužívat jako fyzikální tvrzení. Tradiční mapy lze citovat jako historický model.",
-      "test": "–",
-      "tags": [
-        "meridians",
-        "tcm",
-        "chyba"
-      ],
-      "sources": [
-        "s02"
-      ],
-      "chapter": "d1"
-    },
-    {
-      "id": "c34",
-      "grade": "E",
-      "part": "7",
-      "statement": "Bellovy experimenty dokazují, že vědomí pozorovatele vytváří realitu.",
-      "evidence": "Aspect, Dalibard a Roger (1982): porušení Bellových nerovností o pět směrodatných odchylek, soulad s kvantovou mechanikou.",
-      "counter": "Dokazuje se nemožnost určitých teorií lokálního realismu, ne vliv vědomí. „Pozorovatel“ je měřicí zařízení.",
-      "practice": "Nejčastější zneužití kvantové fyziky v literatuře o manifestaci – explicitně vyvrátit.",
-      "test": "–",
-      "tags": [
-        "bell",
-        "kvantum",
-        "chyba"
-      ],
-      "sources": [
-        "s02"
-      ],
-      "chapter": "d2"
-    },
-    {
-      "id": "c35",
-      "grade": "E",
-      "part": "7",
-      "statement": "Kvantová mechanika vyžaduje ke kolapsu vlnové funkce lidské vědomí.",
-      "evidence": "Nikolić a kol. (2011), „Quantum Mechanics Needs No Consciousness“, argumentuje proti této nutnosti.",
-      "counter": "Kolaps je popsán interakcí s měřicím zařízením a prostředím (dekoherence), ne vědomým pozorovatelem.",
-      "practice": "Vyřadit jako argument. Ponechat jako vysvětlení, proč „kvantový“ jazyk v ezoterice nefunguje.",
-      "test": "–",
-      "tags": [
-        "kvantum",
-        "dekoherence",
-        "chyba"
-      ],
-      "sources": [
-        "s02",
-        "s07"
-      ],
-      "chapter": "d3"
     },
     {
       "id": "c36",
@@ -951,25 +833,6 @@
       "chapter": "c15"
     },
     {
-      "id": "c49",
-      "grade": "E",
-      "part": "5",
-      "statement": "Napodobení stavu druhého („pace“) mi umožní ho pak vést („lead“) a ovlivnit jeho realitu.",
-      "evidence": "Pacing a leading je technika z neurolingvistického programování. Systematický přehled (Sturt et al., 2012, Br J Gen Pract, PMID 23211179) hodnotí důkazy jako nedostatečné a kvalitu studií slabou. Krok „napodobím → povedu“ není doložený; část replikací efektu napodobování nevyšla.",
-      "counter": "Efekt může být reálný jen jako důsledek společného stavu (oba jsme měli blbý den), ne jako technika ovládání. A jako návod na ovládání je eticky nepřijatelný.",
-      "practice": "Termín v knize nepoužívat. Nahradit popisem: společný stav vytváří sympatie – nic víc z toho netvrdit.",
-      "test": "–",
-      "tags": [
-        "nlp",
-        "ovlivnovani",
-        "etika"
-      ],
-      "sources": [
-        "s09"
-      ],
-      "chapter": "c17"
-    },
-    {
       "id": "c50",
       "grade": "B",
       "part": "5",
@@ -1064,26 +927,6 @@
         "s09"
       ],
       "chapter": "c14"
-    },
-    {
-      "id": "c55",
-      "grade": "E",
-      "part": "7",
-      "statement": "Lidské myšlenky a stavy vytvářejí „energii“ či „vibraci“, kterou lze z člověka vycítit a která působí na druhé nezávisle na slovech a viditelném chování.",
-      "evidence": "Pro přenos stavu existují doložené cesty: emoční nákaza, fyziologická synchronie (efekty malé a metodicky křehké) a čtení neverbálních vodítek. Pro samotné „pole či vibrace“ mechanismus znám není; nejsilnější experiment v této rodině tvrzení (STEP, modlitba na dálku, PMID 16569567) vyšel nulově a u skupiny, která o modlitbě věděla, s více komplikacemi. Nejblíž je metaanalýza presentimentu (Mossbridge et al., 2012, PMID 23109927) – malý efekt, sporné replikace.",
-      "counter": "Vše, co se pozoruje, se dá vysvětlit čtením jemných vodítek, přenosem afektu a paměťovým zkreslením. Tvrzení v této podobě není testovatelné, takže ho nelze ani vyvrátit – a to je jeho hlavní slabina.",
-      "practice": "V knize nepoužívat slovo „energie“ jako fakt. Popsat tři doložené cesty a víru v „pole“ nechat jednou větou jako víru, kterou autor neumí obhájit.",
-      "test": "e8: 20 lidí, 60s klip bez zvuku, předem zapsaný odhad stavu vs. sebehodnocení; měřit počet shod.",
-      "tags": [
-        "energie",
-        "vira",
-        "hranice",
-        "socialni"
-      ],
-      "sources": [
-        "s09"
-      ],
-      "chapter": "d2"
     },
     {
       "id": "c56",
@@ -1647,7 +1490,7 @@
     },
     {
       "id": "c85",
-      "grade": "E",
+      "grade": "C",
       "part": "1",
       "statement": "NLP jako teorie programování mysli není doložené: přehledy nenacházejí podporu pro jeho centrální tvrzení o reprezentačních systémech a očních pohybech.",
       "evidence": "Witkowski (2010, Polish Psychological Bulletin) – přehled hodnotí NLP jako teorii bez empirické podpory; Sturt a kol. (2012) – přehled v International Journal of Intercultural Relations, který nenašel důkazy pro klíčová tvrzení ani pro efektivitu v komunikaci. Řada technik (práce s obrazem, formulace věty, pozornost) je užitečná, ale funguje z jiných důvodů, než NLP uvádí.",
@@ -1782,7 +1625,7 @@
     },
     {
       "id": "c92",
-      "grade": "E",
+      "grade": "C",
       "part": "3",
       "statement": "MBTI a podobné typologie nejsou spolehlivé: typ není stabilní v čase, dichotomie jsou ve skutečnosti spojité a typ nepředpovídá pracovní výkon.",
       "evidence": "Pittenger (1993) – přehled kritiky MBTI; Grant (2013) – analýza nestability typu při opakovaném měření; řada metaanalýz nenalezla prediktivní validitu typu pro pracovní výkon. Většina lidí nesedí na konci škály, ale uprostřed, kde dichotomie nemá řez.",
@@ -1986,7 +1829,8 @@
       ],
       "sources": [
         "s19",
-        "s20"
+        "s20",
+        "s23"
       ],
       "chapter": "c2"
     },
@@ -2005,7 +1849,8 @@
         "frekvence"
       ],
       "sources": [
-        "s21"
+        "s21",
+        "s24"
       ],
       "chapter": "c2"
     },
@@ -2043,7 +1888,8 @@
         "kritika"
       ],
       "sources": [
-        "s11"
+        "s11",
+        "s22"
       ],
       "chapter": "c2"
     },
@@ -2068,7 +1914,7 @@
     },
     {
       "id": "c107",
-      "grade": "E",
+      "grade": "D",
       "part": "1",
       "statement": "Když člověk tráví hodně času s druhým, mění se jeho chování – a část té změny je neúmyslná a nepovědomá.",
       "evidence": "Sociální nákaza je doložená u nálady, stravování, kouření i osamělosti (Christakis a Fowler 2007 – síťový efekt u kouření; Cacioppo a kol. 2009). Přenos je statisticky pozorovatelný na populační úrovni.",

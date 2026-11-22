@@ -58,6 +58,26 @@ E
 
 Tvrzení odporuje dostupným důkazům nebo z nich neoprávněně vyvozuje závěry.
 
+# **2b. Známka E se v knize nepoužívá**
+
+Rozhodnutí z 22. 11. 2026. Databáze tvrzení zná čtyři známky, ne pět.
+
+Důvod není intelektuální, je praktický. Známka E míchala dvě různé věci: **tvrzení, které důkazy nepodporují** (a takové do knihy nepatří vůbec), a **tvrzení, které důkazy podporují, jen jsem ho oznámkoval špatně**. Když ty dvě věci sedí pod jedním písmenem, člověk si nemůže být jistý, jestli v databázi zůstala chyba, nebo jen nepořádek ve štítcích.
+
+V praxi se to stalo dvanáctkrát. Osm záznamů byly nepodložené metafyzické věty (hmotnost myšlenky, molekuly vody, meridiány jako měřitelné dráhy, kolaps vlnové funkce vědomím) – ty se z databáze smazaly, protože jejich místo není v knize ani v dodatku. Tři záznamy byly správné a jen špatně označené: nepříznivé přehledy o NLP (C), kritika MBTI (C) a doložený sociální přenos chování (D).
+
+Zbývá tedy čtyřstupňová škála:
+
+| Známka | Co znamená | Jak se s tím v textu pracuje |
+| --- | --- | --- |
+| **A** | Opakovaně doloženo, známý mechanismus. | Mluví se o tom jako o faktu. |
+| **B** | Doloženo, ale s limity v rozsahu nebo mechanismu. | Fakt s pojmenovanou hranicí. |
+| **C** | Menší studie, nejednotné výsledky. | „Výzkum naznačuje“ – nikdy „prokázáno“. |
+| **D** | Teoreticky smysluplné, experimentálně nepotvrzené. | Jmenuje se jako domněnka autora, v první osobě. |
+
+Co z toho plyne pro psaní: **když se v textu objeví něco, co by si zasloužilo E, neznamená to, že to dostane E. Znamená to, že to v knize nebude, nebo že se to napíše jako víra autora** – jednou větou, v první osobě, mimo základy praktických rad. Věta „věda to vyvrátila“ je stejně málo užitečná jako „věda to potvrdila“, když ji člověk nemůže ověřit.
+
+
 Důležité: kategorie se mohou časem měnit. Nový experiment může hypotézu posunout výš nebo níž.
 
 Každé důležité tvrzení budeme zapisovat v této podobě:

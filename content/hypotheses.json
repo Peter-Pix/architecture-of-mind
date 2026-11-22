@@ -314,10 +314,10 @@
       "statement": "Stav člověka (únava, tíseň, nadšení) se dá z krátkého pozorování bez zvuku odhadnout výrazně lépe než náhodou a někteří lidé jsou v tom soustavně lepší.",
       "mechanism": "Výkonné neverbální čtení (mikro-napětí, tempo, držení) + přenos afektu + zkušenostní knihovna vzorců. Žádné „pole“ není potřeba.",
       "supports": [
-        "c55"
+        "c107"
       ],
       "falsifies": "Když u 20 lidí předem zapsané odhady stavu nesednou častěji než náhodná volba, schopnost „vycítit to z člověka“ v této podobě neexistuje a jde o projekci.",
-      "note": "Tohle je testovatelná verze Petrovy víry v „energii z lidí“. Rozdíl proti c55: mluví o čtení vodítek, ne o poli.",
+      "note": "Tohle je testovatelná verze Petrovy víry v „energii z lidí“. Žádné pole: jde o čtení vodítek a o přenos afektu, který je měřitelný. Co se nedokazuje, je, že by to fungovalo na dálku bez signálů.",
       "sources": [
         "s09"
       ]

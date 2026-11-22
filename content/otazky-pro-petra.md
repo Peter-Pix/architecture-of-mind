@@ -8,7 +8,7 @@ odpověď, napiš „nevím“ – to je taky materiál. Když se ti chce mluvit
 
 **Co s tím pak udělám:**
 
-1. Z každé odpovědi vytáhnu tvrzení a dám mu známku A–E (A = doloženo opakovaně, E = čistá spekulace).
+1. Z každé odpovědi vytáhnu tvrzení a dám mu známku A–D (A = doloženo opakovaně, D = domněnka bez opory). Co by si zasloužilo E, do knihy nejde.
 2. U každého tvrzení sepíšu **protiargument** – ne aby to shodilo, ale aby to v knize vydrželo.
 3. Dohledám, co k tomu existuje: PubMed/Europe PMC/Cochrane přímými dotazy, plus známá selhání
    replikací (když se něco „potvrdilo“ a pak to nevyšlo, to je v knize cennější než úspěch).
