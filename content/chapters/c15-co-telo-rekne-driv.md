@@ -182,6 +182,58 @@ To je celý trik. Nemůžeš druhému vlézt do hlavy a opravit tam filtr. Ale m
 
 **5. Zeptej se, co si z toho odnesl.** Ne „chápeš to?“. Ale „co si z toho bereš?“. První otázka dostane ano. Druhá dostane data.
 
+## Dej člověku, po čem touží
+
+Existuje věta, která se traduje v obchodních kurzech: **„Dej člověku, po čem touží, a on ti dá všechno ostatní.“**
+
+Zní to cynicky. A v tý cynický podobě je to nejčastější důvod, proč lidi přestanou věřit komukoli, kdo mluví o komunikaci.
+
+Ale ta věta není vynález marketingu. Má tři vrstvy a každá z nich je starší než obchod.
+
+### Odkud to je
+
+**První vrstva je psychologická.** Lidé mají potřeby, které musí být naplněné, aby vůbec mohli fungovat – a dokud naplněné nejsou, nemají kapacitu na nic dalšího. Člověk, který se bojí, že přijde o práci, neslyší tvoji myšlenku o spolupráci. Ne protože by nesouhlasil. Protože má jinou práci.
+
+**Druhá vrstva je obchodní.** „Dej zákazníkovi to, co chce“ je stará poučka z prodeje. V moderní verzi se jmenuje *jobs to be done* – lidé si nekupují vrtačku, kupují díru ve zdi. Když rozumíš tomu, jakou práci za tebe ten člověk chce udělat, můžeš mu to dát.
+
+**Třetí vrstva je stará jako lidské společenství.** Reciprocita. Když člověku pomůžeš, má tendenci ti to vrátit. Cialdini to popsal jako jednu ze šesti páček vlivu – a je to jedna z nejlíp doložených věcí v sociální psychologii.
+
+Všechny tři vrstvy vedou ke stejnému závěru: **kdo chce něco předat, musí nejdřív vědět, co ten druhý potřebuje slyšet.** Ne co chce slyšet. Co potřebuje.
+
+### Kde se to zvrhne
+
+Tady je hranice, která rozhoduje, jestli je to komunikace, nebo manipulace.
+
+**Manipulace je, když naplníš potřebu, abys dostal něco jiného.** Dej člověku pocit, že mu rozumíš, a pak mu prodej to, co nepotřebuje.
+
+**Komunikace je, když naplníš potřebu, protože ta potřeba je skutečná.** A když to, co mu dáš, je opravdu to, co potřebuje.
+
+Rozdíl není v technice. Je v tom, jestli bys to samé udělal i v případě, že by ti to nic nepřineslo.
+
+To je test, který se dá použít na jakoukoli techniku v téhle kapitole: **udělal bys to, i kdyby to nefungovalo?**
+
+### Co to znamená v praxi
+
+Když chceš něco předat, potřebuješ vědět jednu věc, kterou obvykle nevíš: **jakou práci ten člověk v tuhle chvíli řeší.**
+
+Ne „co ho zajímá“. Ne „co má rád“. Ale: co ho teď bolí, co ho teď tlačí, co mu nedá spát.
+
+A pak se nabízí trojí:
+
+**1. Dej mu to, co potřebuje, dřív než začneš mluvit o svém.** Ne jako taktiku. Protože bez toho nemá kapacitu tě slyšet.
+
+**2. Nepředpokládej, že víš, co potřebuje.** Zeptej se. „Co potřebuješ, abych…“ je věta, která funguje i v rozhovoru, kde si nejsi jistý.
+
+**3. A když to nevíš a nemůžeš zjistit, nedělej, že to víš.** Většina „strategické komunikace“ selže tady – ne že by byla špatná, ale že pracuje s domněnkou o potřebě, kterou si nikdo neověřil.
+
+### A ta věta v poslední podobě
+
+Napsal bych to takhle:
+
+> **Dej člověku to, co potřebuje, aby tě mohl slyšet. Ne to, co chce slyšet, aby ti dal, co chceš ty.**
+
+To první je práce. To druhé je obchod. A rozdíl mezi nimi poznáš podle toho, co uděláš, když to nevyjde.
+
 ### A jedna věc, která se nedá obejít
 
 I když uděláš všech pět věcí, **část informace se ztratí vždycky.** Ne proto, že jsi to udělal špatně. Proto, že dva lidé nejsou jeden systém.

@@ -1836,6 +1836,63 @@
         "s12"
       ],
       "chapter": "c15b"
+    },
+    {
+      "id": "c95",
+      "grade": "B",
+      "part": "3",
+      "statement": "Lidé mají tendenci oplácet to, co dostali; nevyžádaná pomoc nebo ústupek zvyšuje pravděpodobnost, že druhý udělá totéž.",
+      "evidence": "Cialdini a kol. (1975) – experiment s nevyžádanou laskavostí: lidé, kterým experimentátor nejdřív něco dal, pak častěji vyhověli i větší žádosti. Reciprocita patří k nejvíc replikovaným principům sociálního vlivu; platí i mezikulturně, i když s různou silou.",
+      "counter": "Reciprocita je silná v situacích, které vypadají jako dar. Když druhý pomoc vnímá jako obchodní tah, efekt se obrací a vzniká odpor. V dlouhodobých vztazích je navíc reciprocita očekávaná, takže nemá takový efekt jako u cizích lidí.",
+      "practice": "Když chceš něco dostat, nejdřív dej – ale jen to, co chceš dát i tak. Když to děláš jen kvůli návratu, druhý to pozná.",
+      "test": "Vzpomeň si na člověka, který ti nedávno pomohl bez podmínek. Všimni si, že teď máš tendenci mu vyhovět. To je reciprocita v akci.",
+      "tags": [
+        "reciprocita",
+        "vliv",
+        "cialdini"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15"
+    },
+    {
+      "id": "c96",
+      "grade": "C",
+      "part": "3",
+      "statement": "Lidé si nevybírají produkt nebo radu podle vlastností, ale podle práce, kterou za ně má udělat; neuspokojená potřeba blokuje kapacitu vnímat cokoli dalšího.",
+      "evidence": "Rámec jobs to be done (Christensen a kol. 2016) – lidé „najímají“ produkt, aby odvedl práci; v marketingu dobře popsané, v psychologii odpovídá hierarchii potřeb (Maslow 1943, s výhradami) a teorii sebeurčení (Deci a Ryan 2000 – autonomie, kompetence, sounáležitost jako podmínky vnitřní motivace).",
+      "counter": "Jobs to be done je praktický rámec, ne vědecká teorie; nemá za sebou experimentální ověření. Maslowova hierarchie je v empirickém výzkumu slabě podpořená a pořadí potřeb není univerzální. Tvrzení „nenaplněná potřeba blokuje vnímání“ je rozumné, ale nedoložené tak silně, jak zní.",
+      "practice": "Než začneš něco předávat, zjisti, jakou práci ten člověk právě řeší. Jedna otázka: „co tě teď nejvíc tlačí?“",
+      "test": "Když ti někdo nereaguje na dobrou radu, zjisti, co ho teď tlačí. Často zjistíš, že ta rada byla pro jiný problém.",
+      "tags": [
+        "potřeby",
+        "jobs-to-be-done",
+        "motivace"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15"
+    },
+    {
+      "id": "c97",
+      "grade": "D",
+      "part": "3",
+      "statement": "„Dej člověku, po čem touží, a on ti dá všechno ostatní“ je popis reciprocity a naplněné potřeby, ne recept na ovládání lidí; použité bez ověření potřeby se mění v manipulaci.",
+      "evidence": "Reciprocita (Cialdini) a naplnění potřeb (Deci a Ryan) jsou doložené mechanismy. Nic z toho ale neříká, že naplnění potřeby vede k tomu, že druhý „dá všechno ostatní“ – to je rétorické zjednodušení. Výzkum manipulace ukazuje, že vnímaný záměr mění efekt: stejné gesto vnímané jako taktika vyvolává odpor.",
+      "counter": "V obchodní praxi se ten vzorec často používá a funguje – ale funguje u lidí, kteří nemají důvod ho rozpoznat, a krátkodobě. Dlouhodobě vede ke ztrátě důvěry, což je přesně to, co se v prodeji měří jako odliv zákazníků.",
+      "practice": "Použij test: udělal bys to samé, i kdyby to nefungovalo? Když ne, není to komunikace.",
+      "test": "U poslední věci, kterou jsi pro někoho udělal „aby ti pak…“, si všimni, co se stalo, když to nevyšlo. To je rozdíl mezi komunikací a obchodem.",
+      "tags": [
+        "manipulace",
+        "hranice",
+        "reciprocita"
+      ],
+      "sources": [
+        "s12"
+      ],
+      "chapter": "c15"
     }
   ]
 }
