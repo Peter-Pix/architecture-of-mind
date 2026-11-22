@@ -105,6 +105,48 @@ Měř dvě věci.
 
 Vezmi si jednu věc, která tě teď drží. Napiš ji jednou větou bez přídavných jmen. A pak si řekni, kolik z toho, co cítíš, je v té větě – a kolik jsi přidal sám.
 
+## Jazyk dne: přehrát den jinými slovy
+
+Večer si přehraješ den. Nikoli proto, abys ho soudil, ale abys z něj něco vytáhl.
+
+A tady je věc, která je snadno přehlédnutelná: **slova, kterými ten den přehraješ, rozhodují o tom, co si z něj odneseš.**
+
+Vezmi dvě verze jedné noci. První: *„nic nešlo správným směrem, všechno bylo na hovno, sralo se to a stálo to za píču.“*
+
+Druhá, o stejné věci: *„ten den nebyl úplně legendární. Je tam spousta prostoru ke zlepšení a spoustu věcí jsme mohli udělat líp. Ale je skvělé, že díky dnešnímu dni už to víme. A to nám umožní udělat to o mnoho lépe zítra.“*
+
+Žádná z těch dvou verzí nelže. Ani jedna nepřidává fakt, který se nestal. **Rozdíl je v tom, co zůstane večer v hlavě jako materiál pro zítřek.**
+
+První verze končí u rozsudku. Druhá končí u informace a u jednoho kroku. Když si den přehraješ první verzí, uložíš si „byl to průšvih“. Když druhou, uložíš si „tohle konkrétně příště jinak“. Ráno se probudíš s jinou výbavou.
+
+### Tři věty, které to udělají
+
+Nemusíš se učit nový slovník. Stačí tři otázky, večer, v tomhle pořadí:
+
+**Co konkrétně nešlo?** Konkrétně. Ne „všechno“. Většinou to jsou dvě věci a zbytek byl normální den, který si pamatuješ jako špatný, protože ty dvě věci byly na konci.
+
+**Co z toho teď vím?** Ne co jsem měl udělat. Co vím. Vědět je jiná kategorie než litovat – a jediná z těch dvou se dá použít zítra.
+
+**Jaký je jeden krok, který to příště udělá lepším?** Jeden. Ne systém. Ne nový život. Jedna věc, kterou zítra poznáš, že ji děláš jinak.
+
+Tohle je celé přerámování aplikované na den. Rám nemění fakt, že se něco pokazilo. Mění, co si z něj odneseš.
+
+### Kde se to pokazí
+
+**Z pozitivního přehrání se stane lhaní.** „Dneska to bylo vlastně dobrý“ u dne, který dobrý nebyl, je stejná chyba jako „všechno na hovno“ – jen v opačném směru. Přerámování není přebarvení. Když vynecháš to, co nešlo, nemáš se z čeho učit.
+
+**Z přehrání se stane soud.** Když si den přehraješ jen proto, abys zjistil, kdo může za to, že to nevyšlo, dostaneš rozsudek, ne informaci. A rozsudek se nedá použít zítra.
+
+**A třetí, moje nejčastější: budeš to dělat jen ve dnech, které stojí za to přehrát.** Ale přehrát má smysl právě ty dny, které přehrát nechceš. Ty ostatní si pamatuješ samy.
+
+### Co to má společného s pamětí
+
+V následující sekci je o tom, že paměť není videozáznam – že si každé vyprávění uložíš v té verzi, ve které jsi ho naposledy vyprávěl.
+
+To je důvod, proč na slovník dne záleží tak moc. **Večerní přehrání není vzpomínání. Je to zápis.** A zapíšeš si to, co jsi řekl – ne to, co se stalo.
+
+Ano, je to nefér. Ano, je to taky příležitost.
+
 ## Paměť není videozáznam
 
 ### Stručně
