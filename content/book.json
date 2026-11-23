@@ -218,11 +218,20 @@
           "sources": []
         },
         {
-          "id": "c15b",
-          "title": "Zrcadlení a naladění",
-          "question": "Proč nám lidé podobní přijdou sympatičtější – a jak to použít, aniž z toho je manipulace?",
+          "id": "c15b_1",
+          "title": "Zrcadlení a signály",
+          "question": "Jak tělo komunikuje dřív než slova a proč nás to přitahuje?",
           "status": "koncept",
-          "summary": "Zrcadlení jako mechanismus: mimika, tempo, držení těla. Co je doložené (chameleon efekt, prosocial consequences), kde to selhává (vědomé napodobování, přehnané, u lidí s averzí). Čtení dekodéru druhého bez typologií: tempo, míra detailu, orientace na lidi vs. věci. Proč MBTI a Jungovy typy nepoužívat jako nástroj a co z nich zůstává užitečné.",
+          "summary": "Zrcadlení jako automatický mechanismus (chameleon efekt), jeho dopady na sympatie a hranice, kde vědomé napodobování selhává. Rytmus rozhovoru a signály srozumitelnosti.",
+          "claims": [],
+          "sources": []
+        },
+        {
+          "id": "c15b_2",
+          "title": "Jak číst druhého a získat vliv",
+          "question": "Jak porozumět dekodéru druhého, aniž bys musel používat typologie?",
+          "status": "koncept",
+          "summary": "Kritika MBTI a typologií. Praktické čtení projevu: tempo, míra detailu, orientace. Postup pět minut pro naladění rozhovoru.",
           "claims": [],
           "sources": []
         },

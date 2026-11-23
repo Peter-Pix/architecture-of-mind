@@ -36,7 +36,7 @@ Nejsem lékař a tahle kapitola není o spánkové hygieně. Je o jedné věci: 
 
 ## Jak poznáš, že to funguje
 
-Neměř hodiny. Měř jednu věc: **jak dlouho ti trvá, než se po probuzení rozmyslíš.**
+Neměř hodiny. Měř jednu věc: **jak dlouho ti trvá, než se po probuzení rozvzpamatuješ.**
 
 Když je to dvacet minut, spánek nestačí. Když dvě, je to v pořádku. A když zjistíš, že se to mění podle toho, co jsi dělal večer, máš data – a s daty se dá pracovat.
 
@@ -86,7 +86,7 @@ Tomu se říká respirační sinusová arytmie. Je to fyziologie. Funguje to a d
 
 Některé metody tomu říkají „srdeční koherence“ a prodávají to jako stav, ve kterém se srdce, mozek a emoce sladí. První půlka je fyziologie. Druhá půlka je marketing.
 
-A pak je tady tvrzení, že srdce vysílá elektromagnetické pole, které ovlivňuje lidi kolem. Fyzikálně srdce pole opravdu vytváří – je měřitelné magnetometrem u hrudníku. Ale to pole je slabé a se vzdáleností rychle mizí. Že by přes něj šlo někomu předat náladu, doložené není. **Nálada se předává řečí, výrazem a chováním. Ne polem.**
+A pak je tady tvrzení, že srdce vysílá elektromagnetické pole, které ovlivňuje lidi kolem. Fyzikálně srdce pole opravdu vytváří – je měřitelné magnetometrem u hrudníku. Ale to pole je slabé a s rostoucí vzdáleností rychle mizí. Že by přes něj šlo někomu předat náladu, doložené není. **Nálada se předává řečí, výrazem a chováním. Ne polem.**
 
 ### Co to znamená pro tebe
 
@@ -104,7 +104,17 @@ Dvě věci, a stačí.
 
 **Pletou si koherenci s klidem.** Pravidelná sinusoida v grafu znamená, že dýcháš pomalu. Ne že jsi v klidu. Klid je prostě někde jinde.
 
-### Zapamatuj si jednu věc
+### Experiment: čtrnáct dní
+
+Když se na to chceš podívat tak, jak se na to podívá tahle kniha: měř si to.
+
+**Den 1–14: ranní měření, nic neměň.** Hned po vstání, stejná poloze, stejné místo. Máš-li hodinky, HRV. Když nemáš, tep za minutu v klidu – to není HRV, ale je to trend, který umíš číst taky.
+
+Během měření jednou za týden přidej dvě minuty pomalého dýchání (šest dechů za minutu, výdech delší) a měř hned po nich.
+
+**Co hledáš:** nerozptyluje se číslo co týden, ale rozdíl mezi tvým obvyklým ranním číslem a tvým číslem po pomalém dýchání. Když rozdíl vidíš, máš vlastní důkaz, že si brzdu umíš zapnout vědomě – a to je celá pointa. Když nevidíš, nezálož to na přístroj a nezačni kupovat senzor lepší. Nejdřív se podívej, jestli jsi měřil za stejných podmínek, a opakuj to za dalších čtrnáct.
+
+### Zapamataj si jednu věc
 
 **Srdce ti neřekne, co si máš myslet. Řekne ti, jak jsi na tom se zátěží – a jen když se měří pořádně.**
 

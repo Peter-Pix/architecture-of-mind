@@ -16,7 +16,7 @@ Co výběr upřednostňuje? V zásadě tři věci:
 
 1. **Co je nové nebo změněné.** Statický podnět zmizí z vědomí, změna ne.
 2. **Co je ohrožující.** Detektor hrozby je rychlejší než detektor krásy. Důvod je evolučně nudný: kdo přehlédl tygra, neměl potomky.
-3. **Co je osobně relevantní.** Vlastní jméno uslyšíte v hlučné místnosti. Tuhle větu zná každý, kdo někdy čekal na telefonát.
+3. **Co je osobně relevantní.** Vlastní jméno uslyšíš v hlučné místnosti. Tuhle větu zná každý, kdo někdy čekal na telefonát.
 
 Z toho plyne první tvrdé pravidlo téhle kapitoly: **pozornost není okno, je to filtr s nastavitelnou propustností.** A nastavení filtru se dá měnit – záměrně i nezáměrně.
 
@@ -26,25 +26,25 @@ Většina knih o „síle myšlenek“ tady slije tři odlišné jevy do jednoho
 
 **Selektivní pozornost.** Klasický experiment: člověk sleduje na videu míč a počítá přihrávky. Uprostřed záběru projde člověk v gorilím kostýmu, zastaví se, zatleská a odejde. Zhruba polovina účastníků ho nevidí. Ne proto, že by byli hloubaví, ale protože jejich filtr byl nastavený na míč. Tohle je jedna z nejlépe replikovaných ukázek v psychologii. Důsledek: **co nesleduješ, v jistém smyslu neexistuje** – a to není metafora.
 
-**Očekávání a priming.** Co člověk čeká, to snáz rozpozná a hůř odmítne. Když si myslíte, že ten člověk na vás je nepřátelský, všimnete si staženého koutku a přehlédnete uvolněná ramena. Nejde o to, že byste si vymýšleli – jde o to, že nejednoznačný signál doplníte podle nastavení. Tomu se říká perceptual set.
+**Očekávání a priming.** Co člověk čeká, to snáz rozpozná a hůř odmítne. Když si myslíš, že ten člověk na tebe je nepřátelský, všimneš si staženého koutku a přehlédneš uvolněná ramena. Nejde o to, že bys si vymýšlel – jde o to, že nejednoznačný signál doplníš podle nastavení. Tomu se říká perceptual set.
 
 **Frekvenční iluze.** Někdo vám řekne o novém autě. Do týdne ho vidíte všude. Svět se nezměnil, změnila se jeho **dostupnost ve vaší paměti**. Říká se tomu Baader–Meinhof efekt a je to nejlepší každodenní důkaz, že mozek je filtr, ne kamera.
 
-Všimněte si, co tyhle tři mechanismy **nepotřebují**: žádné pole, žádnou sílu na dálku, žádné kvantum. A přesto dohromady vyrobí přesně ten zážitek, který lidé popisují jako „změnil jsem myšlení a realita se změnila“. Tahle kapitola nemá ten zážitek vyvrátit. Má ho vysvětlit – protože vysvětlený mechanismus se dá použít, kdežto nevysvětlený se dá jen obdivovat.
+Všimni si, co tyhle tři mechanismy **nepotřebují**: žádné pole, žádnou sílu na dálku, žádné kvantum. A přesto dohromady vyrobí přesně ten zážitek, který lidé popisují jako „změnil jsem myšlení a realita se změnila“. Tahle kapitola nemá ten zážitek vyvrátit. Má ho vysvětlit – protože vysvětlený mechanismus se dá použít, kdežto nevysvětlený se dá jen obdivovat.
 
 ## Kde vzniká „ladění“
 
-V jedné z odpovědí mi to Petr popsal jako **přijímač i vysílač zároveň**. Že se dá „naladit na jinou realitu“ a že to jde i ostatním. Vytáhnu z té metafory, co se dá otestovat.
+Mám na to jinou metaforu: pozornost je **přijímač i vysílač zároveň**. Je to moje domněnka, ne zjištění. Vytáhnu z ní proto jen to, co se dá otestovat.
 
 Pozornost není jednosměrná. Je to smyčka:
 
 > **stav → co hledám → čeho si všimnu → jak zareaguju → co se mi vrátí → potvrzení stavu**
 
-Když se změní první člen, změní se všechny ostatní. Ne proto, že by svět poslouchal, ale protože **změna filtru změní tvoje chování a chování změní reakce okolí**. Člověk, který si víc všímá příležitostí, jich nemá víc proto, že je přitahuje – ale protože je **rozpozná, osloví a využije**. Rozdíl mezi „přitahuju“ a „registruju a jednal jsem“ je celý rozdíl mezi bestsellerem a touhle knihou.
+Když se změní první člen, změní se všechny ostatní. Ne proto, že by svět poslouchal, ale protože **změna filtru změní tvoje chování a chování změní reakce okolí**. Člověk, který si víc všímá příležitostí, jich nemá víc proto, že je přitahuje – ale protože je **rozpozná, osloví a využije**. Rozdíl mezi „přitahuju“ a „registruju a jednáš“ je celý rozdíl mezi bestsellerem a touhle knihou.
 
 A protože filtr mění i projev (hlas, tempo, postoj), mění i to, co mu okolí vrací. Tam se z pozornosti stává **vliv**. Ne magický, ale skutečný: neverbální kanál nese informaci o tvém stavu dřív, než promluvíš, a lidi na něj reagujou.
 
-Přesně tady stojí jedna moje domněnka – že vědomí je přijímač i vysílač – a s ní i její hranice. Držím ji v podobě, která se dá vyvrátit: když se celý efekt dá vysvětlit selektivní pozorností, očekáváním a změnou chování, je „ladění“ jen básnický název pro pozornost. A moje domněnka se tím zmenší na dvě nudnější věci. To není její smrt. To je její nejcennější varianta, protože ta se dá použít zítra ráno.
+Tohle je ta domněnka o přijímači a vysílači – a tady jsou její hranice. Držím ji v podobě, která se dá vyvrátit: když se celý efekt dá vysvětlit selektivní pozorností, očekáváním a změnou chování, je „ladění“ jen básnický název pro pozornost. A moje domněnka se tím zmenší na dvě nudnější věci. To není její smrt. To je její nejcennější varianta, protože ta se dá použít zítra ráno.
 
 ## Filtr je symetrický – a to je důkaz
 
@@ -53,6 +53,20 @@ Nejsilnější argument, že jde o filtr a ne o sílu na dálku, leží v tom, �
 Stejný mechanismus, který způsobí, že si všímáš příležitostí, způsobí, že si všímáš hrozeb. Kdo jde do dne s nastavením „něco se posere“, najde potvrzení do oběda – a nebude si ho muset vymyslet. Úzkostná porucha není selhání pozornosti, je to **příliš účinný filtr** s katastrofickým nastavením. Potvrzení, že svět je nebezpečný, pak není důkaz o světě. Je to důkaz o filtru.
 
 Z toho plyne něco, co většina knih o pozitivním myšlení zamlčí: **stejná technika, která ti má pomoct, tě může rozložit.** Kdyby šlo o přitahování reality, negativní nastavení by nebylo tak snadno dostupné a tak spolehlivě funkční. Filtr ano. A to je dobrá zpráva: nepotřebuješ věřit ničemu nadpřirozenému, abys ten mechanismus mohl použít.
+
+## Proč pozornost zradí zrovna před výkonem
+
+Filtr nemá morálku. Když ho nastavíš na hrozbu, hrozby bude hledat – i tam, kde už užitečné nejsou.
+
+A má ještě brutálnější variantu. Pozornost vázaná na „nesmí se to stát“ zvyšuje pravděpodobnost, že se to stane. Ne proto, že jsi přivolal smůlu. Proto, že filtr rozhoduje o tom, co uděláš.
+
+Sportovní psychologie to za poslední roky naměřila do detailu. V pěti experimentech (Gorgulu, Cooke & Woodman, 2019) zvyšovala úzkost počet ironických chyb – a to zrovna u úloh, kde člověk dostane instrukci „nesmíš tam“. Stejní golfisti putovali líp s instrukcí „tref to“ a hůř s „netref vedle“ (Liu a kol., 2019). A biatlonisté pod zátěží mýlili víc právě tehdy, když negativní myšlenky pilně kontrolovali (Bartura a kol., 2024).
+
+Totéž čteš u lidí kolem. Ten, kdo si měsíc přehrává scénář „odejde ode mně“, hlídá víc, kontroluje víc a mluví jinak. Scénář nepřitáhl rozchod. Pozornost vázaná na hrozbu změní chování – a chování změní ty rozhovory, z kterých se rozchod nakonec skládá.
+
+Berte to s rezervou. Čísla jsou z rychlých motorických úloh a vzorky nebyly velké, takže v nich počítej s publikačním zkreslením. Na složitá rozhodnutí se to přenést nedá. A u vztahů nevíš, kolik z efektu je chování a kolik jen výklad – v retrospektivě si shody pamatuješ líp než neshody. To je přesně ta nejistota, kterou tahle kniha zapisuje, ne skrývá.
+
+Test na dnes: deset hodů na cíl s myšlenkou „trefíš to“, deset s „netref vedle“. Spočítej chyby. Ať rozdíl vyjde nebo nevyjde, máš svoje číslo – ne cizí metaforu.
 
 ## Protiargument, který musí tahle kapitola unést
 

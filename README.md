@@ -5,9 +5,9 @@ Není to poznámkový blok ani blog. Je to systém, který má unést knihu, je�
 skeptickým čtenářem: **zdroje → tvrzení se známkou → hypotézy → experimenty → osnova →
 text**.
 
-> **Stav (16. 11. 2026):** 9 zdrojů (15 843 slov), 53 kapitol v osnově, 35 tvrzení
-> s evidencí A–E, 8 hypotéz, 5 experimentů, 1 hotový text (manifest).
-> `npm run build` prochází, `node scripts/smoke.mjs` prochází na všech 13 routách.
+> **Stav (22. 11. 2026):** 48 zdrojů, 32 kapitol v osnově (8 částí), 108 tvrzení,
+> 18 hypotéz, 7 experimentů. Počítej s tím, že stav roste rychleji, než README stíhá.
+> `npm run build` a `node scripts/smoke.mjs` nebyly od migrace tvrzení ověřeny.
 
 ## Co to řeší
 
@@ -24,11 +24,12 @@ odděluje čtyři věci, které se v takových knihách slévají dohromady:
 
 ```
 content/
-├── book.json          10 částí, 53 kapitol — každá má otázku, kterou zodpovídá
-├── claims.json        35 tvrzení: známka A–E, důkazy, protiargument, praxe, test
-├── hypotheses.json    8 vlastních hypotéz se statusem a mírou jistoty
-├── experiments.json   5 protokolů (měřítka, zavádějící proměnné, kdy to selhalo)
-├── sources/*.md       9 zdrojových dokumentů (vlastní vstupy × AI rešerše)
+├── book.json          8 částí, 32 kapitol — každá má otázku, kterou zodpovídá
+├── claims/*.md        108 tvrzení jako jednotlivé soubory (frontmatter + text)
+├── claims.json        prázdný zbytek staré monolitické databáze po migraci
+├── hypotheses.json    18 vlastních hypotéz se statusem a mírou jistoty
+├── experiments.json   7 protokolů (měřítka, zavádějící proměnné, kdy to selhalo)
+├── sources/*.md       48 zdrojových dokumentů (vlastní vstupy × AI rešerše)
 └── chapters/*.md      souvislý text kapitol (markdown + frontmatter)
 scripts/
 ├── build-content.mjs  content/* → src/generated/content.json
@@ -134,4 +135,5 @@ Testy: `npm test` spouští `scripts/test-synchrony.mjs` (statistika, generátor
 - `content/koncepce.md` — o čem kniha je, pro koho, co slibuje a co ne. Nová kostra (6 částí, 24 kapitol)
   a seznam materiálu, který patří do druhé knihy (fyzika myšlenky, kvantum, psi, Reality Rendering).
 - `content/styl.md` — závazný průvodce Petrovým hlasem, odvozený z blogu `petrpiskacek.online/blog`.
-- `content/chapters/00-uvod.md` a `00-afirmace.md` — úvod a sada afirmací, první texty v tomto hlase.
+- `content/chapters/u-uvod.md` a `d3-afirmace.md` — úvod a sada afirmací, první texty v tomto hlase.
+- `content/archiv/00-manifest-doofy-v1.md` — záloha původní verze manifestu před přepisem do Petrova hlasu.

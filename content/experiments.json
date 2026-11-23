@@ -171,6 +171,25 @@
       "fail_if": "Podíl shod není vyšší než u náhodných predikcí stejné konkrétnosti, nebo je v deníku méně než 30 predikcí zapsaných předem.",
       "ethics": "Deník zůstává u autora. Nezapisovat citlivé údaje o druhých lidech jménem. Výsledek se nesmí použít k obviňování sebe ani druhých.",
       "sources": []
+    },
+    {
+      "id": "e8",
+      "title": "Sebetesty v denním provozu (soubor mikroexperimentů)",
+      "duration": "ad hoc, 5–30 situací / 14 dní",
+      "status": "navrzeno",
+      "hypothesis": "h3",
+      "setup": "Soubor drobných testů, které se provádějí v běžném provozu, ne v laboratoři. Každý je definovaný u konkrétního tvrzení v databázi (c45–c47, c51–c54, c60) a má předem zapsaný odhad a po něm záznam. Společná kostra: 1) předem zapsaná predikce nebo odhad, 2) jedno pozorovatelné chování, 3) záznam výsledku do 24 h, 4) týdenní součet.",
+      "measures": [
+        "Podíl shod mezi odhadem a výsledkem",
+        "Počet zaznamenaných situací",
+        "Změna vlastního chování před / po"
+      ],
+      "confounds": "Výběr situací, posouvání kritéria úspěchu, retrospektivní vyhlazení, neúplný záznam. Proto se odhad píše předem a počítají se i neshody.",
+      "fail_if": "Podíl shod není vyšší než u náhodných odhadů stejné konkrétnosti, nebo je zaznamenáno méně než 10 situací.",
+      "ethics": "Bez manipulace druhým; výsledky neslouží k hodnocení konkrétních lidí jménem.",
+      "sources": [
+        "s09"
+      ]
     }
   ]
 }

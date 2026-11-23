@@ -32,7 +32,7 @@ Když žádný, proč tomu říkat energie? Slovo, které nic nepřidá, jen vyp
 
 Tohle je test, který projde málokteré přesvědčení. A když neprojde, nemluvíš o světě. Mluvíš o sobě.
 
-Vezmi větu „všechno se děje z nějakého důvodu“. Co by ji vyvrátilo? Nic. Cokoliv se stane, dá se do ní vměstnat. Proto to není tvrzení o světě. Je to způsob, jak se s světem smířit. Což je užitečné. Ale není to poznatek a nesmí se to tak prodávat.
+Vezmi větu „všechno se děje z nějakého důvodu“. Co by ji vyvrátilo? Nic. Cokoliv se stane, dá se do ní vměstnat. Proto to není tvrzení o světě. Je to způsob, jak se světem smířit. Což je užitečné. Ale není to poznatek a nesmí se to tak prodávat.
 
 **Proč to je důležité:** tvrzení, které nejde vyvrátit, nejde ani potvrdit. Nedozvíš se o něm nic nového, ani kdybys zkoušel třicet let.
 

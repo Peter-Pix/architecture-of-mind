@@ -8,7 +8,7 @@ Sedíš sám v prázdném bytě. Nikdo tam není. A přesto tam někdo mluví.
 
 Komentuje to, co děláš. Ví, co jsi minulý týden nezvládl. Ví, že ta žena na tebe včera koukala divně. A má názor na to, jak vypadáš, když jdeš spát.
 
-Ten hlas znáš tak dobře, že ho nepovažuje za nic zvláštního. Je to přece „já“.
+Ten hlas znáš tak dobře, že ho nepovažuješ za nic zvláštního. Je to přece „já“.
 
 Jenže není. Nebo jinak: není jenom já.
 
@@ -38,7 +38,7 @@ Problém je, že to dělá pořád. I když už dávno nejsi v osmé třídě a 
 
 **Plánovač.** Ten mluví v seznamech. Ne kriticky, ne ochranitelsky – jen pořád. Tři věci naráz, pět dalších, co by se mělo. Ten ti bere spánek, ne sebevědomí.
 
-A pak je tam ještě ty. Ten, kdo to poslouchá.
+A pak tam ještě jsi ty. Ten, kdo to poslouchá.
 
 ## Postup: jak si to zmapovat
 

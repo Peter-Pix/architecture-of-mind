@@ -34,7 +34,7 @@ Jeden člověk. Ne publikum. Představ si konkrétního člověka, který včera
 
 ## Šest otázek skeptika – povinná zkouška
 
-Každé tvrzení v knize projde šesti otázkami (celá kapitola `k29-sest-otazek.md`). Není to ozdoba, je to vstupní brána.
+Každé tvrzení v knize projde šesti otázkami (celá kapitola `d1-sest-otazek.md`). Není to ozdoba, je to vstupní brána.
 
 1. **Jaký je rozdíl** mezi tvrzením a nudnějším vysvětlením, které nic nového nepotřebuje?
 2. **Co by ho vyvedlo z víry?** Když nic, není to poznatek, ale víra – a musí se tak označit.

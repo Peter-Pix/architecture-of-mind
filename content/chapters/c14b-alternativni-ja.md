@@ -68,21 +68,11 @@ To je celý rozdíl mezi „nemám hudební sluch, nemám na to hlavu, jsem tako
 
 První věta je konec. Druhá je začátek.
 
-## Experiment pro čtenáře: sedm dní## Experiment pro čtenáře: sedm dní
+## Experiment pro čtenáře: sedm dní
 
-Aby to nebylo jen o mně, dej tomu měřitelný rámec. Sedm dní, tři věci.
+U zrcadla jako zpětné vazby existuje sedmidenní protokol: natočení na vstupu, dny před zrcadlem s jednou konkrétní věcí, srovnání na konci. Najdeš ho v kapitole **Zrcadlo a hlas** – tam patří, protože je o projevu, ne o odstupu.
 
-**Den 1: natoč se na 60 vteřin.** Obyčejné mluvení, žádný projev. Třeba jaký jsi měl den. Ne pro měření výkonu – jako vstupní bod, ke kterému se vrátíš.
-
-**Dny 2–6: každý den 2–5 minut před zrcadlem.** Vždy jedna konkrétní věc. Ne „zlepšit projev“, ale „nepřerušovat se“, „dokončovat věty“, „neuhýbat očima, když je to důležité“.
-
-**Den 7: znovu natoč tu samou minutu.** A porovnej.
-
-A teď to důležité: **nesleduj, jestli vypadáš lépe.** Sleduj tři jiné věci. Cítíš se při mluvení přirozeněji? Dokážeš formulovat myšlenku, kterou jsi chtěl, nebo se ztratila? Soustředíš se méně na to, jak působíš?
-
-To poslední je nejlepší ukazatel a nejméně se měří. Když se přestaneš hlídat, uvolní se kapacita na obsah. A to je celý smysl tréninku vnějšího projevu – ne naučit se novou pózu, ale **přestat vysílat omylem něco jiného, než chceš sdělit.**
-
-Neslibuju, že za týden uvidíš velkou změnu. To byla moje zkušenost, ne univerzální lhůta. Proto si to měř sám.
+Tady z toho zůstává to hlavní pravidlo: **nesleduj, jestli vypadáš lépe.** Sleduj, jestli se při rozhovoru samým sebou přestaneš hlídat. Když se přestaneš hlídat, uvolní se kapacita na to, co v té hlavě fakt leží – a s tímhle cvičením to je totéž: ne pól nové přirozenosti, ale méně šumu.
 
 ## Dva experimenty, jeden jmenovatel
 

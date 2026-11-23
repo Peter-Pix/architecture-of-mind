@@ -54,7 +54,7 @@
         "c16",
         "c19"
       ],
-      "falsifies": "Kdyby change vnitřního stavu neměla měřitelný dopad na neverbální projevy, nebo kdyby příjemci tyto projevy systematicky nečetli. Druhá cesta: kdyby se ukázalo, že domnělá smyčka je artefakt výběru prostředí (lidé si vybírají okolí odpovídající jejich očekávání), kauzální tvrzení padá.",
+      "falsifies": "Kdyby změna vnitřního stavu neměla měřitelný dopad na neverbální projevy, nebo kdyby příjemci tyto projevy systematicky nečetli. Druhá cesta: kdyby se ukázalo, že domnělá smyčka je artefakt výběru prostředí (lidé si vybírají okolí odpovídající jejich očekávání), kauzální tvrzení padá.",
       "note": "Zúženo 22. 11. 2026: vypadla vrstva „součet všech vědomí mění fyzikální realitu“ (E, přesunuto do dodatku d2 jako pojmenovaná víra). Původní znění slibovalo víc, než šlo doložit – a hlavně víc, než kniha potřebuje.",
       "sources": [
         "s03",
@@ -275,7 +275,7 @@
     {
       "id": "h16",
       "name": "Dominantní myšlenky jako pravděpodobnost",
-      "status": "k testování",
+      "status": "k-testovani",
       "confidence": 0.35,
       "statement": "Dominantní myšlenkové a emoční vzorce předcházejí událostem častěji, než odpovídá náhodě – a to prostřednictvím pozornosti, chování a výkladu, ne přímým působením na vnější svět.",
       "mechanism": "Dominantní myšlenka + emoce → selektivní pozornost → volba chování → reakce okolí → potvrzení nebo vyvrácení původní myšlenky.",
@@ -291,7 +291,7 @@
     {
       "id": "h17",
       "name": "Respekt místo rady",
-      "status": "k testování",
+      "status": "k-testovani",
       "confidence": 0.5,
       "statement": "Když člověku v rozhození dám najevo, že jeho stav vidím, a nic dalšího nenabídnu, cítí se respektovaný víc, než když mu nabídnu řešení nebo ho uklidňuji.",
       "mechanism": "Dání najevo vjemu → pocit být viděn (responzivita) → pokles potřeby bránit se → prostor pro vlastní zpracování. Alternativa: řešení snižuje nejistotu rychleji a je vnímané jako kompetentnější.",
@@ -308,7 +308,7 @@
     {
       "id": "h18",
       "name": "Čitelnost stavu z krátkého pozorování",
-      "status": "k testování",
+      "status": "k-testovani",
       "confidence": 0.55,
       "statement": "Stav člověka (únava, tíseň, nadšení) se dá z krátkého pozorování bez zvuku odhadnout výrazně lépe než náhodou a někteří lidé jsou v tom soustavně lepší.",
       "mechanism": "Výkonné neverbální čtení (mikro-napětí, tempo, držení) + přenos afektu + zkušenostní knihovna vzorců. Žádné „pole“ není potřeba.",

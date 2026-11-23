@@ -94,6 +94,22 @@ Přímých studií na tuhle konkrétní techniku je málo a většina toho, co s
 
 Jedna věc, která je naopak dobře popsaná a jde proti intuici: **když se na sebe díváš příliš, můžeš být horší.** Sebepozorování v náročné situaci bere pozornost, kterou potřebuješ na druhého člověka. Proto to cvičení patří domů, ne do schůzky. Trénuj potichu, pak zavři zrcadlo.
 
+## Experiment: sedm dní
+
+Kdyby to nebylo pocit, dej tomu měřitelný rámec. Sedm dní, tři měření.
+
+**Den 1: natoč se na 60 vteřin.** Obyčejné mluvení, žádný projev. Třeba jaký jsi měl den. Ne pro měření výkonu – jako vstupní bod, ke kterému se vrátíš.
+
+**Dny 2–6: každý den 2–5 minut před zrcadlem.** Vždy jedna konkrétní věc. Ne „zlepšit projev“, ale „nepřerušovat se“, „dokončovat věty“, „neuhýbat očima, když je to důležité“.
+
+**Den 7: natoč tu samou minutu znovu.** A porovnej.
+
+A teď to důležité: **nesleduj, jestli vypadáš lépe.** Sleduj tři jiné věci. Cítíš se při mluvení přirozeněji? Dokážeš formulovat myšlenku, kterou jsi chtěl, nebo se ztratila? Soustředíš se méně na to, jak působíš?
+
+To poslední je nejlepší ukazatel a nejméně se měří. Když se přestaneš hlídat, uvolní se kapacita na obsah. A to je celý smysl tréninku vnějšího projevu – ne naučit se novou pózu, ale **přestat vysílat omylem něco jiného, než chceš sdělit.**
+
+Neslibuju, že za týden uvidíš velkou změnu. To byla moje zkušenost, ne univerzální lhůta. Proto si to měř sám.
+
 ## Shrnutí
 
 Komunikace je jediný kanál, který z tvého vnitřního světa ostatní mají. Když šumí, tvoje myšlenky se k nim nedostanou.

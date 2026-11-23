@@ -154,6 +154,18 @@ Tři věci, které bych do toho nepletl, ani kdyby mi to deset lidí potvrdilo.
 
 **Náhoda.** Většina života je náhoda a nikdo to nepřizná, protože to zní jako prohra. Není. Přiznat náhodu znamená, že si nebereš zásluhy za to, co jsi neudělal – a vinu za to, co jsi nemohl ovlivnit.
 
+## Dvě zkoušky, které to dostaly do laboratoře
+
+Tohle není jen úvaha na gauči. Jsou dva pokusy, které tenhle zážitek dostaly do měření – a oba dopadly tak, jak to od knihy, co se nebojí známek, čekáš.
+
+**Voda.** Masaru Emoto tvrdil, že voda tvoří jiné krystaly ve chvíli, kdy na ni lidé myslí hezky. Existuje o tom publikovaná pilotní studie – dvojitě zaslepená – která zaznamenala rozdíl v hodnocení fotografií krystalů. Zní to slibně, dokud si to rozložíš: hodnotila se estetická přitažlivost fotek, ne struktura krystalů. Nereprodukovalo se to nezávisle. A estetika fotografií, na které lidi koukali vědomě, je o dvě vrstvy dál od tvrzení „myšlenka mění vodu“. Přesný výsledek: zajímavý okraj, nepoužitelný jako základ. Ne proto, že by experiment selhal, ale proto, že ho nikdo nezopakoval.
+
+**Globální pozornost.** Global Consciousness Project sedmnáct let sbíral data ze sítě generátorů náhodných čísel po celém světě, kolem téměř pěti set velkých událostí. Zastánci v datech četli odchylky – kolektivní pozornost, která by se podepsala na náhodě. Pak přišla samostatná analýza celého souboru: ten efekt v datech podložený nebyl, a spíš vysvětlení najdeš u účastníků a způsobu vyhodnocování. Známka D, ne E – protože to někdo skutečně zkusil změřit.
+
+Právě ta dvojice ukazuje, co znamená mít v knize známky. Hypotéza, která se otestovala a neprošla, není zahanbení. Zahanbení je hypotéza, na které nikdy nechceš udělat měření, protože bys mohl zjistit, že neplatí.
+
+A teď ta věc. Tenhle deník, co jsem ti popsal výš, je tenhle samý test v malém – s tím rozdílem, že jediné, co v něm máš ošklivě vyhraněné, jsi ty. Oba ty velké pokusy měly desítky lidí, miliony korun a stovky stránek vzorec. Ty máš tři řádky ráno.
+
 ## Shrnutí
 
 Zpětný pohled vždycky najde myšlenku, která k události sedí. To neznamená, že tam byla.

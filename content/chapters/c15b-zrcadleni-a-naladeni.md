@@ -153,7 +153,7 @@ A jeden protisignál: když se rozhovor nese v příjemném tempu, ale obsah se 
 
 ## Co nevím
 
-Nevím, kolik z toho, co lidé popisují jako „chemii“ nebo „porozumění bez slov“, je zrcadlení a kolik je to, že oba reagují na stejnou věc ve stejné místnosti. Když to zkusíš se to nedá oddělit.
+Nevím, kolik z toho, co lidé popisují jako „chemii“ nebo „porozumění bez slov“, je zrcadlení a kolik je to, že oba reagují na stejnou věc ve stejné místnosti. Oddělit se to nedá.
 
 A nevím, jestli se zrcadlení dá naučit tak, aby působilo přirozeně. Moje zkušenost je, že ne – že to, co se dá naučit, je **pozornost**, a zrcadlení je její vedlejší produkt. Ale to je moje zkušenost, ne prokázaný fakt.
 

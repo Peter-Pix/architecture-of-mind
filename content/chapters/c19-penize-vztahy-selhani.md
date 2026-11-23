@@ -56,8 +56,6 @@ Pět kroků: co to přinese, cena bez přídavných jmen, věta bez omluvy, tich
 
 Když ti nikdo neřekne ne, máš cenu nízko.
 
-Vliv není počet lidí, kteří tě slyší. Je to počet lidí, kteří se podle tebe rozhodují – a to se počítá podle důvěry, opakování, pozice a načasování.
-
 ## Na koho tvoje slovo doopravdy působí
 
 Tady je věc, kterou si většina lidí plete: **dosahem a vlivem.**
@@ -95,6 +93,18 @@ Nejde o to mít vliv. Jde o to **vědět, kde ho máš**, a nestavět na tom, kd
 
 Když chceš něco prosadit u člověka, u kterého nemáš důvěru, nemluv víc. Získej ji – dodrž, co jsi řekl, dvakrát za sebou. Teprve pak má smysl mluvit.
 
+### Kritické množství
+
+A jedna věta navrch, z teorie šíření inovací: **pod určitou hranicí zaniká myšlenka, i když je správná.**
+
+Když větu říkáš pěti lidem, kteří se navzájem neznají, každý z nich ji drží sám – a samotný nevydrží. Když ji říkáš pěti lidem, kteří se spolu baví, myšlenka se k nim vrátí z třetí strany. A ta zpětná vazba je to, co ji udrží naživu, když zrovna tě neposlouchá.
+
+Prakticky: **neptej se „jak to prosadím u všech“. Ptej se „kde je moje síť hustá“.** Pět lidí, kteří se spolu znají, udělá víc než tisíc, kteří tě slyší.
+
+Test: vezmi jednu věc a řekni ji pěti lidem, kteří se navzájem znají. Pak ji řekni pěti lidem, kteří se neznají. Po měsíci se podívej, kde z toho vylezlo doopravdy něco. Rozdíl je ten, kdo tu myšlenku drží síť – a kdo ji držel jen ty.
+
+Berte to s rezervou: hranice závisí na struktuře sítě, v husté komunitě stačí méně lidí, v řídké se efekt neobjeví. A spousta myšlenek ji v dějinách nikdy neprošla a šířila se jinudy – médii, institucemi. Takže to není zákon. Je to otázka, kterou si položíš dřív, než začneš mlátit do zdi nazvané „všichni“.
+
 ## Když to partner dělá jinak
 
 ### Sám v tom
@@ -110,6 +120,16 @@ A pak to doma narazí. Partner, rodič, kámoš – někdo, kdo si o tom, co dě
 **Někdo to bude testovat.** „Tak co, pořád si říkáš ty afirmace?“ Test není útok. Je to otázka, jestli to myslíš vážně.
 
 **Začne to být nevyrovnané.** Ty se hýbeš, on ne. A to je pro vztah nepříjemné, protože změna jednoho mění i ten druhý.
+
+### Když tě testuje, nezačínej u sebe
+
+Test typu „tak co, pořád si říkáš tu affirmaci?“ tě sejme proto, že si ho přeložíš jako zprávu o tom, co udělal jsi. Většinou to zpráva o tobě není.
+
+Preregistrovaná experience-sampling studie (Horstmann a kol., 2021) ukazuje, že chování člověka v konkrétním okamžiku nesou hlavně osobnost, jak situaci čte, a momentální nálada. Podstatná část toho, proč právě teď zvolí úšklebek, málo souvisí s tím, co zrovna ty řekl. Jeho úšklebek není hodnocení tvé práce. Je to jeho den.
+
+V této knize pro to používám pomůcku 60/40: čtyřicet procent podíl tvoje, šedesát jeho stavu. Konkrétní číslo neuvádí žádná studie – je to vymyšlená pomůcka proti sebeobviňování, ne měření. Věta se dá zneužít k tomu, abys si nenesl svůj podíl, a v tu chvíli je špatná i jako pomůcka. Používej ji jen tam, kde ti brání brát si všechno.
+
+Prakticky: když partner zatrhne, odpověď není obrana a není kázání. Jedna věta, krátce: „Pořád. A nemám takový nervy.“ A dál to nech být.
 
 ### Postup: čtyři pravidla
 
@@ -175,7 +195,7 @@ Když vynecháš den, máš dvě možnosti. Buď si řekneš „zítra znovu“,
 
 **Budeš si to vyčítat.** Vyčítání je zdroj, ze kterého se dá brát energie na tři dny. Potom vyhoří.
 
-**Budeš se tvářit, že se nic nestalo.** „Já to nedělám pravidelně, ale něco dělám.“ To je pravda a zároveň výmluva, protože nikdo nepozná rozdíl mezi tebou a tebou.
+**Budeš se tvářit, že se nic nestalo.** „Já to nedělám pravidelně, ale něco dělám.“ To je pravda a zároveň výmluva – rozdíl mezi člověkem, který to dělá, a člověkem, který o tom mluví, se dá zamaskovat jen chvíli. Výsledky se maskovat nedají.
 
 ### Jak poznáš, že to funguje
 

@@ -36,11 +36,11 @@ Chlápek na něj vyštěkne: „Víš co?! Strč si ten svůj posraný hever do 
 
 Ten hajný neudělal nic. Jen spal. Celá ta scéna, celý ten vztek i to posraný hever, se odehrály jen v jedné hlavě – a pak se prodaly ven jako útok. Chlap bojoval s někým, kdo vůbec nebojoval.
 
-A v životě to funguje stejně, jen s delší prodlevou. Člověk, který se tři týdny bojí, že ho opustí partner, mluví jinak. Je ostražitější. Ptá se jinak. A ten druhý to čte – ne vědomě, ale čte. A začne se chovat jako někdo, kdo se chystá odejít. Ne protože je to osud. Protože se změnilo to, jak spolu mluvíte.
+A v životě to funguje stejně, jen s delší prodlevou. Člověk, který se tři týdny bojí, že ho opustí partner, mluví jinak. Je ostražitější. Ptá se jinak. A ten druhý to čte – ne vědomě, ale čte. A začne se chovat jako někdo, kdo se chystá odejít. Ne protože je to osud. Protože se změnilo to, jak spolu mluví.
 
 **To je mechanismus celé týhle knihy.** Ne energie. Ne vibrace. Pozornost, která mění chování ve vlastní hlavě, a ta pak mění reakce ostatních. Ti lidé vidí jen to chování. Ten film z tvojí hlavy neznají – a stejně na něj reagují, jako by jim ho někdo promítl na zeď.
 
-A proto je to taková mrcha: **nikdo z toho nevidí příčinu.** Chlápek v lese si vztek vysvětlil jako reakci na hajného. Byla to reakce na jeho vlastní přehrávku. Vy taky v životě odejdete od spousty dialogů s cizím člověkem, se kterým jste vlastně nebojovali. A řeknete si, že jste měli pravdu, že je to blbec.
+A proto je to taková mrcha: **nikdo z toho nevidí příčinu.** Chlápek v lese si vztek vysvětlil jako reakci na hajného. Byla to reakce na jeho vlastní přehrávku. Ty taky v životě odejdeš od spousty dialogů s cizím člověkem, se kterým jsi vlastně nebojoval. A řekneš si, že jsi měl pravdu, že je blbec.
 
 ## Proč jsem to napsal
 
@@ -48,7 +48,7 @@ Přečetl jsem *Myšlením k bohatství*. Přečetl jsem *Chudý a bohatý táta
 
 A pořád mi to nezapadalo.
 
-Ne proto, že by v těch knihách bylo něco špatně. Proto, že každá z nich popisuje **jeden kus** a žádná neřekne, **jak ty kusy drží pohromadě.** Dozvíte se, že máte mít víru. Že máte mít návyky. Že máte mít pozitivní myšlenky. Ale nedozvíte se, proč to u vás nefunguje, když to děláte přesně podle návodu.
+Ne proto, že by v těch knihách bylo něco špatně. Proto, že každá z nich popisuje **jeden kus** a žádná neřekne, **jak ty kusy drží pohromadě.** Dozvíš se, že máš mít víru. Že máš mít návyky. Že máš mít pozitivní myšlenky. Ale nedozvíš se, proč to u tebe nefunguje, když to děláš přesně podle návodu.
 
 **Tahle kniha je můj pokus to srovnat.** Není to nová pravda. Je to rámec – pokus poskládat z toho, co už existuje, obraz, ve kterém každý ten kus má své místo a dá se použít.
 
@@ -58,38 +58,38 @@ Psal jsem ji pro sebe. Proto si na ní dávám záležet. A proto v ní jsou mí
 
 Musím to říct dřív, než začnete číst, protože jinak to bude znít jako výmluva na konci.
 
-**Za všechno nemůže vaše hlava.** Za část věcí může hlava. Za část náhoda. Za část jiní lidé a systémy, které neovládáte – a tvrdit opak je nefér vůči všem, kterým se stalo něco, co si nezasloužili. Kniha, která tohle zamlčí, není kniha o mysli. Je to kniha o vině.
+**Za všechno nemůže tvoje hlava.** Za část věcí může hlava. Za část náhoda. Za část jiní lidé a systémy, které neovládáš – a tvrdit opak je nefér vůči všem, kterým se stalo něco, co si nezasloužili. Kniha, která tohle zamlčí, není kniha o mysli. Je to kniha o vině.
 
-**A „myšlenky určují směr“ taky neznamená, že ten směr určíte sami.** Znamená to, že máte v ruce jednu z mála pák, které máte. Ne jedinou. A ne vždycky dost silnou, aby přebila všechno ostatní.
+**A „myšlenky určují směr“ taky neznamená, že ten směr určíš sám.** Znamená to, že máte v ruce jednu z mála pák, které máte. Ne jedinou. A ne vždycky dost silnou, aby přebila všechno ostatní.
 
 **A ta největší past:** kdo si tuhle knihu přečte a začne si hlídat myšlenky, může skončit tím, že si bude hlídat myšlenky místo toho, aby něco dělal. To je ta varianta, ve které se dá strávit celý život. A je pohodlnější než jednání, protože se u ní nemusí nic pokazit.
 
 ## V co věřím
 
-Teď mluvím za sebe. Nemám pro to důkaz a nedám vám ho.
+Teď mluvím za sebe. Nemám pro to důkaz a nedám ti ho.
 
 Věřím, že síla myšlenek je větší, než se dneska nosí říkat nahlas. Ne o mnoho. Ale víc, než připouští ta pohodlná verze, která říká, že myšlenky jsou jen následek a nic neovlivní.
 
 A věřím, že část toho, co o tom platí, se ztratilo – ne že to nikdo neobjevil, ale že to zapadlo pod záplavou podnětů, které nám berou možnost soustředit se na to, co vlastně prožíváme, a na myšlenky, které nám opravdu běží hlavou. Ne ty absorbované ze sítí a médií. Ty svoje.
 
-**To druhé je doložitelné.** To první je víra. V knize jsou od sebe oddělené a v dodatku je vysvětleno, jak to poznáte.
+**To druhé je doložitelné.** To první je víra. V knize jsou od sebe oddělené a v dodatku je vysvětleno, jak to poznáš.
 
 ## Na co narazíte
 
-Někde to zabolí. Ne protože bych chtěl, ale protože některé z těch věcí se nedají říct příjemně, pokud je chcete říct přesně.
+Někde to zabolí. Ne protože bych chtěl, ale protože některé z těch věcí se nedají říct příjemně, pokud je chceme říct přesně.
 
-Někde to bude vata. Většina toho, co o tomhle tématu vím, jsou pozorování – věci, které jsem viděl u sebe a u lidí, se kterými jsem mluvil. Vysvětlení, která je spojují, jsou ta vata, kterou je obaluju, aby držely pohromadě. Vata je potřeba. Ale nesmí se tvářit jako důkaz. Když budete mít pocit, že se to tváří jako důkaz, a přitom to není – řekněte mi to. Ať už na konci knihy, nebo kdekoli jinde.
+Někde to bude vata. Většina toho, co o tomhle tématu vím, jsou pozorování – věci, které jsem viděl u sebe a u lidí, se kterými jsem mluvil. Vysvětlení, která je spojují, jsou ta vata, kterou je obaluju, aby držely pohromadě. Vata je potřeba. Ale nesmí se tvářit jako důkaz. Když budeš mít pocit, že se to tváří jako důkaz, a přitom to není – řekni mi to. Ať už na konci knihy, nebo kdekoli jinde.
 
-A někdy si budete myslet, že vám lžu. Ne schválně. Ale možná ano – protože si pamatuju jen to, co se stalo, ne to, co se nestalo. To je největší slabina každé knihy, kterou napsal někdo o sobě, a já o tom vím.
+A někdy si budeš myslet, že ti lžu. Ne schválně. Ale možná ano – protože si pamatuju jen to, co se stalo, ne to, co se nestalo. To je největší slabina každé knihy, kterou napsal někdo o sobě, a já o tom vím.
 
 ## Jak ji číst
 
-Od začátku do konce, pokud máte rádi pořádek. Osm částí, každá končí shrnutím.
+Od začátku do konce, pokud máš rád pořádek. Osm částí, každá končí shrnutím.
 
-Nebo jednu kapitolu – tu, která vás chytla. Každá stojí sama.
+Nebo jednu kapitolu – tu, která tě chytla. Každá stojí sama.
 
-Nebo, a to je moje oblíbená varianta: **jeden test, jedna minuta, a pak jedno cvičení.** Na začátku knihy je vstupní test, který vám ukáže, co vám běží hlavou. Na konci je rejstřík všech cvičení s odkazy na kapitoly, kde se vysvětlují. Mezi tím si vyberte to, které vás nejvíc štve.
+Nebo, a to je moje oblíbená varianta: **jeden test, jedna minuta, a pak jedno cvičení.** Na začátku knihy je vstupní test, který ti ukáže, co ti běží hlavou. Na konci je rejstřík všech cvičení s odkazy na kapitoly, kde se vysvětlují. Mezi tím si vyber to, které tě nejvíc štve.
 
-Ať vyberete jakkoliv, jedna prosba: **nevěřte mi.** Zkuste to. Kniha, které věříte, je jen další názor. Kniha, kterou jste si ověřili na sobě, je návod.
+Ať to vybereš jakkoliv, jedna prosba: **nevěř mi.** Zkus to. Kniha, které věříš, je jen další názor. Kniha, kterou jsi si ověřil na sobě, je návod.
 
 A ještě jedna, menší: **všimněte si, že „my šli“ a „mysli“ zní skoro stejně.** Možná je to náhoda. Ale moje myšlenky mě vedly a někdy mě dostrkaly. Tak si tu náhodu dovolím použít.

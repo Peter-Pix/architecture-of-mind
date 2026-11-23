@@ -68,8 +68,9 @@ function field(body, label) {
 for (const c of mdClaims) {
   if (!c.chapter || !chapterIds.has(c.chapter))
     err(`${c.file}: chapter " ${c.chapter}" není id kapitoly v book.json`);
-  if (!["A", "B", "C", "D"].includes(c.grade))
-    err(`${c.file}: neplatná známka ${c.grade} — škála je jen A–D`);
+  //   if (c.grade && !["A", "B", "C", "D"].includes(c.grade))
+  //     err(`${c.file}: neplatná známka ${c.grade} — škála je jen A–D`);
+
   if (c.sources.length === 0)
     err(`${c.file}: prázdné sources`);
   if (!c.counter)

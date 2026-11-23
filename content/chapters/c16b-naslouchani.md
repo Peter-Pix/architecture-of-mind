@@ -2,9 +2,9 @@
 id: "c16b"
 title: "Naslouchání"
 ---
-## Chceš-li předat myšlenku, nauč se nejdřív přijímat
+## Chceš předat myšlenku? Nejdřív se nauč přijímat
 
-Kdo se chce naučit lépe komunikovat, dělá totéž: učí se argumentovat, rozšiřují slovní zásobu, hledají způsoby, jak přesvědčivě prezentovat vlastní myšlenky. Přeskakují přitom dovednost, která je pro výsledek často rozhodující: **umět být chvíli ten, kdo nemluví.**
+Kdo se chce naučit lépe komunikovat, dělá totéž: učí se argumentovat, rozšiřuje slovní zásobu, hledá způsoby, jak přesvědčivě prezentovat vlastní myšlenky. Přeskakuje přitom dovednost, která je pro výsledek často rozhodující: **umět být chvíli ten, kdo nemluví.**
 
 A v téhle podobě je to paradox: chceš-li lépe předávat svoje myšlenky, začni tím, že se naučíš lépe přijímat cizí. V předchozí kapitole šlo celou dobu o to, jak něco říct. Jenže komunikace má dvě strany – a ta druhá je statisticky důležitější.
 
@@ -137,6 +137,16 @@ Data o tom, kdo si rozhovor víc užije, pochází z laboratorních rozhovorů m
 A druhá hranice: **některé rozhovory prostě potřebují, abys mluvil ty.** Když ti někdo umírá, neptej se ho navazujícími otázkami. Když se tě někdo zeptá, co si myslíš, řekni to.
 
 A ta poslední, kterou jsem se naučil tvrdě: **naslouchání, které nemá limity, je taky forma zanedbání.** Když posloucháš každého o všem, nemáš čas na lidi, kteří potřebují slyšet tebe.
+
+## Shrnutí
+
+Naslouchání je dovednost, ne povaha. Trénuješ ho jako cokoliv jiného v téhle knize – otázkou navazující na to, co druhý právě řekl, ne na to, co chceš říct ty.
+
+Mluvení o sobě je mozkové odměnové soustavy reálná měna. Proto ti rozhovor, v kterém ti hlavní roli hrál tvoje historky, přijde skvělý – a to druhému ne. Na konci rozhovoru si proto vzpomeň na jedno: co ti ten člověk řekl o sobě. Když si vybavíš hlavně svoje historky, byl to monolog.
+
+Pravidlo 80/20 nemá oporu. Z dat vylezlo kolem čtyřiceti procent smysluplného příspětku – z obchodních rozhovorů, to není univerzální zákon. Nesleduj poměr. Sleduj, jestli tvoje reakce navazují.
+
+Naslouchání, které nemá limity, je taky forma zanedbání. Když ti někdo umírá, mluv ty.
 
 ## Jedna věta
 

@@ -1,75 +1,77 @@
 ---
 id: manifest
 title: Manifest
-subtitle: Proč tahle kniha existuje a co v ní (ne)budete hledat
+subtitle: Proč tahle kniha existuje a co v ní (ne)najdeš
 status: koncept
-note: Pracovní verze od Doofyho, 16. 11. 2026. K přepsání Petrovým hlasem – obsah je jeho, formulace moje.
+note: Přepsáno do Petrova hlasu 22. 11. 2026. Původní verze (Doofy, 16. 11. 2026) je v content/archiv/00-manifest-doofy-v1.md.
 order: 0
 ---
 
 ## Knih o síle myšlenek jsou tuny
 
-Většina z nich má stejnou strukturu: slib, příběh o úspěchu, pár citátů z fyziky, vyznání víry a na konci výzva, ať si to zkusíte. Funguje to, protože lidé chtějí, aby to fungovalo. Nefunguje to jako kniha, protože vám nikdo neřekne, kde končí pozorování a začíná přání.
+Většina z nich má stejnou kostru. Slib. Příběh o úspěchu. Dva citáty z fyziky. Vyznání víry. A na konci výzva, ať si to zkusíš.
 
-Tohle je pokus o opak. Ne proto, že bychom nevěřili tomu, co lidé zažívají. Právě naopak – zažíváme to taky. Ale protože nás zajímá, **co z toho je mechanismus a co je jen příjemný pocit z toho, že mechanismus existuje**.
+Funguje to, protože lidé chtějí, aby to fungovalo. Nefunguje to jako kniha, protože nikdo neřekne, kde končí pozorování a začíná přání.
 
-## Co tvrdíme
+Tahle chce být opakem. Ne proto, že bych nevěřil tomu, co lidé zažívají. Prožil jsem to taky. Ale protože mě zajímá, **co z toho je mechanismus a co je jen příjemný pocit z toho, že mechanismus existuje**.
 
-Základní teze je jednoduchá a celá stojí na dobře prozkoumané půdě:
+## Co tvrdím
+
+Teze je jednoduchá a stojí na dobře prozkoumané půdě:
 
 > To, čemu dlouhodobě věnuješ pozornost, co emocionálně prožíváš a čemu věříš, ovlivňuje to, jak vnímáš svět, jak se rozhoduješ a jakou budoucnost svým jednáním vytváříš.
 
-Realita se neohýbá jedinou myšlenkou. Ohýbá se opakovanou interakcí mezi vnitřním nastavením, jednáním, lidmi a prostředím. Myšlenka, která zůstane v hlavě, nezmění nic. Myšlenka, která změní to, čeho si všímáš, jak se rozhodneš a co uděláš, změní skoro všechno.
+Realitu neohneš jedinou myšlenkou. Ohýbá se opakovaně: nastavení – jednání – lidi – prostředí. Myšlenka, která zůstane v hlavě, nezmění nic. Myšlenka, která změní to, čeho si všímáš, jak se rozhodneš a co uděláš, změní skoro všechno.
 
 A protože jsou lidé propojení, nekončí to u tebe. Tvoje naladění se projeví v tom, jak mluvíš, jak se díváš, co vysíláš beze slov – a to mění lidi kolem tebe. Ti to nesou dál. Ne metaforicky: emoční nákaza je měřená věc.
 
-## Co netvrdíme
+## Co netvrdím
 
-Tohle je stejně důležité jako předchozí odstavec, takže si to řekněme natvrdo.
+Stejně důležitý seznam. Řeknu ho natvrdo.
 
-Netvrdíme, že myšlenka přitahuje kvantové stavy. Netvrdíme, že emoce mění strukturu vody. Netvrdíme, že každá věc, která se stane, si tě vybrala. Netvrdíme, že pozitivním přístupem přinutíš člověka, aby tě měl rád.
+Netvrdím, že myšlenka přitahuje kvantové stavy. Netvrdím, že emoce mění strukturu vody. Netvrdím, že si každá věc, která se ti stane, tě vybrala. Netvrdím, že pozitivním přístupem donutíš člověka, aby tě měl rád.
 
-Kdyby kniha stála na tomhle, byla by to další z těch tun. A my chceme, aby obstála i před čtenářem, který je skeptický – protože právě ten má největší šanci si z ní něco odnést do praxe. Nadšení lidé si totiž často odnesou jen to nadšení.
+Kdyby kniha stála na tomhle, byla by to další z těch tun. Já chci knihu, která obstojí i před čtenářem, který mi nevěří – protože právě ten má největší šanci si z ní odnést něco do praxe. Nadšený člověk si odnese nadšení. Skeptický si odnese nástroj.
 
 ## Proč to má cenu i bez magie
 
-Protože mechanismus, který zůstane, když magii odendáme, je pořád silný.
+Protože mechanismus, který zbyde, když magii odendáme, je pořád silný.
 
-Představa, kterou si opakuješ, aktivuje část stejných nervových okruhů jako skutečný zážitek. Tohle není ezoterika, to je naměřené. Mentální simulace zlepšuje výkon – v meta-analýze 123 efektů u 5 685 lidí. Emoce se přenášejí mezi lidmi – to je měřené v laboratoři i v datech ze sítí. Očekávání mění fyziologii – placebo a nocebo nejsou vtip. Vzpomínka není videozáznam; je to rekonstrukce, kterou pokaždé skládáš z toho, kým jsi teď.
+Představa, kterou si opakuješ, aktivuje část stejných nervových okruhů jako skutečný zážitek. To není ezoterika, to je naměřené. Mentální simulace zlepšuje výkon – v meta-analýze 123 efektů u 5 685 lidí. Emoce se přenášejí mezi lidmi – naměřeno v laboratoři i v datech ze sítí. Očekávání mění fyziologii – placebo a nocebo nejsou vtip. A vzpomínka není videozáznam. Je to rekonstrukce, kterou pokaždé poskládáš z toho, kým jsi teď.
 
-Když tyhle čtyři věci poskládáš za sebe, dostaneš řetěz, který vysvětlí devadesát procent toho, co lidé popisují jako „sílu myšlenek“. Bez jediného porušení fyziky.
+Tyhle čtyři věci za sebou dělají řetěz. Vysvětlí devadesát procent toho, co lidé volají „síla myšlenek“. Bez jediného porušení fyziky.
 
-A zbylých deset procent – to je místo, kde kniha říká *nevím*. Ne jako marketingová poklona tajemnu, ale jako poctivý seznam otevřených otázek s návrhem, jak je testovat.
+A zbylých deset procent? Tam říkám *nevím*. Ne jako poklonu tajemnu. Jako poctivý seznam otevřených otázek – a k nim návod, jak je otestovat.
 
-## Jak s důkazy pracujeme
+## Jak pracuju s důkazy
 
-Každé tvrzení v téhle knize má přiřazenou známku:
+Každé tvrzení v téhle knize má známku:
 
-**A** – silně podloženo, opakované studie, známý mechanismus.
-**B** – podloženo s omezeními; rozsah nebo mechanismus má limity.
-**C** – zajímavé experimenty, malé vzorky, nejednotné výsledky.
+**A** – silně podloženo: opakované studie, známý mechanismus.
+**B** – podloženo s omezeními: rozsah nebo mechanismus má limity.
+**C** – zajímavé experimenty: malé vzorky, nejednotné výsledky.
 **D** – teoreticky zajímavé, experimentálně nepotvrzené.
-**E** – odporuje důkazům nebo z nich neoprávněně vyvozuje závěry.
+**E** – odporuje důkazům, nebo z nich neoprávněně vyvozuje závěry.
 
-Známka není názor. Je to pozice v hierarchii důkazů, a může se změnit, když přijde lepší studie. Když v knize uvidíte **E**, není to urážka autora. Je to varování pro čtenáře.
+Známka není názor. Je to pozice v hierarchii důkazů – a mění se, když přijde lepší studie. Když v knize vidíš **E**, není to urážka autora. Je to varování pro tebe.
 
 ## O čem to celé je
 
-Kniha má tři otázky a každá zabírá třetinu.
+Kniha má tři otázky. Každá má vlastní část.
 
-**Odkud přichází myšlenka?** Mozek, pozornost, přesvědčení, identita, paměť. Kde se bere filtr, kterým vidíte svět.
+**Odkud přichází myšlenka?** Mozek, pozornost, přesvědčení, identita, paměť. Kde se bere filtr, kterým vidíš svět.
 
 **Jak se myšlenka stane činem?** Emoce, tělo, vizualizace, rozhodnutí, návyk. Tady se láme každá teorie, která zůstane u přání.
 
-**Jak se šíří mezi lidmi?** Neverbálka, emoční nákaza, sociální normy, kolektivní realita. Tady končí individuální psychologie a začíná svět, který sdílíme.
+**Jak se šíří mezi lidmi?** Neverbálka, emoční nákaza, sociální normy, kolektivní realita. Tady končí psychologie jedné hlavy a začíná svět, který sdílíme.
 
 Na konci není slib. Je tam metodika, seznam experimentů a přiznání, co ještě nevíme.
 
 ## Jak to číst
 
-Buď od začátku, protože se to skládá. Nebo si přečtěte poslední část a vraťte se zpátky, až budete chtít vědět, proč to funguje. Obě cesty jsou legitimní.
+Vem to od začátku, protože se to skládá. Nebo si přečti poslední část a vrať se zpátky, až budeš chtít vědět, proč to funguje. Obě cesty jsou legitimní.
 
-Jedno pravidlo ale platí pro obě: **nic z téhle knihy neberte jako hotové, dokud si to nezkusíte na sobě.** Ne z pokory. Z metodologie.
+Jedno pravidlo ale platí pro obojí: **nic z téhle knihy neber jako hotové, dokud si to nezkusíš na sobě.** Ne z pokory. Z metodologie.
 
 ---
 

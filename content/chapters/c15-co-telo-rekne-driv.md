@@ -40,6 +40,10 @@ Z toho plyne jedna věc, která platí pro všechno v téhle kapitole: **neverb�
 
 Když ti někdo po rozhovoru řekne „ty jsi byl v pohodě“ – a ty jsi přitom věděl, že jsi nebyl. To znamená, že se ti podařilo nevysílat paniku. Což je celý cíl: ne že se přestaneš bát, ale že se to na tobě nepozná natolik, aby to ovlivnilo výsledek.
 
+A jeden tvrdší test: nahraj si jeden rozhovor (se souhlasem druhého) a nech ho na konci zhodnotit někým nezávislým, kdo neví, co jsi prožíval. Sám sobě nebudeš věřit – sám si v hlavě přehráváš ten stav, který máš. Nezávislé ucho hodnotí shodu toho, co jsi chtěl vyslat, s tím, co se dostalo ven. Rozdíly tam budou. Ty jsou to měření.
+
+Nepoznat paniku je jedna věc. Rozdíl mezi tím, co cítíš, a tím, co vidí ostatní, je ta druhá – a ta se dá měřit jen záznamem, ne pocitem.
+
 ## Shrnutí
 
 Tělo mluví dřív než slova a nedá se sehrát. Dá se ale ovlivnit pozicí, ne snahou.
@@ -60,7 +64,7 @@ Nálada se přenáší z člověka na člověka rychleji než informace – a to
 
 ### Jiný vzduch v místnosti
 
-Vešel do místnosti a najednou je tam jiný vzduch. Ne že by někdo řekl něco špatného. Prostě se to změnilo.
+Vejdeš do místnosti a najednou je tam jiný vzduch. Neřekl nikdo nic zvláštního. Prostě se to změnilo.
 
 Není to vzduch. Je to nastavení těl, která tam jsou.
 
@@ -83,6 +87,10 @@ Ne všude stejně a ne na všechny stejně. Drží to obecně, ale s třemi omez
 **Silnější je to u lidí, kteří emoce víc projevují.** A u těch, kdo si víc všímají těl. Kdo má kamennou tvář, přenáší méně. A kdo nic nečte, méně chytá.
 
 **Silnější je to v osobním kontaktu než v textu.** V textu chybí tempo, hlas, tělo. Zůstane obsah. Proto se v chatu hádá snadno a udobřuje těžko.
+
+Zůstane obsah – a i ten nese náladu. Tohle není domněnka, to je jediná nákaza, co se naměřila v takovém měřítku, které ti nebudu muset opakovat dvakrát: Facebook v roce 2014 upravil emoční zabarvení feedu 689 003 lidem (Kramer, Guillory & Hancock). Kdo dostal méně pozitivního obsahu, měl v následujících dnech méně pozitivních příspěvků. Opačně u negativního. Efekt byl malý – zlomky procenta. A rozhodně to odstartovalo pořádnou debatu o etice, protože nikdo z těch 689 003 neměl na to souhlas.
+
+Ale směr je jednoznačný: **nálada se šíří i tam, kde chybí tvář i hlas.** To, co vypustíš do sítě, není detail. Je to vstup do chování lidí, které neznáš.
 
 **A je to asymetrické.** Šíří se to od člověka s vyšším statusem k ostatním. A od toho, kdo je rozhozený, k těm klidnějším. Ne obráceně. Klid se přenáší taky, ale pomaleji.
 
@@ -246,4 +254,4 @@ Cílem není dokonalý přenos. Cílem je, aby to, co se ztratí, nebylo to pods
 
 ### Co nevím
 
-Nevím, jak velký díl přenosu je napodobování a jak velký je to, že oba reagujeme na stejnou věc v místnosti. Když to zkusíš to nejde dobře oddělit. Ať je to tak nebo tak, postup je stejný.
+Nevím, jak velký díl přenosu je napodobování a jak velký je to, že oba reagujeme na stejnou věc v místnosti. Oddělit se to dobře nedá. Ať je to tak nebo tak, postup je stejný.

@@ -173,7 +173,7 @@ Tohle je celé přerámování aplikované na den. Rám nemění fakt, že se n�
 
 ### Co to má společného s pamětí
 
-V následující sekci je o tom, že paměť není videozáznam – že si každé vyprávění uložíš v té verzi, ve které jsi ho naposledy vyprávěl.
+V následující části je o tom, že paměť není videozáznam – že si každé vyprávění uložíš v té verzi, ve které jsi ho naposledy vyprávěl.
 
 To je důvod, proč na slovník dne záleží tak moc. **Večerní přehrání není vzpomínání. Je to zápis.** A zapíšeš si to, co jsi řekl – ne to, co se stalo.
 
