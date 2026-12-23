@@ -2,7 +2,8 @@
 id: "proc-to-neudelas"
 title: "Proč to neuděláš, když to víš"
 status: koncept
-note: Nová kapitola — největší mezera projektu (ze žánrové analýzy: „proč to většina neudělá, i když to ví“ je naše nejsilnější nevyužitá věta). Poloha B. Pracovní jméno ústředního stavu: „dostrkaný“ (navazuje na titul Dostrkaný).
+note: >-
+  Nová kapitola — největší mezera projektu (ze žánrové analýzy: „proč to většina neudělá, i když to ví“ je naše nejsilnější nevyužitá věta). Poloha B. Pracovní jméno ústředního stavu: „dostrkaný“ (navazuje na titul Dostrkaný).
 ---
 
 ## Víš to. A stejně to neuděláš.

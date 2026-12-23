@@ -5,9 +5,10 @@ Není to poznámkový blok ani blog. Je to systém, který má unést knihu, je�
 skeptickým čtenářem: **zdroje → tvrzení se známkou → hypotézy → experimenty → osnova →
 text**.
 
-> **Stav (22. 11. 2026):** 48 zdrojů, 32 kapitol v osnově (8 částí), 108 tvrzení,
-> 18 hypotéz, 7 experimentů. Počítej s tím, že stav roste rychleji, než README stíhá.
-> `npm run build` a `node scripts/smoke.mjs` nebyly od migrace tvrzení ověřeny.
+> **Stav (23. 12. 2026):** 48 zdrojů, 32 kapitol v osnově (8 částí) — a text má všech 32,
+> 108 tvrzení, 18 hypotéz, 8 experimentů. K tomu 11 textů mimo osnovu (manifest a volné
+> eseje). `npm run build` i `node scripts/smoke.mjs` jsou ověřené: build projde a smoke
+> vyrenderuje všech 79 rout bez chyby.
 
 ## Co to řeší
 
@@ -28,9 +29,10 @@ content/
 ├── claims/*.md        108 tvrzení jako jednotlivé soubory (frontmatter + text)
 ├── claims.json        prázdný zbytek staré monolitické databáze po migraci
 ├── hypotheses.json    18 vlastních hypotéz se statusem a mírou jistoty
-├── experiments.json   7 protokolů (měřítka, zavádějící proměnné, kdy to selhalo)
+├── experiments.json   8 protokolů (měřítka, zavádějící proměnné, kdy to selhalo)
 ├── sources/*.md       48 zdrojových dokumentů (vlastní vstupy × AI rešerše)
-└── chapters/*.md      souvislý text kapitol (markdown + frontmatter)
+└── chapters/*.md      souvislý text kapitol (markdown + frontmatter) — 43 souborů:
+                       32 se mapuje na osnovu přes frontmatter `id`, 11 je mimo ni
 scripts/
 ├── build-content.mjs  content/* → src/generated/content.json
 ├── ingest-source.mjs  nový pasted text → content/sources/NN-slug.md
@@ -81,8 +83,9 @@ npm run content
   `question` — kapitola bez otázky je článek, ne kapitola.
 - **Text kapitoly:** `content/chapters/NN-slug.md` s frontmatterem `id` rovným `id`
   kapitoly v osnově. Build ho automaticky připojí.
-- **Tvrzení:** `content/claims.json`. Bez `counter` (protiargument) tvrzení do databáze
-  nepatří — to je filtr proti nekritickému hromadění.
+- **Tvrzení:** `content/claims/*.md`, jeden soubor na tvrzení. Bez `counter` (protiargument)
+  tvrzení do databáze nepatří — to je filtr proti nekritickému hromadění. `content/claims.json`
+  už jen drží definice známek; samotná tvrzení jsou po migraci v souborech.
 
 ## Pravidla projektu
 
